@@ -78,18 +78,51 @@ def titulos(p: dict) -> list:
 
 # ---------------------------------------------------------------- WhatsApp
 def gerar_whatsapp(p: dict, data_br: str, tem_pdf: bool) -> str:
-    L = [f"Bom dia! ☀️ Ideias de marketing de hoje ({data_br})", f"_Tema: {p.get('tema', '')}_", ""]
-    blocos = [("💡 *ESTRATÉGIAS*", [f"{ICONE.get(i['negocio'], '')} {i['titulo']}" for i in p.get("ideias", [])]),
-              ("🎬 *REELS / VÍDEOS*", [f"{r['titulo']} — gancho: \"{r['gancho']}\"" for r in p.get("reels", [])]),
-              ("🖼️ *POSTS PARA O FEED*", [f"{f['titulo']} ({f.get('formato', '')})" for f in p.get("feed", [])]),
-              ("📱 *STORIES*", [s["titulo"] for s in p.get("stories", [])])]
-    for cab, itens in blocos:
-        if itens:
-            L += [cab] + [f"• {x}" for x in itens] + [""]
+    """Texto completo para o WhatsApp (*negrito*, _itálico_) + link do PDF no final."""
+    L = [f"Bom dia! ☀️ *Ideias de marketing de hoje ({data_br})*", f"_Tema: {p.get('tema', '')}_", ""]
+
+    if p.get("ideias"):
+        L += ["━━━━━━━━━━━━", "💡 *ESTRATÉGIAS*", ""]
+        for i in p["ideias"]:
+            L += [f"{ICONE.get(i['negocio'], '')} *{i['titulo']}* ({i['negocio']})",
+                  f"• *O que fazer:* {i['o_que_fazer']}",
+                  f"• *Por que funciona:* {i['por_que_funciona']}"]
+            if i.get("fonte_url"):
+                L += [f"• Fonte: {i['fonte_url']}"]
+            L += [f"• Custo: {i.get('custo', '')}", ""]
+
+    if p.get("reels"):
+        L += ["━━━━━━━━━━━━", "🎬 *REELS / VÍDEOS*", ""]
+        for r in p["reels"]:
+            L += [f"{ICONE.get(r['negocio'], '')} *{r['titulo']}* ({r.get('duracao', '')})",
+                  f"• *Gancho:* \"{r['gancho']}\"",
+                  "• *Cenas:* " + " → ".join(r.get("roteiro", [])),
+                  f"• *Texto na tela:* {r.get('texto_na_tela', '')}",
+                  f"• *Áudio:* {r.get('audio', '')}",
+                  f"• *Legenda:* {r.get('legenda', '')}", ""]
+
+    if p.get("feed"):
+        L += ["━━━━━━━━━━━━", "🖼️ *POSTS PARA O FEED*", ""]
+        for f in p["feed"]:
+            L += [f"{ICONE.get(f['negocio'], '')} *{f['titulo']}* ({f.get('formato', '')})"]
+            for n, s in enumerate(f.get("slides", []), 1):
+                L += [f"  {n}. {s.get('titulo', '')}" + (f" — {s['texto']}" if s.get("texto") else "")]
+            L += [f"• *Legenda:* {f.get('legenda', '')}",
+                  f"• {' '.join(f.get('hashtags', []))}", ""]
+
+    if p.get("stories"):
+        L += ["━━━━━━━━━━━━", "📱 *STORIES*", ""]
+        for s in p["stories"]:
+            L += [f"{ICONE.get(s['negocio'], '')} *{s['titulo']}*"]
+            for n, tela in enumerate(s.get("telas", []), 1):
+                extra = f" _[{tela['interacao']}]_" if tela.get("interacao") else ""
+                L += [f"  Tela {n}: {tela.get('texto', '')}{extra}"]
+            L += [""]
+
     if p.get("gancho_semana"):
-        L += ["📅 *GANCHO DA SEMANA*", p["gancho_semana"], ""]
+        L += ["━━━━━━━━━━━━", "📅 *GANCHO DA SEMANA*", p["gancho_semana"], ""]
     if tem_pdf:
-        L += ["📄 PDF com roteiros, legendas e exemplos de como fica cada post:", LINK_PDF]
+        L += ["━━━━━━━━━━━━", "📄 *PDF com os exemplos visuais de cada post, story e reel:*", LINK_PDF]
     return "\n".join(L).strip() + "\n"
 
 

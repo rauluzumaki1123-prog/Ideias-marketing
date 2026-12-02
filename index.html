@@ -3,23 +3,24 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#121110">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Ideias">
 <title>Ideias de Marketing</title>
 <meta name="description" content="Gerador de ideias de marketing para marmoraria e construtora, com pesquisa diária.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💡</text></svg>">
 <style>
+  /* Tema escuro por padrão; o botão 🌓 alterna para o claro */
   :root {
+    --bg: #121110; --card: #1e1c1a; --text: #f1ede7; --muted: #a49d92;
+    --line: #34302b; --accent: #d39a62; --accent-soft: #3a2c1f; --ok: #6cc28f; --on-accent: #1a1410;
+    color-scheme: dark;
+  }
+  :root[data-theme="light"] {
     --bg: #f6f4f1; --card: #ffffff; --text: #1f1d1a; --muted: #6b665e;
-    --line: #e4dfd7; --accent: #8a5a2b; --accent-soft: #f3e8dc; --ok: #2f7a4b;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root:not([data-theme="light"]) {
-      --bg: #161513; --card: #211f1c; --text: #f1ede7; --muted: #a49d92;
-      --line: #35322d; --accent: #d39a62; --accent-soft: #3a2c1f; --ok: #6cc28f;
-    }
-  }
-  :root[data-theme="dark"] {
-    --bg: #161513; --card: #211f1c; --text: #f1ede7; --muted: #a49d92;
-    --line: #35322d; --accent: #d39a62; --accent-soft: #3a2c1f; --ok: #6cc28f;
+    --line: #e4dfd7; --accent: #8a5a2b; --accent-soft: #f3e8dc; --ok: #2f7a4b; --on-accent: #ffffff;
+    color-scheme: light;
   }
   * { box-sizing: border-box; }
   body { margin: 0; background: var(--bg); color: var(--text);
@@ -30,12 +31,12 @@
   nav { display: flex; gap: 6px; margin: 20px 0; flex-wrap: wrap; }
   nav button, .chip { border: 1px solid var(--line); background: var(--card); color: var(--text);
     padding: 8px 14px; border-radius: 999px; cursor: pointer; font: inherit; font-size: .95rem; }
-  nav button[aria-selected="true"], .chip.on { background: var(--accent); color: #fff; border-color: var(--accent); }
+  nav button[aria-selected="true"], .chip.on { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
   .filtros { display: grid; gap: 10px; margin-bottom: 16px; }
   .filtros .linha { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
   .filtros .rot { color: var(--muted); font-size: .85rem; min-width: 70px; }
   .grande { display: block; width: 100%; padding: 14px; border: 0; border-radius: 12px;
-    background: var(--accent); color: #fff; font: inherit; font-size: 1.05rem; font-weight: 600; cursor: pointer; }
+    background: var(--accent); color: var(--on-accent); font: inherit; font-size: 1.05rem; font-weight: 600; cursor: pointer; }
   .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px; margin-top: 14px; }
   .card h3 { margin: 6px 0 8px; font-size: 1.15rem; }
   .tags { display: flex; gap: 6px; flex-wrap: wrap; }
@@ -49,7 +50,7 @@
   .md h2 { font-size: 1.15rem; margin: 22px 0 6px; } .md h3 { font-size: 1.02rem; margin: 14px 0 4px; }
   .md a { color: var(--accent); word-break: break-word; }
   details summary { cursor: pointer; font-weight: 600; }
-  .botao-pdf { display: inline-block; margin-top: 10px; background: var(--accent); color: #fff !important; padding: 8px 14px; border-radius: 8px; text-decoration: none; font-weight: 600; }
+  .botao-pdf { display: inline-block; margin-top: 10px; background: var(--accent); color: var(--on-accent) !important; padding: 8px 14px; border-radius: 8px; text-decoration: none; font-weight: 600; }
   .tema { position: fixed; top: 12px; right: 12px; border: 1px solid var(--line); background: var(--card);
     color: var(--text); border-radius: 999px; width: 38px; height: 38px; cursor: pointer; }
 </style>
@@ -269,6 +270,7 @@ function renderFavoritas() {
 function md(t) {
   const linhas = esc(t).split("\n"); let out = "", lista = false;
   const inline = s => s.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
+    .replace(/(^|\s)_(.+?)_(?=\s|$)/g, "$1<em>$2</em>")
     .replace(/\[([^\]]+)\]\((https?:[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>')
     .replace(/(^|[\s(])(https?:\/\/[^\s)<]+)/g, '$1<a href="$2" target="_blank" rel="noopener">$2</a>');
   for (const l of linhas) {
@@ -337,8 +339,8 @@ document.body.addEventListener("click", e => {
 const temaBtn = document.getElementById("tema");
 const temaSalvo = ler("tema", null); if (temaSalvo) document.documentElement.dataset.theme = temaSalvo;
 temaBtn.onclick = () => {
-  const escuroAgora = document.documentElement.dataset.theme ? document.documentElement.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
-  document.documentElement.dataset.theme = escuroAgora ? "light" : "dark";
+  const claro = document.documentElement.dataset.theme === "light";
+  document.documentElement.dataset.theme = claro ? "dark" : "light";
   gravar("tema", document.documentElement.dataset.theme);
 };
 
