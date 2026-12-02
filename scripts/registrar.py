@@ -254,12 +254,37 @@ def gerar_pdf(p: dict, data_br: str, destino: Path) -> bool:
             return False
 
 
+def registrar_markdown(texto: str, data: str, data_br: str) -> None:
+    """Compatibilidade com o formato antigo (Markdown com títulos ###)."""
+    import re
+    texto = re.sub(r"^# .*\n+", "", texto)
+    (DIARIO / f"{data}.md").write_text(f"# Ideias de marketing — {data_br}\n\n{texto}\n", encoding="utf-8")
+    zap = re.sub(r"\[([^\]]+)\]\((https?://[^)\s]+)\)", r"\1: \2", texto)
+    zap = re.sub(r"\*\*(.+?)\*\*", r"*\1*", zap)
+    zap = re.sub(r"^##\s+(.+)$", lambda m: f"\n*{m.group(1).upper()}*", zap, flags=re.M)
+    zap = re.sub(r"^###\s+(.+)$", r"\n💡 *\1*", zap, flags=re.M)
+    zap = re.sub(r"^\s*[-*]\s+", "• ", zap, flags=re.M)
+    zap = re.sub(r"\n{3,}", "\n\n", zap).strip()
+    (DIARIO / "ultimo.txt").write_text(f"Bom dia! ☀️ Ideias de marketing de hoje ({data_br[:5]}):\n\n{zap}\n", encoding="utf-8")
+    indice = json.loads(INDICE.read_text(encoding="utf-8")) if INDICE.exists() else []
+    indice = [i for i in indice if i["data"] != data]
+    tit = [x.strip() for x in re.findall(r"^###\s+(.+)$", texto, flags=re.M)]
+    indice.insert(0, {"data": data, "arquivo": f"diario/{data}.md", "titulos": tit})
+    INDICE.write_text(json.dumps(indice, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(f"Registrado {data} no formato antigo (Markdown): {len(tit)} ideias, PDF=não. Use o formato JSON de PESQUISA.md para ter o PDF.")
+
+
 # ---------------------------------------------------------------- main
 def main() -> None:
-    p = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
+    bruto = Path(sys.argv[1]).read_text(encoding="utf-8").strip()
     data = sys.argv[2] if len(sys.argv) > 2 else datetime.now(timezone(timedelta(hours=-3))).strftime("%Y-%m-%d")
     a, m, d = data.split("-")
     data_br = f"{d}/{m}/{a}"
+    try:
+        p = json.loads(bruto)
+    except json.JSONDecodeError:
+        registrar_markdown(bruto, data, data_br)  # formato antigo: segue sem PDF
+        return
 
     (DIARIO / f"{data}.md").write_text(f"# Ideias de marketing — {data_br}\n\n{gerar_markdown(p)}", encoding="utf-8")
     pdf = DIARIO / f"{data}.pdf"
