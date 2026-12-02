@@ -53,7 +53,7 @@ Aba **Actions → Enviar ideias do dia → Run workflow** (reenvia a pesquisa ma
 - Ideias fixas do app: lista `IDEIAS` em `index.html`.
 
 ## Enviar pelo seu WhatsApp pessoal (iPhone, app Atalhos)
-Todo dia a pesquisa gera `diario/ultimo.txt`, já formatado para o WhatsApp. Uma automação no iPhone baixa esse texto e envia pelo seu WhatsApp:
+Todo dia a pesquisa gera `diario/ultimo.txt` (resumo formatado para o WhatsApp, com link do PDF) e `diario/ultimo.pdf` (estratégias, roteiros de Reels, posts do feed e Stories com exemplos visuais). Uma automação no iPhone baixa esse texto e envia pelo seu WhatsApp:
 
 1. App **Atalhos** → aba **Automação** → **+** → **Hora do Dia** → 07:45, Diariamente → **Executar Imediatamente** (desligue "Notificar ao Executar").
 2. Nova ação **Obter Conteúdo do URL**, com o endereço:

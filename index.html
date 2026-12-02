@@ -49,6 +49,7 @@
   .md h2 { font-size: 1.15rem; margin: 22px 0 6px; } .md h3 { font-size: 1.02rem; margin: 14px 0 4px; }
   .md a { color: var(--accent); word-break: break-word; }
   details summary { cursor: pointer; font-weight: 600; }
+  .botao-pdf { display: inline-block; margin-top: 10px; background: var(--accent); color: #fff !important; padding: 8px 14px; border-radius: 8px; text-decoration: none; font-weight: 600; }
   .tema { position: fixed; top: 12px; right: 12px; border: 1px solid var(--line); background: var(--card);
     color: var(--text); border-radius: 999px; width: 38px; height: 38px; cursor: pointer; }
 </style>
@@ -292,6 +293,7 @@ async function renderDiario() {
       const [a, m, dia] = d.data.split("-");
       return `<details class="card" ${n === 0 ? "open" : ""} data-arq="${esc(d.arquivo)}">
         <summary>📅 ${dia}/${m}/${a} — ${esc(d.titulos.slice(0, 2).join(" · "))}${d.titulos.length > 2 ? "…" : ""}</summary>
+        ${d.pdf ? `<p><a class="botao-pdf" href="${esc(d.pdf)}" target="_blank" rel="noopener">📄 Abrir PDF com exemplos</a></p>` : ""}
         <div class="md"><p class="por">Carregando…</p></div></details>`;
     }).join("");
     el.querySelectorAll("details").forEach(det => {
