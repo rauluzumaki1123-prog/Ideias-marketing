@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ideias de Marketing</title>
+<meta name="description" content="Gerador de ideias de marketing para marmoraria e construtora, com pesquisa diária.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💡</text></svg>">
+<style>
+  :root {
+    --bg: #f6f4f1; --card: #ffffff; --text: #1f1d1a; --muted: #6b665e;
+    --line: #e4dfd7; --accent: #8a5a2b; --accent-soft: #f3e8dc; --ok: #2f7a4b;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #161513; --card: #211f1c; --text: #f1ede7; --muted: #a49d92;
+      --line: #35322d; --accent: #d39a62; --accent-soft: #3a2c1f; --ok: #6cc28f;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #161513; --card: #211f1c; --text: #f1ede7; --muted: #a49d92;
+    --line: #35322d; --accent: #d39a62; --accent-soft: #3a2c1f; --ok: #6cc28f;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+    font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 20px 16px 60px; }
+  header h1 { margin: 0 0 4px; font-size: 1.6rem; }
+  header p { margin: 0; color: var(--muted); }
+  nav { display: flex; gap: 6px; margin: 20px 0; flex-wrap: wrap; }
+  nav button, .chip { border: 1px solid var(--line); background: var(--card); color: var(--text);
+    padding: 8px 14px; border-radius: 999px; cursor: pointer; font: inherit; font-size: .95rem; }
+  nav button[aria-selected="true"], .chip.on { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .filtros { display: grid; gap: 10px; margin-bottom: 16px; }
+  .filtros .linha { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+  .filtros .rot { color: var(--muted); font-size: .85rem; min-width: 70px; }
+  .grande { display: block; width: 100%; padding: 14px; border: 0; border-radius: 12px;
+    background: var(--accent); color: #fff; font: inherit; font-size: 1.05rem; font-weight: 600; cursor: pointer; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px; margin-top: 14px; }
+  .card h3 { margin: 6px 0 8px; font-size: 1.15rem; }
+  .tags { display: flex; gap: 6px; flex-wrap: wrap; }
+  .tag { background: var(--accent-soft); color: var(--accent); font-size: .78rem; padding: 2px 9px; border-radius: 999px; }
+  .card ol { padding-left: 20px; margin: 8px 0; }
+  .card .por { color: var(--muted); font-size: .92rem; }
+  .acoes { display: flex; gap: 8px; margin-top: 12px; flex-wrap: wrap; }
+  .acoes button, .acoes a { border: 1px solid var(--line); background: transparent; color: var(--text);
+    padding: 7px 12px; border-radius: 8px; cursor: pointer; font: inherit; font-size: .9rem; text-decoration: none; }
+  .vazio { color: var(--muted); text-align: center; padding: 30px 10px; }
+  .md h2 { font-size: 1.15rem; margin: 22px 0 6px; } .md h3 { font-size: 1.02rem; margin: 14px 0 4px; }
+  .md a { color: var(--accent); word-break: break-word; }
+  details summary { cursor: pointer; font-weight: 600; }
+  .tema { position: fixed; top: 12px; right: 12px; border: 1px solid var(--line); background: var(--card);
+    color: var(--text); border-radius: 999px; width: 38px; height: 38px; cursor: pointer; }
+</style>
+</head>
+<body>
+<button class="tema" id="tema" title="Alternar tema">🌓</button>
+<div class="wrap">
+  <header>
+    <h1>💡 Ideias de Marketing</h1>
+    <p>Para marmoraria e construtora — ideias práticas e a pesquisa nova de cada dia.</p>
+  </header>
+
+  <nav role="tablist">
+    <button role="tab" data-aba="gerador" aria-selected="true">🎲 Gerar ideia</button>
+    <button role="tab" data-aba="todas">📚 Todas</button>
+    <button role="tab" data-aba="favoritas">⭐ Favoritas</button>
+    <button role="tab" data-aba="diario">📰 Pesquisa diária</button>
+  </nav>
+
+  <section id="aba-gerador">
+    <div class="filtros">
+      <div class="linha"><span class="rot">Negócio</span><span id="f-negocio"></span></div>
+      <div class="linha"><span class="rot">Canal</span><span id="f-canal"></span></div>
+      <div class="linha"><span class="rot">Custo</span><span id="f-custo"></span></div>
+    </div>
+    <button class="grande" id="sortear">Me dá uma ideia!</button>
+    <div id="sorteada"></div>
+  </section>
+
+  <section id="aba-todas" hidden><div id="lista-todas"></div></section>
+  <section id="aba-favoritas" hidden><div id="lista-favoritas"></div></section>
+  <section id="aba-diario" hidden><div id="lista-diario"><p class="vazio">Carregando…</p></div></section>
+</div>
+
+<script>
+const IDEIAS = [
+  // ---------- MARMORARIA ----------
+  { id: 1, negocio: "Marmoraria", canal: "Instagram", custo: "Baixo", titulo: "Reels de antes e depois da cozinha",
+    passos: ["Fotografe/filme a cozinha antes da troca da bancada, sempre do mesmo ângulo.", "Grave a instalação em clipes curtos (corte, encaixe, acabamento).", "Monte um Reels de 15-30s com transição no 'depois' e música em alta.", "Legenda: nome da pedra, bairro e 'peça seu orçamento no WhatsApp'."],
+    porque: "Transformações visuais são o formato com mais compartilhamento no setor de casa/decoração; o cliente se imagina no lugar." },
+  { id: 2, negocio: "Marmoraria", canal: "Instagram", custo: "Baixo", titulo: "Série 'Conheça a pedra'",
+    passos: ["Escolha 1 pedra por semana (ex.: Branco Itaúnas, Preto São Gabriel, quartzo).", "Mostre a chapa inteira, a textura de perto e uma aplicação pronta.", "Explique em 3 pontos: onde usar, cuidados e faixa de preço.", "Salve tudo num destaque 'Catálogo'."],
+    porque: "Responde às dúvidas mais comuns antes do orçamento e posiciona a empresa como especialista." },
+  { id: 3, negocio: "Marmoraria", canal: "Google", custo: "Baixo", titulo: "Google Meu Negócio turbinado",
+    passos: ["Complete 100% do perfil: horário, fotos da fábrica, do showroom e de obras.", "Poste 1 foto de obra por semana com a cidade/bairro na descrição.", "Responda TODAS as avaliações em até 24h.", "Cadastre os produtos: bancadas, pias esculpidas, escadas, soleiras."],
+    porque: "Quem pesquisa 'marmoraria perto de mim' já quer comprar; perfis completos e ativos aparecem mais no mapa." },
+  { id: 4, negocio: "Marmoraria", canal: "Indicação", custo: "Baixo", titulo: "Pedido de avaliação na entrega",
+    passos: ["Crie um link curto para avaliação no Google (ex.: g.page/r/...).", "Imprima um cartão com QR Code e deixe na obra ao final da instalação.", "Mande no WhatsApp 2 dias depois: 'Ficou como você imaginou? Sua avaliação ajuda muito!'", "Peça para mencionarem o tipo de pedra na avaliação."],
+    porque: "Avaliações com fotos e palavras-chave melhoram o ranqueamento local e a conversão." },
+  { id: 5, negocio: "Marmoraria", canal: "Parcerias", custo: "Médio", titulo: "Café da manhã para arquitetos no showroom",
+    passos: ["Liste 15-20 arquitetos e designers de interiores da região (Instagram ajuda).", "Convide para um café com apresentação das pedras novas e tendências.", "Entregue um mostruário pequeno com amostras e seu contato.", "Mande fotos do evento depois e marque quem foi."],
+    porque: "Arquitetos especificam a pedra; um parceiro ativo pode trazer dezenas de obras por ano." },
+  { id: 6, negocio: "Marmoraria", canal: "Parcerias", custo: "Baixo", titulo: "Kit de amostras para profissionais",
+    passos: ["Monte caixinhas com 6-8 amostras das pedras mais vendidas, com nome e preço por m².", "Entregue pessoalmente a arquitetos, lojas de móveis planejados e construtores.", "Inclua um QR Code para o catálogo digital.", "Faça follow-up em 15 dias."],
+    porque: "Quem tem sua amostra na mesa lembra de você na hora de especificar." },
+  { id: 7, negocio: "Marmoraria", canal: "WhatsApp", custo: "Baixo", titulo: "Orçamento em até 2 horas",
+    passos: ["Crie mensagens prontas no WhatsApp Business (medidas, fotos, tipo de pedra).", "Peça foto da cozinha + medidas aproximadas logo no primeiro contato.", "Responda com 2-3 opções de pedra (econômica, intermediária, premium).", "Anuncie isso: 'Orçamento em até 2h'."],
+    porque: "Em serviços, quem responde primeiro costuma fechar; oferecer opções aumenta o ticket médio." },
+  { id: 8, negocio: "Marmoraria", canal: "WhatsApp", custo: "Baixo", titulo: "Follow-up dos orçamentos parados",
+    passos: ["Marque com etiquetas: 'orçamento enviado', 'negociando', 'fechado'.", "Após 3 dias sem resposta, mande uma foto de obra parecida com a dele.", "Após 7 dias, ofereça uma condição (ex.: instalação da soleira grátis) com prazo.", "Registre o motivo de quem não fechou."],
+    porque: "Grande parte das vendas perdidas é só falta de retorno; um follow-up educado recupera clientes." },
+  { id: 9, negocio: "Marmoraria", canal: "Instagram", custo: "Baixo", titulo: "Bastidores da fábrica",
+    passos: ["Filme o corte da chapa na serra, o polimento e a pia esculpida sendo feita.", "Mostre a equipe pelo nome — pessoas geram confiança.", "Use em Stories diários e em 1 Reels por semana.", "Termine com 'Esta peça vai para uma casa em [bairro]'."],
+    porque: "Vídeos de processo/'como é feito' prendem atenção e mostram qualidade e capacidade técnica." },
+  { id: 10, negocio: "Marmoraria", canal: "Anúncios", custo: "Médio", titulo: "Anúncio local de raio 10 km",
+    passos: ["Use seu melhor Reels de antes/depois como anúncio no Meta Ads.", "Segmente raio de 10-15 km, 28-60 anos, interesses em reforma e decoração.", "Objetivo: mensagens no WhatsApp. Comece com R$ 20-30/dia.", "Troque o criativo a cada 2-3 semanas."],
+    porque: "Anúncios de mensagem com vídeo real de obra têm custo por contato baixo em negócios locais." },
+  { id: 11, negocio: "Marmoraria", canal: "Presencial", custo: "Baixo", titulo: "Placa na obra",
+    passos: ["Faça uma placa/adesivo 'Bancadas por [sua marca]' com telefone e QR Code.", "Peça autorização para deixar durante a obra (ofereça um desconto em troca).", "Fotografe a placa e poste marcando o bairro."],
+    porque: "Vizinhos reformam em ondas; a obra vira um outdoor no lugar certo." },
+  { id: 12, negocio: "Marmoraria", canal: "Indicação", custo: "Baixo", titulo: "Programa 'Indique e ganhe'",
+    passos: ["Ofereça um brinde ao cliente que indicar (kit de limpeza de pedra, tábua de corte em mármore).", "Dê ao indicado um benefício também (ex.: acabamento de borda grátis).", "Divulgue no pós-venda e no cartão de agradecimento."],
+    porque: "Indicação é o canal mais barato e com maior taxa de fechamento em marmoraria." },
+  { id: 13, negocio: "Marmoraria", canal: "Instagram", custo: "Baixo", titulo: "Aproveite as sobras: produtos pequenos",
+    passos: ["Transforme retalhos em tábuas de frios, porta-copos, bandejas e nichos.", "Venda no Instagram e use como brinde para clientes e arquitetos.", "Poste: 'Do retalho à sua mesa'."],
+    porque: "Gera receita extra, conteúdo bonito e um motivo para pessoas que ainda não vão reformar seguirem você." },
+  { id: 14, negocio: "Marmoraria", canal: "Instagram", custo: "Baixo", titulo: "Dicas de cuidado e limpeza",
+    passos: ["Grave vídeos curtos: 'O que nunca usar no mármore', 'Granito mancha?', 'Quartzo x granito'.", "Responda dúvidas reais que chegam no WhatsApp.", "Fixe os melhores no perfil."],
+    porque: "Conteúdo educativo é salvo e compartilhado e atrai quem está pesquisando antes de comprar." },
+  { id: 15, negocio: "Marmoraria", canal: "Google", custo: "Médio", titulo: "Google Ads para buscas com intenção",
+    passos: ["Anuncie apenas para termos como 'marmoraria em [cidade]', 'bancada de granito preço'.", "Use extensão de chamada e de local.", "Negative termos como 'curso', 'emprego', 'o que é'.", "Comece com R$ 15-25/dia e meça ligações."],
+    porque: "Quem busca no Google já está pronto para orçar — é o lead mais quente." },
+  { id: 16, negocio: "Marmoraria", canal: "Presencial", custo: "Médio", titulo: "Parceria com lojas de planejados",
+    passos: ["Visite lojas de móveis planejados e cozinhas da região.", "Ofereça comissão ou condição especial para clientes deles.", "Deixe amostras e um display pequeno na loja."],
+    porque: "O cliente que fecha a cozinha planejada precisa da bancada logo em seguida." },
+  { id: 17, negocio: "Marmoraria", canal: "Instagram", custo: "Baixo", titulo: "Enquete 'Qual pedra você escolheria?'",
+    passos: ["Poste nos Stories 2 opções de pedra para a mesma cozinha.", "Revele qual o cliente escolheu no dia seguinte.", "Responda quem votou com uma mensagem amigável."],
+    porque: "Interação nos Stories aumenta o alcance e abre conversas com potenciais clientes." },
+  { id: 18, negocio: "Marmoraria", canal: "Indicação", custo: "Baixo", titulo: "Pós-venda de 6 meses",
+    passos: ["Agende um lembrete de 6 meses após a instalação.", "Mande mensagem com dica de manutenção e pergunte se está tudo certo.", "Ofereça impermeabilização/revitalização com desconto."],
+    porque: "Gera venda recorrente e lembra o cliente de indicar você." },
+
+  // ---------- CONSTRUTORA ----------
+  { id: 31, negocio: "Construtora", canal: "Instagram", custo: "Baixo", titulo: "Diário de obra semanal",
+    passos: ["Escolha 1 obra e poste a evolução toda semana (fundação até a entrega).", "Mostre sempre o mesmo ângulo para comparar.", "No final, faça um Reels com o timelapse completo."],
+    porque: "Acompanhar a obra cria expectativa e prova que a construtora cumpre prazo." },
+  { id: 32, negocio: "Construtora", canal: "Instagram", custo: "Baixo", titulo: "Depoimento em vídeo na entrega das chaves",
+    passos: ["Grave o cliente recebendo as chaves (com autorização).", "Faça 3 perguntas: como foi, o que mais gostou, recomendaria?", "Use como anúncio e no destaque 'Clientes'."],
+    porque: "Prova social em vídeo é o que mais reduz o medo de contratar uma obra." },
+  { id: 33, negocio: "Construtora", canal: "Instagram", custo: "Baixo", titulo: "Erros que encarecem a obra",
+    passos: ["Série de vídeos: 'Erro nº 1: começar sem projeto', 'Erro nº 2: escolher pelo menor preço'…", "Fale direto para a câmera, de capacete, na obra.", "Finalize com 'Quer fazer certo? Fala com a gente'."],
+    porque: "Conteúdo sobre como evitar prejuízo gera muito salvamento e atrai quem está planejando construir." },
+  { id: 34, negocio: "Construtora", canal: "Presencial", custo: "Médio", titulo: "Obra aberta (open house)",
+    passos: ["Em uma obra quase pronta, faça um sábado de visitação com o cliente autorizando.", "Convide vizinhos, seguidores e corretores.", "Ofereça café e mostre materiais e acabamentos — parceria com a marmoraria!"],
+    porque: "Ver a qualidade pessoalmente converte muito melhor que fotos." },
+  { id: 35, negocio: "Construtora", canal: "Parcerias", custo: "Baixo", titulo: "Parceria com corretores e imobiliárias",
+    passos: ["Ofereça aos corretores um serviço de reforma para imóveis que estão à venda.", "Monte um 'pacote valorização' (pintura, piso, bancada) com preço fechado.", "Pague comissão por indicação."],
+    porque: "Imóvel reformado vende mais rápido; o corretor vira um canal fixo de clientes." },
+  { id: 36, negocio: "Construtora", canal: "Google", custo: "Baixo", titulo: "Portfólio no Google com cidade e bairro",
+    passos: ["Poste cada obra entregue no Google Meu Negócio com 5+ fotos.", "Escreva: 'Casa térrea de 120 m² no bairro X, entregue em 8 meses'.", "Peça avaliação ao cliente no dia da entrega."],
+    porque: "Melhora o SEO local para buscas como 'construtora em [cidade]'." },
+  { id: 37, negocio: "Construtora", canal: "WhatsApp", custo: "Baixo", titulo: "Relatório semanal para o cliente",
+    passos: ["Toda sexta, mande ao cliente fotos e um resumo do que foi feito na semana.", "Use um modelo bonito (Canva).", "Ao final, peça indicação: 'Conhece alguém que pensa em construir?'"],
+    porque: "Transparência gera confiança, reduz conflitos e transforma clientes em promotores." },
+  { id: 38, negocio: "Construtora", canal: "Anúncios", custo: "Médio", titulo: "Anúncio para quem tem terreno",
+    passos: ["Crie um anúncio: 'Tem um terreno parado? Veja quanto custa construir'.", "Leve para o WhatsApp ou um formulário com perguntas (tamanho do terreno, cidade, orçamento).", "Segmente a região e interesses em construção/financiamento."],
+    porque: "Filtra leads qualificados e fala com uma dor clara do público." },
+  { id: 39, negocio: "Construtora", canal: "Instagram", custo: "Baixo", titulo: "Quanto custa construir em [ano]?",
+    passos: ["Faça um carrossel com a faixa de custo por m² na sua região (padrão simples, médio, alto).", "Explique o que entra e o que não entra no preço.", "Cite o CUB do seu estado como referência."],
+    porque: "É uma das perguntas mais buscadas; responder com transparência atrai clientes sérios." },
+  { id: 40, negocio: "Construtora", canal: "Indicação", custo: "Baixo", titulo: "Brinde de entrega marcante",
+    passos: ["Entregue as chaves com um kit: placa com o nome da família, planta emoldurada ou tábua de mármore.", "Fotografe o momento e poste (com autorização).", "Inclua cartões para o cliente indicar amigos."],
+    porque: "Um momento emocionante é compartilhado espontaneamente e lembra de você." },
+  { id: 41, negocio: "Construtora", canal: "Parcerias", custo: "Baixo", titulo: "Correspondente bancário / financiamento",
+    passos: ["Feche parceria com um correspondente da Caixa ou banco.", "Divulgue: 'Ajudamos você com o financiamento da sua construção'.", "Faça uma live ou post explicando o passo a passo."],
+    porque: "O financiamento é a maior barreira; resolver isso destrava vendas." },
+  { id: 42, negocio: "Construtora", canal: "Presencial", custo: "Baixo", titulo: "Panfleto nos vizinhos da obra",
+    passos: ["Ao iniciar uma obra, entregue aos vizinhos um cartão pedindo desculpas pelo barulho.", "Inclua seu contato e um benefício para quem quiser reformar.", "Mantenha a obra limpa e organizada — é seu cartão de visitas."],
+    porque: "Gera simpatia e capta clientes que já viram a qualidade de perto." },
+  { id: 43, negocio: "Construtora", canal: "Google", custo: "Baixo", titulo: "Site simples com obras e orçamento",
+    passos: ["Crie uma página (pode ser gratuita) com portfólio, depoimentos e botão de WhatsApp.", "Uma página por serviço: construção, reforma, ampliação.", "Coloque o link na bio e no Google."],
+    porque: "Passa profissionalismo e aparece em buscas no Google." },
+
+  // ---------- AMBOS ----------
+  { id: 61, negocio: "Ambos", canal: "Parcerias", custo: "Baixo", titulo: "Parceria marmoraria + construtora",
+    passos: ["A construtora indica a marmoraria e vice-versa, com condição especial ao cliente.", "Façam posts juntos mostrando a obra completa.", "Criem um 'pacote obra pronta' com preço combinado."],
+    porque: "Atendem o mesmo cliente em momentos diferentes da obra — a indicação é natural." },
+  { id: 62, negocio: "Ambos", canal: "Instagram", custo: "Baixo", titulo: "Responda dúvidas com vídeo",
+    passos: ["Junte as 10 perguntas mais feitas no WhatsApp.", "Grave 1 vídeo de 30-60s por pergunta.", "Quando alguém perguntar de novo, mande o link do vídeo."],
+    porque: "Economiza tempo de atendimento e vira conteúdo infinito." },
+  { id: 63, negocio: "Ambos", canal: "Presencial", custo: "Médio", titulo: "Feira de casa e construção da cidade",
+    passos: ["Participe com estande pequeno ou dividido com parceiro.", "Leve amostras/maquetes e um sorteio que capta WhatsApp.", "Faça follow-up de todos os contatos na semana seguinte."],
+    porque: "Concentra em um fim de semana pessoas que estão planejando obra." },
+  { id: 64, negocio: "Ambos", canal: "Instagram", custo: "Baixo", titulo: "Aproveite datas: Dia das Mães, Natal, Black Friday",
+    passos: ["Monte um calendário de datas no começo do mês.", "Crie uma oferta temática (ex.: 'Cozinha nova para o Natal — pedido até dia 20').", "Use contagem regressiva nos Stories."],
+    porque: "Prazo e motivo criam urgência e aceleram decisões adiadas." },
+  { id: 65, negocio: "Ambos", canal: "WhatsApp", custo: "Baixo", titulo: "Lista de transmissão com novidades",
+    passos: ["Peça permissão aos clientes e arquitetos para mandar novidades.", "Envie no máximo 2x por mês: obra nova, pedra nova, promoção.", "Sempre com foto bonita e uma frase curta."],
+    porque: "Mantém sua marca na memória sem custo de anúncio." },
+  { id: 66, negocio: "Ambos", canal: "Anúncios", custo: "Médio", titulo: "Remarketing para quem viu seus vídeos",
+    passos: ["No Meta Ads, crie um público de quem assistiu 50%+ dos seus Reels.", "Mostre a esse público depoimentos e uma oferta.", "Orçamento pequeno (R$ 10/dia) já funciona."],
+    porque: "Quem já viu seu trabalho converte muito mais barato do que um público frio." },
+];
+
+const NEGOCIOS = ["Todos", "Marmoraria", "Construtora"];
+const CANAIS = ["Todos", ...new Set(IDEIAS.map(i => i.canal))];
+const CUSTOS = ["Todos", "Baixo", "Médio"];
+const filtro = { negocio: "Todos", canal: "Todos", custo: "Todos" };
+
+const ler = (k, padrao) => { try { return JSON.parse(localStorage.getItem(k)) ?? padrao; } catch { return padrao; } };
+const gravar = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
+let favoritas = new Set(ler("favoritas", []));
+
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+function textoIdeia(i) {
+  return `💡 *${i.titulo}* (${i.negocio})\n\n` + i.passos.map((p, n) => `${n + 1}. ${p}`).join("\n") + `\n\nPor que funciona: ${i.porque}`;
+}
+
+function cartao(i) {
+  const fav = favoritas.has(i.id);
+  return `<article class="card">
+    <div class="tags"><span class="tag">${esc(i.negocio)}</span><span class="tag">${esc(i.canal)}</span><span class="tag">Custo ${esc(i.custo.toLowerCase())}</span></div>
+    <h3>${esc(i.titulo)}</h3>
+    <ol>${i.passos.map(p => `<li>${esc(p)}</li>`).join("")}</ol>
+    <p class="por"><strong>Por que funciona:</strong> ${esc(i.porque)}</p>
+    <div class="acoes">
+      <button data-fav="${i.id}">${fav ? "★ Favorita" : "☆ Favoritar"}</button>
+      <a target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(textoIdeia(i))}">Enviar no WhatsApp</a>
+      <button data-copiar="${i.id}">Copiar</button>
+    </div>
+  </article>`;
+}
+
+function passaFiltro(i) {
+  return (filtro.negocio === "Todos" || i.negocio === filtro.negocio || i.negocio === "Ambos")
+    && (filtro.canal === "Todos" || i.canal === filtro.canal)
+    && (filtro.custo === "Todos" || i.custo === filtro.custo);
+}
+
+function chips(id, opcoes, chave) {
+  const el = document.getElementById(id);
+  el.innerHTML = opcoes.map(o => `<button class="chip ${filtro[chave] === o ? "on" : ""}" data-v="${esc(o)}">${esc(o)}</button>`).join(" ");
+  el.onclick = e => { const b = e.target.closest("[data-v]"); if (!b) return; filtro[chave] = b.dataset.v; chips(id, opcoes, chave); renderTodas(); };
+}
+
+let ultima = null;
+function sortear() {
+  const opcoes = IDEIAS.filter(passaFiltro).filter(i => i.id !== ultima);
+  const el = document.getElementById("sorteada");
+  if (!opcoes.length) { el.innerHTML = `<p class="vazio">Nenhuma ideia com esses filtros.</p>`; return; }
+  const i = opcoes[Math.floor(Math.random() * opcoes.length)];
+  ultima = i.id;
+  el.innerHTML = cartao(i);
+}
+
+function renderTodas() {
+  const l = IDEIAS.filter(passaFiltro);
+  document.getElementById("lista-todas").innerHTML = `<p class="por">${l.length} ideias (use os filtros da aba "Gerar ideia")</p>` + l.map(cartao).join("");
+}
+function renderFavoritas() {
+  const l = IDEIAS.filter(i => favoritas.has(i.id));
+  document.getElementById("lista-favoritas").innerHTML = l.length ? l.map(cartao).join("") : `<p class="vazio">Nenhuma favorita ainda. Toque em ☆ numa ideia para guardar aqui.</p>`;
+}
+
+// Markdown simples (títulos, listas, negrito, links) para a pesquisa diária
+function md(t) {
+  const linhas = esc(t).split("\n"); let out = "", lista = false;
+  const inline = s => s.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
+    .replace(/\[([^\]]+)\]\((https?:[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>')
+    .replace(/(^|[\s(])(https?:\/\/[^\s)<]+)/g, '$1<a href="$2" target="_blank" rel="noopener">$2</a>');
+  for (const l of linhas) {
+    const item = l.match(/^\s*(?:[-*]|\d+\.)\s+(.*)/);
+    if (item) { if (!lista) { out += "<ul>"; lista = true; } out += `<li>${inline(item[1])}</li>`; continue; }
+    if (lista) { out += "</ul>"; lista = false; }
+    const h = l.match(/^(#{1,3})\s+(.*)/);
+    if (h) out += `<h${h[1].length + 1}>${inline(h[2])}</h${h[1].length + 1}>`;
+    else if (l.trim()) out += `<p>${inline(l)}</p>`;
+  }
+  return out + (lista ? "</ul>" : "");
+}
+
+let diarioCarregado = false;
+async function renderDiario() {
+  if (diarioCarregado) return;
+  const el = document.getElementById("lista-diario");
+  try {
+    const indice = await (await fetch("diario/index.json", { cache: "no-store" })).json();
+    if (!indice.length) { el.innerHTML = `<p class="vazio">A primeira pesquisa diária ainda não rodou. Ela aparece aqui todo dia de manhã.</p>`; return; }
+    el.innerHTML = indice.map((d, n) => {
+      const [a, m, dia] = d.data.split("-");
+      return `<details class="card" ${n === 0 ? "open" : ""} data-arq="${esc(d.arquivo)}">
+        <summary>📅 ${dia}/${m}/${a} — ${esc(d.titulos.slice(0, 2).join(" · "))}${d.titulos.length > 2 ? "…" : ""}</summary>
+        <div class="md"><p class="por">Carregando…</p></div></details>`;
+    }).join("");
+    el.querySelectorAll("details").forEach(det => {
+      const carregar = async () => {
+        if (det.dataset.ok) return; det.dataset.ok = 1;
+        const txt = await (await fetch(det.dataset.arq, { cache: "no-store" })).text();
+        det.querySelector(".md").innerHTML = md(txt.replace(/^# .*\n/, ""));
+      };
+      if (det.open) carregar();
+      det.addEventListener("toggle", () => det.open && carregar());
+    });
+    diarioCarregado = true;
+  } catch {
+    el.innerHTML = `<p class="vazio">Não consegui carregar a pesquisa diária. Ela funciona quando o app está publicado (GitHub Pages) — enquanto isso, as ideias chegam por mensagem todo dia.</p>`;
+  }
+}
+
+document.querySelector("nav").onclick = e => {
+  const b = e.target.closest("[data-aba]"); if (!b) return;
+  document.querySelectorAll("nav button").forEach(x => x.setAttribute("aria-selected", x === b));
+  document.querySelectorAll("section[id^=aba-]").forEach(s => s.hidden = s.id !== "aba-" + b.dataset.aba);
+  ({ todas: renderTodas, favoritas: renderFavoritas, diario: renderDiario }[b.dataset.aba] || (() => {}))();
+};
+
+document.body.addEventListener("click", e => {
+  const f = e.target.closest("[data-fav]");
+  if (f) {
+    const id = +f.dataset.fav;
+    favoritas.has(id) ? favoritas.delete(id) : favoritas.add(id);
+    gravar("favoritas", [...favoritas]);
+    document.querySelectorAll(`[data-fav="${id}"]`).forEach(b => b.textContent = favoritas.has(id) ? "★ Favorita" : "☆ Favoritar");
+    if (!document.getElementById("aba-favoritas").hidden) renderFavoritas();
+  }
+  const c = e.target.closest("[data-copiar]");
+  if (c) {
+    const i = IDEIAS.find(x => x.id === +c.dataset.copiar);
+    navigator.clipboard?.writeText(textoIdeia(i)).then(() => { c.textContent = "Copiado ✓"; setTimeout(() => c.textContent = "Copiar", 1500); });
+  }
+});
+
+const temaBtn = document.getElementById("tema");
+const temaSalvo = ler("tema", null); if (temaSalvo) document.documentElement.dataset.theme = temaSalvo;
+temaBtn.onclick = () => {
+  const escuroAgora = document.documentElement.dataset.theme ? document.documentElement.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+  document.documentElement.dataset.theme = escuroAgora ? "light" : "dark";
+  gravar("tema", document.documentElement.dataset.theme);
+};
+
+chips("f-negocio", NEGOCIOS, "negocio");
+chips("f-canal", CANAIS, "canal");
+chips("f-custo", CUSTOS, "custo");
+document.getElementById("sortear").onclick = sortear;
+</script>
+</body>
+</html>

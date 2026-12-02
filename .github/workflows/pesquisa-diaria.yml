@@ -1,0 +1,44 @@
+name: Pesquisa diária de marketing
+
+on:
+  schedule:
+    - cron: "17 10 * * *"   # todo dia às 07:17 (horário de Brasília)
+  workflow_dispatch: {}      # permite rodar manualmente pela aba Actions
+
+permissions:
+  contents: write
+
+jobs:
+  pesquisar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar dependências
+        run: pip install -r requirements.txt
+
+      - name: Pesquisar ideias e enviar
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          EMAIL_REMETENTE: ${{ secrets.EMAIL_REMETENTE }}
+          EMAIL_SENHA_APP: ${{ secrets.EMAIL_SENHA_APP }}
+          EMAIL_DESTINO: ${{ secrets.EMAIL_DESTINO }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          CALLMEBOT_PHONE: ${{ secrets.CALLMEBOT_PHONE }}
+          CALLMEBOT_APIKEY: ${{ secrets.CALLMEBOT_APIKEY }}
+          LINK_APP: ${{ vars.LINK_APP }}
+        run: python scripts/pesquisa_diaria.py
+
+      - name: Salvar resultado no repositório
+        if: always()
+        run: |
+          git config user.name "pesquisa-diaria-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add diario/
+          git diff --cached --quiet || git commit -m "Ideias do dia $(TZ=America/Sao_Paulo date +%d/%m/%Y)"
+          git push
