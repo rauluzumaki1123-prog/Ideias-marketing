@@ -1,18 +1,14 @@
 # 💡 Ideias de Marketing — Marmoraria e Construtora
 
-Duas partes:
+Tudo gratuito:
 
 1. **App** (`index.html`): gerador de ideias com filtros (negócio, canal, custo), favoritas, botão "Enviar no WhatsApp" e a aba **Pesquisa diária**.
-2. **Pesquisa diária automática** (`.github/workflows/pesquisa-diaria.yml`): todo dia às 07:17 (Brasília) o Claude pesquisa na web ideias atuais que deram resultado, salva em `diario/` e envia para sua namorada.
+2. **Pesquisa diária**: uma tarefa agendada do Claude Code (incluída no seu plano do Claude, sem API paga) pesquisa na web todo dia às 07:17 seguindo o roteiro de `PESQUISA.md`, e salva o resultado em `diario/`.
+3. **Envio** (`.github/workflows/pesquisa-diaria.yml`): quando uma pesquisa nova é salva, o GitHub Actions envia para sua namorada pelos canais configurados abaixo.
 
 ## Configuração (uma vez só)
 
-No GitHub: **Settings → Secrets and variables → Actions → New repository secret**.
-
-### Obrigatório
-| Secret | O que é |
-|---|---|
-| `ANTHROPIC_API_KEY` | Chave da API do Claude — crie em https://console.anthropic.com (cada pesquisa custa alguns centavos de dólar) |
+Abra https://github.com/rauluzumaki1123-prog/ideias-marketing/settings/secrets/actions e toque em **New repository secret** para cada item.
 
 ### Escolha um ou mais canais de envio
 
@@ -48,17 +44,10 @@ O WhatsApp recebe um resumo com os títulos; o texto completo vai por e-mail/Tel
 **Settings → Pages → Deploy from a branch** → escolha o branch e a pasta `/ (root)`.
 Depois, em **Settings → Secrets and variables → Actions → Variables**, crie `LINK_APP` com o endereço do site — ele vai junto na mensagem do WhatsApp.
 
-## Testar agora
-Aba **Actions → Pesquisa diária de marketing → Run workflow**.
-
-## Rodar no computador
-```bash
-pip install -r requirements.txt
-export ANTHROPIC_API_KEY=...
-python scripts/pesquisa_diaria.py
-```
+## Testar o envio
+Aba **Actions → Enviar ideias do dia → Run workflow** (reenvia a pesquisa mais recente).
 
 ## Personalizar
-- Temas de cada dia da semana e o pedido feito ao Claude: `scripts/pesquisa_diaria.py` (`TEMAS_DO_DIA` e `montar_pedido`).
-- Horário: linha `cron` no workflow (está em UTC; 10:17 UTC = 07:17 em Brasília).
+- Temas de cada dia, o que pesquisar e o formato: `PESQUISA.md`.
+- Horário: na lista de tarefas agendadas do Claude Code.
 - Ideias fixas do app: lista `IDEIAS` em `index.html`.
