@@ -22,7 +22,7 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parent.parent
 DIARIO = RAIZ / "diario"
 INDICE = DIARIO / "index.json"
-LINK_PDF = "https://rauluzumaki1123-prog.github.io/ideias-marketing/diario/ultimo.pdf"
+LINK_PDF = "https://rauluzumaki1123-prog.github.io/Ideias-marketing/diario/ultimo.pdf"
 
 ICONE = {"Marmoraria": "🪨", "Construtora": "🏗️"}
 
