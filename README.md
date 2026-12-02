@@ -51,3 +51,11 @@ Aba **Actions → Enviar ideias do dia → Run workflow** (reenvia a pesquisa ma
 - Temas de cada dia, o que pesquisar e o formato: `PESQUISA.md`.
 - Horário: na lista de tarefas agendadas do Claude Code.
 - Ideias fixas do app: lista `IDEIAS` em `index.html`.
+
+## Enviar pelo seu WhatsApp pessoal (iPhone, app Atalhos)
+Todo dia a pesquisa gera `diario/ultimo.txt`, já formatado para o WhatsApp. Uma automação no iPhone baixa esse texto e envia pelo seu WhatsApp:
+
+1. App **Atalhos** → aba **Automação** → **+** → **Hora do Dia** → 07:45, Diariamente → **Executar Imediatamente** (desligue "Notificar ao Executar").
+2. Nova ação **Obter Conteúdo do URL**, com o endereço:
+   `https://raw.githubusercontent.com/rauluzumaki1123-prog/ideias-marketing/claude/eager-curie-g5znf6/diario/ultimo.txt`
+3. Ação **Enviar Mensagem via WhatsApp**: mensagem = "Conteúdo do URL", destinatário = ela.
