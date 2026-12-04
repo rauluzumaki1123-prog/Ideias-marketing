@@ -115,9 +115,9 @@ const IDEIAS = [
   { id: 9, negocio: "Marmoraria", canal: "Instagram", custo: "Baixo", titulo: "Bastidores da fábrica",
     passos: ["Filme o corte da chapa na serra, o polimento e a pia esculpida sendo feita.", "Mostre a equipe pelo nome — pessoas geram confiança.", "Use em Stories diários e em 1 Reels por semana.", "Termine com 'Esta peça vai para uma casa em [bairro]'."],
     porque: "Vídeos de processo/'como é feito' prendem atenção e mostram qualidade e capacidade técnica." },
-  { id: 10, negocio: "Marmoraria", canal: "Anúncios", custo: "Médio", titulo: "Anúncio local de raio 10 km",
-    passos: ["Use seu melhor Reels de antes/depois como anúncio no Meta Ads.", "Segmente raio de 10-15 km, 28-60 anos, interesses em reforma e decoração.", "Objetivo: mensagens no WhatsApp. Comece com R$ 20-30/dia.", "Troque o criativo a cada 2-3 semanas."],
-    porque: "Anúncios de mensagem com vídeo real de obra têm custo por contato baixo em negócios locais." },
+  { id: 10, negocio: "Marmoraria", canal: "Instagram", custo: "Baixo", titulo: "Collab com o arquiteto do projeto",
+    passos: ["Ao terminar uma obra especificada por um arquiteto, grave um Reels mostrando a bancada pronta.", "Publique como 'Collab' do Instagram, convidando o arquiteto como coautor.", "Na legenda, cite o projeto e agradeça a parceria.", "Peça ao cliente para repostar nos Stories."],
+    porque: "O post aparece para os seguidores dos dois perfis ao mesmo tempo — alcance novo sem pagar nada." },
   { id: 11, negocio: "Marmoraria", canal: "Presencial", custo: "Baixo", titulo: "Placa na obra",
     passos: ["Faça uma placa/adesivo 'Bancadas por [sua marca]' com telefone e QR Code.", "Peça autorização para deixar durante a obra (ofereça um desconto em troca).", "Fotografe a placa e poste marcando o bairro."],
     porque: "Vizinhos reformam em ondas; a obra vira um outdoor no lugar certo." },
@@ -130,9 +130,9 @@ const IDEIAS = [
   { id: 14, negocio: "Marmoraria", canal: "Instagram", custo: "Baixo", titulo: "Dicas de cuidado e limpeza",
     passos: ["Grave vídeos curtos: 'O que nunca usar no mármore', 'Granito mancha?', 'Quartzo x granito'.", "Responda dúvidas reais que chegam no WhatsApp.", "Fixe os melhores no perfil."],
     porque: "Conteúdo educativo é salvo e compartilhado e atrai quem está pesquisando antes de comprar." },
-  { id: 15, negocio: "Marmoraria", canal: "Google", custo: "Médio", titulo: "Google Ads para buscas com intenção",
-    passos: ["Anuncie apenas para termos como 'marmoraria em [cidade]', 'bancada de granito preço'.", "Use extensão de chamada e de local.", "Negative termos como 'curso', 'emprego', 'o que é'.", "Comece com R$ 15-25/dia e meça ligações."],
-    porque: "Quem busca no Google já está pronto para orçar — é o lead mais quente." },
+  { id: 15, negocio: "Marmoraria", canal: "Instagram", custo: "Baixo", titulo: "Destaques que vendem por você",
+    passos: ["Crie destaques: Cozinhas, Banheiros, Escadas, Pedras, Clientes, Como orçar.", "Use capas iguais, na cor da marca.", "Em 'Como orçar', explique em 3 telas o que mandar no WhatsApp.", "Atualize sempre que postar obra nova."],
+    porque: "Quem visita o perfil decide em segundos; destaques organizados funcionam como catálogo." },
   { id: 16, negocio: "Marmoraria", canal: "Presencial", custo: "Médio", titulo: "Parceria com lojas de planejados",
     passos: ["Visite lojas de móveis planejados e cozinhas da região.", "Ofereça comissão ou condição especial para clientes deles.", "Deixe amostras e um display pequeno na loja."],
     porque: "O cliente que fecha a cozinha planejada precisa da bancada logo em seguida." },
@@ -165,9 +165,9 @@ const IDEIAS = [
   { id: 37, negocio: "Construtora", canal: "WhatsApp", custo: "Baixo", titulo: "Relatório semanal para o cliente",
     passos: ["Toda sexta, mande ao cliente fotos e um resumo do que foi feito na semana.", "Use um modelo bonito (Canva).", "Ao final, peça indicação: 'Conhece alguém que pensa em construir?'"],
     porque: "Transparência gera confiança, reduz conflitos e transforma clientes em promotores." },
-  { id: 38, negocio: "Construtora", canal: "Anúncios", custo: "Médio", titulo: "Anúncio para quem tem terreno",
-    passos: ["Crie um anúncio: 'Tem um terreno parado? Veja quanto custa construir'.", "Leve para o WhatsApp ou um formulário com perguntas (tamanho do terreno, cidade, orçamento).", "Segmente a região e interesses em construção/financiamento."],
-    porque: "Filtra leads qualificados e fala com uma dor clara do público." },
+  { id: 38, negocio: "Construtora", canal: "Instagram", custo: "Baixo", titulo: "Caixinha de perguntas: 'Quanto custa...?'",
+    passos: ["Abra uma caixinha nos Stories: 'Pergunte qualquer coisa sobre construir ou reformar'.", "Responda as melhores em vídeo curto, falando para a câmera.", "Junte as respostas num destaque 'Dúvidas'.", "As perguntas mais repetidas viram Reels ou carrossel."],
+    porque: "Gera interação (o algoritmo entrega mais) e mostra quais dúvidas o seu público realmente tem." },
   { id: 39, negocio: "Construtora", canal: "Instagram", custo: "Baixo", titulo: "Quanto custa construir em [ano]?",
     passos: ["Faça um carrossel com a faixa de custo por m² na sua região (padrão simples, médio, alto).", "Explique o que entra e o que não entra no preço.", "Cite o CUB do seu estado como referência."],
     porque: "É uma das perguntas mais buscadas; responder com transparência atrai clientes sérios." },
@@ -200,15 +200,15 @@ const IDEIAS = [
   { id: 65, negocio: "Ambos", canal: "WhatsApp", custo: "Baixo", titulo: "Lista de transmissão com novidades",
     passos: ["Peça permissão aos clientes e arquitetos para mandar novidades.", "Envie no máximo 2x por mês: obra nova, pedra nova, promoção.", "Sempre com foto bonita e uma frase curta."],
     porque: "Mantém sua marca na memória sem custo de anúncio." },
-  { id: 66, negocio: "Ambos", canal: "Anúncios", custo: "Médio", titulo: "Remarketing para quem viu seus vídeos",
-    passos: ["No Meta Ads, crie um público de quem assistiu 50%+ dos seus Reels.", "Mostre a esse público depoimentos e uma oferta.", "Orçamento pequeno (R$ 10/dia) já funciona."],
-    porque: "Quem já viu seu trabalho converte muito mais barato do que um público frio." },
+  { id: 66, negocio: "Ambos", canal: "Instagram", custo: "Baixo", titulo: "Fixe os 3 melhores posts no perfil",
+    passos: ["Fixe no topo: 1 Reels de antes/depois, 1 depoimento de cliente, 1 post 'Como funciona o orçamento'.", "Revise os fixados todo mês.", "Coloque na bio: o que faz + cidade + 'Orçamento no WhatsApp ↓'."],
+    porque: "Os fixados são a primeira coisa que um visitante vê — fazem o papel de vitrine." },
 ];
 
 const NEGOCIOS = ["Todos", "Marmoraria", "Construtora"];
 const CANAIS = ["Todos", ...new Set(IDEIAS.map(i => i.canal))];
 const CUSTOS = ["Todos", "Baixo", "Médio"];
-const filtro = { negocio: "Todos", canal: "Todos", custo: "Todos" };
+const filtro = { negocio: "Todos", canal: "Instagram", custo: "Todos" };
 
 const ler = (k, padrao) => { try { return JSON.parse(localStorage.getItem(k)) ?? padrao; } catch { return padrao; } };
 const gravar = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
