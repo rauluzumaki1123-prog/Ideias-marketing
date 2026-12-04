@@ -1,132 +1,131 @@
-Bom dia! ☀️ *Ideias de marketing de hoje (03/12)*
-_Tema: WhatsApp, atendimento, orçamento rápido e follow-up de vendas_
+Bom dia! ☀️ *Ideias de marketing de hoje (04/12)*
+_Tema: Tráfego pago (Meta Ads e Google Ads) com orçamento pequeno_
 
 ━━━━━━━━━━━━
 💡 *ESTRATÉGIAS*
 
-🪨 *Orçamento estimado em 1 hora a partir de foto e medida* (Marmoraria)
-• *O que fazer:* Crie uma resposta rápida (/orcamento) que peça 3 coisas: foto do local, medida aproximada (comprimento × profundidade) e a pedra de preferência. Com isso, devolva uma faixa de preço por m² em até 1 hora, deixando claro que é uma estimativa até a medição. Coloque um cartaz na loja e uma linha na bio: 'Orçamento estimado em 1 h pelo WhatsApp'.
-• *Por que funciona:* Um estudo publicado na Harvard Business Review (Oldroyd, McElheran e Elkington, 2011), com mais de 1 milhão de leads, mostrou que empresas que tentaram contato em até 1 hora tinham quase 7 vezes mais chance de qualificar o cliente do que as que responderam uma hora depois. Ainda segundo o estudo, a média de resposta era de 42 horas, e quase 1 em cada 4 empresas nunca respondeu.
-• Fonte: https://hbr.org/2011/03/the-short-life-of-online-sales-leads
+🪨 *Anúncio de clique para o WhatsApp com R$ 20 por dia em raio de 15 km* (Marmoraria)
+• *O que fazer:* No Gerenciador de Anúncios, crie uma campanha com objetivo Engajamento e destino WhatsApp, com R$ 20 por dia num raio de 10 a 15 km da loja, para maiores de 28 anos. Use um vídeo de antes e depois de 15 segundos e uma mensagem inicial pronta ('Quero orçamento de bancada'). Deixe rodar 7 dias sem mexer e anote quantas conversas viraram orçamento.
+• *Por que funciona:* A própria Meta posiciona os anúncios de clique para o WhatsApp como forma de levar a pessoa direto à conversa. As conversas abertas por anúncio ganham uma janela de mensagens gratuitas na plataforma do WhatsApp Business. Para quem vende por orçamento, cada conversa é um lead pronto.
+• Fonte: https://whatsappbusiness.com/pt-br/blog/click-to-whatsapp-ad-guide/
 • Custo: baixo
 
-🪨 *Etiquetas no WhatsApp Business para não perder orçamento* (Marmoraria)
-• *O que fazer:* Crie 5 etiquetas coloridas: Novo contato, Orçamento enviado, Aguardando medição, Fechado e Perdido. Toda conversa recebe uma etiqueta no mesmo dia. Toda sexta, filtre 'Orçamento enviado' e mande uma mensagem a quem não respondeu há mais de 3 dias.
-• *Por que funciona:* O Sebrae recomenda etiquetas, respostas rápidas e mensagens automáticas como base do atendimento pelo WhatsApp. Segundo a pesquisa Pulso dos Pequenos Negócios, do próprio Sebrae, o WhatsApp já é usado por 82% dos MEIs e das micro e pequenas empresas, então organizar o canal é o que diferencia quem responde de quem perde o cliente.
-• Fonte: https://agenciasebrae.com.br/dados/whatsapp-se-consolida-nas-vendas-on-line-enquanto-facebook-e-lojas-proprias-perdem-folego/
+🪨 *Google Ads de Pesquisa só com palavras de quem quer comprar* (Marmoraria)
+• *O que fazer:* Crie uma campanha de Pesquisa com R$ 25 a R$ 30 por dia, só na sua cidade, usando palavras de compra em correspondência de frase: "bancada de granito [cidade]", "marmoraria perto de mim", "pia de quartzo preço". No primeiro dia, adicione as negativas emprego, vaga, curso, como fazer, grátis e pdf. Ative a extensão de chamada e rode os anúncios só no horário em que alguém atende o telefone.
+• *Por que funciona:* No benchmark 2025 da WordStream, com mais de 16 mil campanhas nos EUA, Casa e Reformas aparece entre os segmentos de clique mais caro. Com orçamento pequeno, cada clique de quem só queria emprego ou tutorial come a verba, e por isso as negativas e o foco em intenção de compra são essenciais.
+• Fonte: https://www.wordstream.com/blog/2025-google-ads-benchmarks
 • Custo: baixo
 
-🪨 *Orçamento em vídeo de 60 segundos em vez de só PDF* (Marmoraria)
-• *O que fazer:* Depois de mandar o orçamento, grave com o celular um vídeo de até 1 minuto na frente da chapa escolhida. Chame o cliente pelo nome, mostre a pedra e o acabamento de borda, explique o prazo e diga o próximo passo ('posso agendar a medição para terça?'). Mande o vídeo logo após o PDF.
-• *Por que funciona:* A própria Vidyard, empresa que vende ferramenta de vídeo, divulga cases com cerca de 4 vezes mais respostas em mensagens com vídeo personalizado. Por ser dado do fornecedor, compare você mesmo: anote a taxa de fechamento de orçamentos com vídeo e sem vídeo durante um mês.
-• Fonte: https://www.vidyard.com/product/personalized-video
+🪨 *Remarketing barato para quem assistiu seus Reels* (Marmoraria)
+• *O que fazer:* Crie um público personalizado com as pessoas que assistiram a pelo menos 50% dos seus vídeos no Instagram nos últimos 60 dias. Anuncie para elas com R$ 10 por dia uma oferta direta ('Orçamento estimado em 1 h pelo WhatsApp' ou 'Instale antes do Natal'). Esse público já conhece seu trabalho, então o anúncio pode ser curto e objetivo.
+• *Por que funciona:* A Meta permite montar públicos de quem assistiu a vídeos no Facebook e no Instagram, com janela de até 365 dias e por percentual assistido (25%, 50%, 75%, 95%), segundo guias da Agorapulse e da Predis. Anunciar para quem já engajou costuma custar menos por resultado do que falar com desconhecidos.
+• Fonte: https://www.agorapulse.com/pt/blog/retargeting-de-videos-vistos-no-facebook/
 • Custo: baixo
 
-🏗️ *Cadência de follow-up em 5 toques para orçamento de obra* (Construtora)
-• *O que fazer:* Defina um roteiro fixo após enviar o orçamento: dia 1, confirmar o recebimento e tirar dúvidas; dia 3, mandar foto de uma obra parecida; dia 7, ligar e oferecer uma visita técnica; dia 14, mandar um áudio com alguma condição (prazo de início ou forma de pagamento); dia 30, 'ainda faz sentido para você?'. Registre cada contato numa planilha simples.
-• *Por que funciona:* Dados de vendas citados por Pipedrive, Cielo e Agendor indicam que cerca de 80% das vendas exigem 5 ou mais contatos depois do primeiro, enquanto perto de 44% dos vendedores desistem depois da primeira tentativa. São estatísticas antigas, repetidas por vários blogs, mas a ordem de grandeza se mantém.
-• Fonte: https://www.pipedrive.com/pt/blog/follow-up-de-vendas
-• Custo: baixo
+🏗️ *Formulário de cadastro com perguntas que filtram curioso* (Construtora)
+• *O que fazer:* Faça uma campanha de Cadastros (formulário instantâneo) com a opção 'Mais intenção', que adiciona uma tela de revisão antes do envio. Inclua 3 perguntas de múltipla escolha: tipo de obra (construção, reforma completa, reforma de um cômodo), quando pretende começar e se já tem terreno ou projeto. Ligue em até 1 hora para quem marcar 'nos próximos 3 meses'.
+• *Por que funciona:* Guias de anúncios de cadastro (respond.io, Trafius) mostram que formulários com etapa de confirmação e perguntas de qualificação reduzem leads sem intenção real, trocando um pouco de volume por qualidade. Para uma construtora, um lead qualificado vale mais que dez curiosos.
+• Fonte: https://respond.io/pt/blog/how-to-improve-meta-lead-quality
+• Custo: médio
 
-🏗️ *Grupo de WhatsApp da obra com relatório semanal* (Construtora)
-• *O que fazer:* Para cada cliente com obra em andamento, crie um grupo com o cliente, o engenheiro e o mestre de obras. Toda sexta, poste 3 fotos e um texto padrão: o que foi feito, o que vem na próxima semana e as decisões pendentes do cliente. No final da obra, peça ali mesmo uma avaliação no Google e uma indicação.
-• *Por que funciona:* A pesquisa CX Trends 2025 (Octadesk com Opinion Box) aponta que 51% dos consumidores brasileiros preferem receber atualizações pelo WhatsApp. Numa obra, a falta de informação é a principal fonte de atrito, e um cliente bem informado indica mais.
-• Fonte: https://www.abcdacomunicacao.com.br/73-dos-consumidores-preferem-mensagens-e-64-ja-compram-pelo-whatsapp-aponta-pesquisa-da-plataforma/
-• Custo: baixo
+🏗️ *Google Ads por bairro com acompanhamento de conversões desde o 1º dia* (Construtora)
+• *O que fazer:* Em vez da cidade inteira, segmente a campanha de Pesquisa para os 5 a 8 bairros onde estão seus melhores clientes, com palavras como "construtora [bairro]", "reforma de casa [cidade]" e "empresa de reforma". Antes de gastar, configure como conversão os cliques no botão do WhatsApp e as ligações. Depois de 30 dias, corte as palavras que gastaram sem gerar contato.
+• *Por que funciona:* No benchmark da WordStream o custo médio por lead no Google Ads ficou em torno de US$ 70, e os segmentos de reforma estão acima da média. Sem medir conversões, não dá para saber qual palavra traz cliente, e com verba curta isso decide se a campanha se paga.
+• Fonte: https://wordstream.com/wp-content/uploads/2025/06/ws-guide-home-services-benchmarks-2025.pdf
+• Custo: médio
 
 ━━━━━━━━━━━━
 🎬 *REELS / VÍDEOS*
 
-🪨 *Do WhatsApp à bancada instalada* (20s)
-• *Gancho:* "Ele mandou uma foto às 9h. Olha o que aconteceu"
-• *Cenas:* Print (com nome borrado) da mensagem do cliente com a foto da cozinha → Vendedor respondendo com o orçamento estimado em menos de 1 h (mostrar o relógio) → Medição no local → Corte e acabamento na fábrica → Bancada instalada + cliente fazendo joinha
-• *Texto na tela:* 9h foto · 10h orçamento · 7 dias instalada
-• *Áudio:* Trend de 'linha do tempo' com batida rápida
-• *Legenda:* Mandou foto e medida, recebeu orçamento estimado em até 1 hora. 📲⚡ Quer saber quanto fica a sua bancada? Chama no WhatsApp (link na bio) com a palavra ORÇAMENTO.
+🪨 *Antes e depois em 15 segundos (criativo para anúncio)* (15s)
+• *Gancho:* "Essa cozinha tinha azulejo dos anos 90…"
+• *Cenas:* Plano da cozinha antiga (2s) → Retirada da bancada velha, com o barulho real (3s) → Chapa nova chegando e encaixe (4s) → Cozinha pronta, câmera passando devagar pela bancada (4s) → Tela final: 'Orçamento pelo WhatsApp' (2s)
+• *Texto na tela:* Antes → Depois | Quartzo branco | Instalado em 7 dias
+• *Áudio:* Trend de transição 'glow up' em alta no Reels
+• *Legenda:* De cozinha cansada para cozinha nova só trocando a bancada. ✨ Quer saber quanto fica a sua? Toque em 'Enviar mensagem' e fale com a gente no WhatsApp.
 
-🪨 *Como medir sua bancada para pedir orçamento* (25s)
-• *Gancho:* "Mede assim antes de pedir orçamento 📏"
-• *Cenas:* Trena no comprimento da parede → Trena na profundidade do móvel → Mostrar onde fica a cuba e o cooktop → Tirar foto de frente e de cima → Mandar tudo no WhatsApp: tela do celular enviando
-• *Texto na tela:* 1. Comprimento 2. Profundidade 3. Posição da cuba 4. Foto
-• *Áudio:* Voz própria com legenda automática
-• *Legenda:* Com essas 4 informações a gente já te passa um orçamento estimado. 📏 Salva este vídeo e manda pra quem está reformando a cozinha!
+🪨 *Preço por m²: granito × quartzo* (25s)
+• *Gancho:* "Granito ou quartzo: qual cabe no seu bolso?"
+• *Cenas:* Mão apontando para uma chapa de granito com a faixa de preço na tela → Mão apontando para uma chapa de quartzo com a faixa de preço na tela → Comparação rápida: manchas, calor, manutenção → Vendedor: 'Manda a medida que eu te digo o valor exato'
+• *Texto na tela:* Granito: a partir de R$ X/m² | Quartzo: a partir de R$ Y/m²
+• *Áudio:* Voz própria + música baixa
+• *Legenda:* Preço é a primeira dúvida, então a gente já responde. 💰 Valores de referência; o orçamento exato sai com a sua medida. Chama no WhatsApp!
 
-🏗️ *Sexta é dia de relatório da obra* (15s)
-• *Gancho:* "Todo cliente nosso recebe isso toda sexta"
-• *Cenas:* Engenheiro tirando 3 fotos da obra → Tela do grupo de WhatsApp com fotos e texto do relatório → Cliente respondendo com emoji feliz (print com nome borrado) → Plano geral da obra avançando
-• *Texto na tela:* Feito ✅ · Próxima semana 🔜 · Decisões pendentes ❓
-• *Áudio:* Trend 'POV: sua construtora te atualiza toda semana'
-• *Legenda:* Obra sem surpresa é obra com informação. 🏗️ Toda sexta nossos clientes recebem fotos e o planejamento da semana no WhatsApp. Quer construir ou reformar assim? Fale com a gente pelo link da bio.
+🏗️ *Quanto custa reformar um banheiro (criativo para anúncio)* (30s)
+• *Gancho:* "Quanto custa reformar um banheiro em 2027?"
+• *Cenas:* Engenheiro no banheiro antigo: 'quanto custa reformar isso?' → Lista na tela: demolição, hidráulica, revestimento, louças → Faixa de valor de uma obra real recente (com permissão do cliente) → Banheiro pronto → Chamada: 'Preencha o formulário e receba uma estimativa'
+• *Texto na tela:* Banheiro de 4 m²: de R$ X a R$ Y (obra real)
+• *Áudio:* Voz do engenheiro com legenda automática
+• *Legenda:* Transparência desde o primeiro contato. 🛁 Esse é o custo real de uma obra que entregamos este mês. Quer uma estimativa para a sua? Toque em 'Cadastre-se'.
 
-🏗️ *O que acontece depois que você pede orçamento* (25s)
-• *Gancho:* "Pediu orçamento? Veja os próximos passos"
-• *Cenas:* Celular recebendo mensagem: 'Recebemos seu pedido' → Engenheiro chegando para a visita técnica → Mesa com planilha de orçamento detalhada por etapa → Reunião rápida explicando o orçamento ao cliente → Aperto de mão e placa da obra
-• *Texto na tela:* Contato em 1 h · Visita em 48 h · Orçamento detalhado
-• *Áudio:* Música instrumental animada
-• *Legenda:* Aqui você não fica no vácuo. 😉 Respondemos em até 1 hora no horário comercial e o orçamento vem detalhado por etapa. Peça o seu pelo WhatsApp!
+🏗️ *Um dia na obra em 20 segundos* (20s)
+• *Gancho:* "6h da manhã na obra. Bora?"
+• *Cenas:* Portão abrindo ao amanhecer → Equipe colocando EPI → Time-lapse do trabalho → Engenheiro conferindo o projeto → Fim do dia: antes × depois do dia
+• *Texto na tela:* 06h00 → 17h00 | Obra no prazo
+• *Áudio:* Trend 'day in the life' com batida
+• *Legenda:* Cada dia conta quando o compromisso é entregar no prazo. 🏗️ Vai construir ou reformar em 2027? Fale com a gente pelo link da bio.
 
 ━━━━━━━━━━━━
 🖼️ *POSTS PARA O FEED*
 
-🪨 *4 informações para um orçamento rápido* (Carrossel)
-  1. Orçamento em 1 hora? Manda isso 👇 — Fundo de pedra com o celular na mão
-  2. 1. Comprimento — Meça a parede de ponta a ponta
-  3. 2. Profundidade — Normalmente de 55 a 65 cm na cozinha
-  4. 3. Cuba e cooktop — Onde ficam e de que tamanho são
-  5. 4. Foto + pedra preferida — Chame no WhatsApp: link na bio
-• *Legenda:* Quer saber quanto custa sua bancada sem esperar dias? 📲 Manda essas 4 informações no nosso WhatsApp e a gente te passa um orçamento estimado em até 1 hora (horário comercial). Depois é só agendar a medição. Salve este post!
-• #marmoraria #bancadadegranito #orcamento #reformadecozinha #quartzo
+🪨 *Retrospectiva 2026 da marmoraria* (Carrossel)
+  1. Nossa retrospectiva 2026 🪨 — Colagem de bancadas do ano
+  2. X cozinhas entregues — Foto da melhor cozinha
+  3. X banheiros e lavabos — Foto da cuba esculpida mais bonita
+  4. A pedra do ano — A pedra mais pedida em 2026
+  5. Obrigado! Vem 2027 💛 — Foto da equipe
+• *Legenda:* Que ano! Obrigado a cada cliente, arquiteto e parceiro que confiou na gente em 2026. 🙌 Qual dessas obras você mais gostou? Comenta o número! (Dica: este post também funciona como anúncio para quem já te segue.)
+• #retrospectiva2026 #marmoraria #bancadas #granito #quartzo
 
-🪨 *Print de cliente satisfeito* (Depoimento)
-  1. "Respondeu na hora!" — Print da conversa com o cliente elogiando o atendimento (nome borrado)
-  2. O resultado — Foto da bancada instalada na casa desse cliente
-• *Legenda:* Nada como receber uma mensagem dessas. 🥹 Obrigado pela confiança, Dona Márcia! Atendimento rápido, prazo cumprido e bancada linda. Quer ser o próximo? Chama no WhatsApp.
-• #clientesatisfeito #marmoraria #depoimento #cozinhaplanejada
+🪨 *Oferta para anúncio: instalação antes das festas* (Foto)
+  1. Bancada nova antes das festas? — Foto de mesa posta sobre a bancada de pedra
+• *Legenda:* Ainda dá tempo de receber a família com a cozinha nova. 🎄 Orçamentos fechados com medição até 10/12 entram na agenda de instalação antes do Natal (sujeito à disponibilidade da pedra). Toque em 'Enviar mensagem'.
+• #marmoraria #natal #cozinha #bancadadegranito
 
-🏗️ *Como funciona nosso atendimento* (Carrossel)
-  1. Do 'oi' à chave na mão — Foto da equipe
-  2. Resposta em até 1 h — No horário comercial, pelo WhatsApp
-  3. Visita técnica em 48 h — Engenheiro vai até o local
-  4. Orçamento por etapa — Você sabe quanto custa cada fase
-  5. Relatório toda sexta — Fotos e planejamento no grupo da obra
-• *Legenda:* Construir ou reformar não precisa ser uma dor de cabeça. 🏗️ Veja como é o nosso processo, do primeiro contato até a entrega. Ficou com alguma dúvida? Comenta aqui ou chama no WhatsApp!
-• #construtora #reforma #obra #engenhariacivil #construcao
+🏗️ *5 perguntas antes de contratar uma construtora* (Carrossel)
+  1. 5 perguntas antes de contratar — Foto de reunião na obra
+  2. 1. Tem engenheiro responsável (ART)? — Exija a ART da obra
+  3. 2. O orçamento é por etapa? — Assim você sabe para onde vai o dinheiro
+  4. 3. Tem contrato com prazo? — E multa por atraso
+  5. 4 e 5. Obras e clientes para visitar — Peça referências reais
+• *Legenda:* Antes de fechar sua obra, faça essas 5 perguntas. ✅ Salve para consultar depois! Aqui na nossa construtora você recebe todas as respostas por escrito. Fale com a gente.
+• #construtora #reforma #dicasdeobra #engenhariacivil #construcao
 
-🏗️ *Agenda de janeiro aberta* (Foto)
-  1. Agenda de janeiro: últimas vagas — Foto de obra em andamento com o calendário sobreposto
-• *Legenda:* Quer começar sua obra ou reforma logo em janeiro? 📅 Estamos fechando a agenda agora. Orçamento e visita técnica ainda em dezembro, antes das férias coletivas. Chama no WhatsApp com a palavra JANEIRO.
-• #reforma2027 #construtora #obra #reforma
+🏗️ *Fachada transformada* (Antes e depois)
+  1. Mesma casa, outra fachada — Foto antes da obra
+  2. Depois — Foto depois, de preferência no fim da tarde
+• *Legenda:* Fachada é a primeira impressão da sua casa. 🏡 Essa reforma levou X semanas. Quer transformar a sua? Preencha nosso formulário rápido e receba uma estimativa.
+• #fachada #reforma #antesedepois #construtora
 
 ━━━━━━━━━━━━
 📱 *STORIES*
 
-🪨 *Quanto custa minha bancada?*
-  Tela 1: Quanto custa uma bancada? 🤔 _[Caixinha de perguntas: Mande sua dúvida]_
-  Tela 2: Depende de 3 coisas: tamanho, pedra e acabamento
-  Tela 3: Qual pedra você prefere? _[Enquete: Granito / Quartzo / Mármore]_
-  Tela 4: Mande foto e medida e receba a estimativa em 1 h _[Link: WhatsApp]_
+🪨 *Qual pedra é a sua? (para virar anúncio de Stories)*
+  Tela 1: Qual dessas vai na sua cozinha? _[Enquete: Granito preto / Quartzo branco]_
+  Tela 2: Foto das duas lado a lado com a faixa de preço
+  Tela 3: Quer o valor exato para a sua medida? _[Link: WhatsApp]_
 
-🪨 *Bastidores do atendimento*
-  Tela 1: Quem responde seu WhatsApp? 👋
-  Tela 2: Selfie da atendente: 'Sou a Ana e respondo todos os orçamentos' _[Quiz: Em quanto tempo respondemos? 1 h / 1 dia / 1 semana]_
-  Tela 3: Resposta: até 1 hora no horário comercial ⚡
-  Tela 4: Teste agora! _[Link: WhatsApp]_
+🪨 *Agenda de instalação de dezembro*
+  Tela 1: Agenda de dezembro quase cheia 📅
+  Tela 2: Calendário com dias marcados e poucos livres _[Quiz: Até quando dá para instalar antes do Natal? 10/12 / 20/12]_
+  Tela 3: Feche com medição até 10/12 _[Contagem regressiva: 10/12]_
+  Tela 4: Garanta sua vaga _[Link: WhatsApp]_
 
-🏗️ *Relatório de sexta ao vivo*
-  Tela 1: Sexta = relatório da obra 📸
-  Tela 2: Feito esta semana: laje concretada _[Enquete: Você recebe relatório da sua obra? Sim / Nunca]_
-  Tela 3: Semana que vem: alvenaria do 2º andar
-  Tela 4: Quer uma obra assim, sem surpresas? _[Link: WhatsApp]_
+🏗️ *Quanto você pretende investir?*
+  Tela 1: Vai reformar em 2027? 🛠️ _[Enquete: Sim / Talvez]_
+  Tela 2: Qual o tamanho da obra? _[Quiz: Um cômodo / Casa toda / Construção nova]_
+  Tela 3: Pergunte ao engenheiro _[Caixinha de perguntas]_
+  Tela 4: Estimativa grátis: preencha o formulário _[Link: formulário]_
 
-🏗️ *Dúvidas antes de pedir orçamento*
-  Tela 1: Pensando em reformar? Pergunte aqui _[Caixinha de perguntas]_
-  Tela 2: Qual a sua maior preocupação? _[Enquete: Prazo / Preço / Bagunça]_
-  Tela 3: Resposta do engenheiro em vídeo para as perguntas mais votadas
-  Tela 4: Visita técnica ainda em dezembro _[Link: WhatsApp]_
+🏗️ *Bastidores: por que pedimos ART*
+  Tela 1: Você sabe o que é ART? _[Enquete: Sei / Não faço ideia]_
+  Tela 2: É o documento que mostra quem é o engenheiro responsável pela sua obra
+  Tela 3: Toda obra nossa tem ART e contrato com prazo
+  Tela 4: Fale com a gente _[Link: WhatsApp]_
 
 ━━━━━━━━━━━━
 📅 *GANCHO DA SEMANA*
-Reta final antes do Natal: faltam 3 semanas para o dia 25. Na marmoraria, uma bancada leva em média de 7 a 15 dias entre a medição e a instalação, então crie a campanha 'Feche até 10/12 e instale antes do Natal' e mande por lista de transmissão para todos os orçamentos em aberto (use a etiqueta 'Orçamento enviado'). Na construtora, o gancho é 'agenda de janeiro': o 13º salário caiu e muita gente decide a reforma agora para começar depois das festas. Avise também o horário de fim de ano na mensagem de ausência do WhatsApp Business.
+Dezembro tem a trend 'Retrospectiva 2026' no Instagram: publique um carrossel ou Reel com as obras do ano e use esse mesmo post como anúncio de remarketing para quem já te segue ou assistiu seus vídeos, que é um criativo pronto e barato. Avise também nos anúncios a data das férias coletivas e o prazo-limite para instalação antes do Natal, e pause ou reduza as campanhas nos dias em que a empresa estiver fechada para não pagar por conversas que ninguém vai responder.
 
 ━━━━━━━━━━━━
 📄 *PDF com os exemplos visuais de cada post, story e reel:*
