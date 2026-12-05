@@ -1,131 +1,132 @@
-Bom dia! ☀️ *Ideias de marketing de hoje (04/12)*
-_Tema: Tráfego pago (Meta Ads e Google Ads) com orçamento pequeno_
+Bom dia! ☀️ *Ideias de marketing de hoje (05/12)*
+_Tema: Bastidores da fábrica e da obra e humanização no Instagram_
 
 ━━━━━━━━━━━━
 💡 *ESTRATÉGIAS*
 
-🪨 *Anúncio de clique para o WhatsApp com R$ 20 por dia em raio de 15 km* (Marmoraria)
-• *O que fazer:* No Gerenciador de Anúncios, crie uma campanha com objetivo Engajamento e destino WhatsApp, com R$ 20 por dia num raio de 10 a 15 km da loja, para maiores de 28 anos. Use um vídeo de antes e depois de 15 segundos e uma mensagem inicial pronta ('Quero orçamento de bancada'). Deixe rodar 7 dias sem mexer e anote quantas conversas viraram orçamento.
-• *Por que funciona:* A própria Meta posiciona os anúncios de clique para o WhatsApp como forma de levar a pessoa direto à conversa. As conversas abertas por anúncio ganham uma janela de mensagens gratuitas na plataforma do WhatsApp Business. Para quem vende por orçamento, cada conversa é um lead pronto.
-• Fonte: https://whatsappbusiness.com/pt-br/blog/click-to-whatsapp-ad-guide/
+🪨 *Série fixa "Um dia na marmoraria" gravada sem produção* (Marmoraria)
+• *O que fazer:* Escolha um dia fixo (toda terça, por exemplo) e grave com o celular, sem tripé nem edição elaborada, 5 a 8 trechos curtos do dia: chegada da chapa, corte, polimento, carregamento e instalação. Junte tudo num Reel de 20 a 30 segundos com o mesmo título toda semana, para o seguidor reconhecer a série. Use o som real das máquinas e uma legenda curta.
+• *Por que funciona:* No memorando de fim de 2025, Adam Mosseri, chefe do Instagram, apontou 2026 como o ano do conteúdo 'cru, real e humano', em contraste com o excesso de conteúdo de IA, e recomendou priorizar material que pareça autêntico, mesmo imperfeito. Para quem não tem estúdio, é uma vantagem.
+• Fonte: https://www.mlabs.com.br/blog/autenticidade
 • Custo: baixo
 
-🪨 *Google Ads de Pesquisa só com palavras de quem quer comprar* (Marmoraria)
-• *O que fazer:* Crie uma campanha de Pesquisa com R$ 25 a R$ 30 por dia, só na sua cidade, usando palavras de compra em correspondência de frase: "bancada de granito [cidade]", "marmoraria perto de mim", "pia de quartzo preço". No primeiro dia, adicione as negativas emprego, vaga, curso, como fazer, grátis e pdf. Ative a extensão de chamada e rode os anúncios só no horário em que alguém atende o telefone.
-• *Por que funciona:* No benchmark 2025 da WordStream, com mais de 16 mil campanhas nos EUA, Casa e Reformas aparece entre os segmentos de clique mais caro. Com orçamento pequeno, cada clique de quem só queria emprego ou tutorial come a verba, e por isso as negativas e o foco em intenção de compra são essenciais.
-• Fonte: https://www.wordstream.com/blog/2025-google-ads-benchmarks
+🪨 *"Quem faz a sua bancada": a equipe com rosto e nome* (Marmoraria)
+• *O que fazer:* Publique um post por semana apresentando um funcionário: foto de rosto no trabalho, nome, função, há quanto tempo está na empresa e uma curiosidade ('o Seu Zé já polia granito antes de existir quartzo'). Junte todos num destaque fixo chamado 'Equipe'. Na hora da instalação, marque no Stories quem foi à casa do cliente.
+• *Por que funciona:* Um estudo do Georgia Tech com a Yahoo Labs analisou 1,1 milhão de fotos do Instagram e concluiu que fotos com rosto humano recebem cerca de 38% mais curtidas e têm 32% mais chance de receber comentários. O estudo é de 2014, mas a lógica de que gente atrai mais que objeto continua valendo.
+• Fonte: https://www.news.gatech.edu/news/2014/03/20/face-it-instagram-pictures-faces-are-more-popular
 • Custo: baixo
 
-🪨 *Remarketing barato para quem assistiu seus Reels* (Marmoraria)
-• *O que fazer:* Crie um público personalizado com as pessoas que assistiram a pelo menos 50% dos seus vídeos no Instagram nos últimos 60 dias. Anuncie para elas com R$ 10 por dia uma oferta direta ('Orçamento estimado em 1 h pelo WhatsApp' ou 'Instale antes do Natal'). Esse público já conhece seu trabalho, então o anúncio pode ser curto e objetivo.
-• *Por que funciona:* A Meta permite montar públicos de quem assistiu a vídeos no Facebook e no Instagram, com janela de até 365 dias e por percentual assistido (25%, 50%, 75%, 95%), segundo guias da Agorapulse e da Predis. Anunciar para quem já engajou costuma custar menos por resultado do que falar com desconhecidos.
-• Fonte: https://www.agorapulse.com/pt/blog/retargeting-de-videos-vistos-no-facebook/
+🪨 *Só vídeo próprio: pare de repostar vídeos virais de outras marmorarias* (Marmoraria)
+• *O que fazer:* Revise o perfil e não poste mais vídeos baixados de outras contas (os famosos 'cortes de pia esculpida' de fora). Em vez disso, regrave a mesma ideia com as suas peças e a sua equipe, mesmo que fique mais simples. Em Configurações > Status da conta, confira se o perfil tem algum limite de recomendação.
+• *Por que funciona:* Em abril de 2026 o Instagram passou a deixar de recomendar contas que publicam principalmente conteúdo não original (fotos, carrosséis e reels repostados), para valorizar quem cria. Ou seja, conteúdo próprio de bastidores agora é o que tem chance de aparecer para não seguidores.
+• Fonte: https://petapixel.com/2026/04/30/new-instagram-policies-target-reposted-content/
 • Custo: baixo
 
-🏗️ *Formulário de cadastro com perguntas que filtram curioso* (Construtora)
-• *O que fazer:* Faça uma campanha de Cadastros (formulário instantâneo) com a opção 'Mais intenção', que adiciona uma tela de revisão antes do envio. Inclua 3 perguntas de múltipla escolha: tipo de obra (construção, reforma completa, reforma de um cômodo), quando pretende começar e se já tem terreno ou projeto. Ligue em até 1 hora para quem marcar 'nos próximos 3 meses'.
-• *Por que funciona:* Guias de anúncios de cadastro (respond.io, Trafius) mostram que formulários com etapa de confirmação e perguntas de qualificação reduzem leads sem intenção real, trocando um pouco de volume por qualidade. Para uma construtora, um lead qualificado vale mais que dez curiosos.
-• Fonte: https://respond.io/pt/blog/how-to-improve-meta-lead-quality
-• Custo: médio
+🏗️ *Diário de obra nos Stories com destaque por cliente* (Construtora)
+• *O que fazer:* Para cada obra em andamento, poste 2 ou 3 Stories por semana com o progresso (o que foi feito hoje, quem trabalhou, um problema resolvido) e salve num destaque com o nome do bairro ('Obra Jardim Europa'). No fim, o destaque vira um portfólio completo, do terreno às chaves, que você manda para quem pede orçamento.
+• *Por que funciona:* O Sprout Social Index mostra que os consumidores querem das marcas conteúdo original que as humanize e sentem falta de transparência sobre como os produtos são feitos. Na pesquisa Pulse do 3º trimestre de 2026, a autenticidade aparece como a característica mais importante de uma marca nas redes. Mostrar a obra de verdade responde às duas coisas.
+• Fonte: https://sproutsocial.com/insights/behind-the-scenes-content/
+• Custo: baixo
 
-🏗️ *Google Ads por bairro com acompanhamento de conversões desde o 1º dia* (Construtora)
-• *O que fazer:* Em vez da cidade inteira, segmente a campanha de Pesquisa para os 5 a 8 bairros onde estão seus melhores clientes, com palavras como "construtora [bairro]", "reforma de casa [cidade]" e "empresa de reforma". Antes de gastar, configure como conversão os cliques no botão do WhatsApp e as ligações. Depois de 30 dias, corte as palavras que gastaram sem gerar contato.
-• *Por que funciona:* No benchmark da WordStream o custo médio por lead no Google Ads ficou em torno de US$ 70, e os segmentos de reforma estão acima da média. Sem medir conversões, não dá para saber qual palavra traz cliente, e com verba curta isso decide se a campanha se paga.
-• Fonte: https://wordstream.com/wp-content/uploads/2025/06/ws-guide-home-services-benchmarks-2025.pdf
-• Custo: médio
+🏗️ *O engenheiro responde comentários com Reels* (Construtora)
+• *O que fazer:* Uma vez por semana, escolha uma pergunta deixada nos comentários ou no Direct ('pode tirar parede?', 'quanto tempo leva uma laje?') e use o recurso de responder ao comentário com um Reel: o engenheiro responde em 30 segundos, de capacete, na obra. O comentário original aparece como figurinha no vídeo, e quem perguntou é notificado.
+• *Por que funciona:* Segundo o Sprout Social Index 2025, 73% dos consumidores trocariam de marca se fossem ignorados nas redes, e a maioria espera respostas personalizadas. Responder em vídeo, com rosto e nome, transforma o atendimento em conteúdo e mostra quem está por trás da construtora.
+• Fonte: https://brandfolder.sproutsocial.com/VXTUTVL1/at/c5xxww63p5qnmhqrw5qsrb9n/index_2025_what-consumers-want-on-social.pdf
+• Custo: baixo
 
 ━━━━━━━━━━━━
 🎬 *REELS / VÍDEOS*
 
-🪨 *Antes e depois em 15 segundos (criativo para anúncio)* (15s)
-• *Gancho:* "Essa cozinha tinha azulejo dos anos 90…"
-• *Cenas:* Plano da cozinha antiga (2s) → Retirada da bancada velha, com o barulho real (3s) → Chapa nova chegando e encaixe (4s) → Cozinha pronta, câmera passando devagar pela bancada (4s) → Tela final: 'Orçamento pelo WhatsApp' (2s)
-• *Texto na tela:* Antes → Depois | Quartzo branco | Instalado em 7 dias
-• *Áudio:* Trend de transição 'glow up' em alta no Reels
-• *Legenda:* De cozinha cansada para cozinha nova só trocando a bancada. ✨ Quer saber quanto fica a sua? Toque em 'Enviar mensagem' e fale com a gente no WhatsApp.
+🪨 *Um dia na marmoraria em 30 segundos* (30s)
+• *Gancho:* "6h da manhã. A chapa chegou."
+• *Cenas:* Caminhão descarregando a chapa ao amanhecer → Medição e marcação com giz → Corte na serra com água espirrando (som real) → Polimento da borda em close → Peça embalada saindo para entrega + 'até amanhã'
+• *Texto na tela:* Um dia na marmoraria · Ep. 1
+• *Áudio:* Som real das máquinas + áudio em alta 'day in my life' baixinho
+• *Legenda:* É assim que nasce a sua bancada. 🪨 Toda terça tem episódio novo de 'Um dia na marmoraria'. Siga para não perder e comente qual etapa você quer ver de perto!
 
-🪨 *Preço por m²: granito × quartzo* (25s)
-• *Gancho:* "Granito ou quartzo: qual cabe no seu bolso?"
-• *Cenas:* Mão apontando para uma chapa de granito com a faixa de preço na tela → Mão apontando para uma chapa de quartzo com a faixa de preço na tela → Comparação rápida: manchas, calor, manutenção → Vendedor: 'Manda a medida que eu te digo o valor exato'
-• *Texto na tela:* Granito: a partir de R$ X/m² | Quartzo: a partir de R$ Y/m²
-• *Áudio:* Voz própria + música baixa
-• *Legenda:* Preço é a primeira dúvida, então a gente já responde. 💰 Valores de referência; o orçamento exato sai com a sua medida. Chama no WhatsApp!
+🪨 *O polidor mais antigo da casa* (20s)
+• *Gancho:* "Ele faz isso há 25 anos ✋"
+• *Cenas:* Close das mãos do funcionário polindo → Abre o plano: rosto dele sorrindo → Ele fala uma frase: 'O segredo é não ter pressa' → Antes e depois da borda polida → Ele acenando para a câmera
+• *Texto na tela:* Seu Zé · 25 anos de pedra
+• *Áudio:* Voz dele + música acústica suave
+• *Legenda:* Por trás de cada bancada tem mãos que sabem o que fazem. 💛 Seu Zé está com a gente há 25 anos. Deixa um 👏 para ele aqui nos comentários!
 
-🏗️ *Quanto custa reformar um banheiro (criativo para anúncio)* (30s)
-• *Gancho:* "Quanto custa reformar um banheiro em 2027?"
-• *Cenas:* Engenheiro no banheiro antigo: 'quanto custa reformar isso?' → Lista na tela: demolição, hidráulica, revestimento, louças → Faixa de valor de uma obra real recente (com permissão do cliente) → Banheiro pronto → Chamada: 'Preencha o formulário e receba uma estimativa'
-• *Texto na tela:* Banheiro de 4 m²: de R$ X a R$ Y (obra real)
+🏗️ *O que ninguém vê numa obra* (25s)
+• *Gancho:* "O que você não vê na sua obra 👀"
+• *Cenas:* Engenheiro chegando às 6h30 e conferindo o projeto → Equipe no café da manhã no canteiro → Ferragem sendo amarrada antes da concretagem → Conferência de prumo e nível → Plano final: parede pronta, 'isso fica escondido, mas segura sua casa'
+• *Texto na tela:* O que fica escondido é o que segura sua casa
+• *Áudio:* Áudio em alta de suspense + revelação
+• *Legenda:* Depois do reboco ninguém vê, mas é aqui que se faz uma obra de verdade. 🏗️ Salve e mande para quem está construindo!
+
+🏗️ *Engenheiro responde: dá pra tirar essa parede?* (30s)
+• *Gancho:* "Respondendo o comentário da Carla 👇"
+• *Cenas:* Figurinha do comentário na tela ('dá pra tirar parede de apartamento?') → Engenheiro na obra apontando para uma parede → Explica: estrutural × vedação em 2 frases → Mostra uma parede que foi removida numa obra real → 'Manda sua dúvida que eu respondo semana que vem'
+• *Texto na tela:* Estrutural ≠ vedação
 • *Áudio:* Voz do engenheiro com legenda automática
-• *Legenda:* Transparência desde o primeiro contato. 🛁 Esse é o custo real de uma obra que entregamos este mês. Quer uma estimativa para a sua? Toque em 'Cadastre-se'.
-
-🏗️ *Um dia na obra em 20 segundos* (20s)
-• *Gancho:* "6h da manhã na obra. Bora?"
-• *Cenas:* Portão abrindo ao amanhecer → Equipe colocando EPI → Time-lapse do trabalho → Engenheiro conferindo o projeto → Fim do dia: antes × depois do dia
-• *Texto na tela:* 06h00 → 17h00 | Obra no prazo
-• *Áudio:* Trend 'day in the life' com batida
-• *Legenda:* Cada dia conta quando o compromisso é entregar no prazo. 🏗️ Vai construir ou reformar em 2027? Fale com a gente pelo link da bio.
+• *Legenda:* Pergunta boa merece resposta em vídeo! 🎥 Deixe nos comentários a sua dúvida de obra; toda semana o engenheiro responde uma.
 
 ━━━━━━━━━━━━
 🖼️ *POSTS PARA O FEED*
 
-🪨 *Retrospectiva 2026 da marmoraria* (Carrossel)
-  1. Nossa retrospectiva 2026 🪨 — Colagem de bancadas do ano
-  2. X cozinhas entregues — Foto da melhor cozinha
-  3. X banheiros e lavabos — Foto da cuba esculpida mais bonita
-  4. A pedra do ano — A pedra mais pedida em 2026
-  5. Obrigado! Vem 2027 💛 — Foto da equipe
-• *Legenda:* Que ano! Obrigado a cada cliente, arquiteto e parceiro que confiou na gente em 2026. 🙌 Qual dessas obras você mais gostou? Comenta o número! (Dica: este post também funciona como anúncio para quem já te segue.)
-• #retrospectiva2026 #marmoraria #bancadas #granito #quartzo
+🪨 *Conheça quem faz sua bancada* (Carrossel)
+  1. Quem faz a sua bancada? 👷 — Foto da equipe toda na fábrica
+  2. Ana · atendimento — Responde seu orçamento no WhatsApp
+  3. Marcos · medição — Vai até a sua casa com a trena e o laser
+  4. Seu Zé · polimento — 25 anos deixando a borda perfeita
+  5. Paulo e Rafa · instalação — Os últimos a sair da sua cozinha
+• *Legenda:* Antes de ser pedra na sua casa, ela passa por essas mãos. 💛 Prazer, essa é a nossa equipe! Qual deles já foi aí na sua casa? Marca aqui nos comentários.
+• #marmoraria #nossaequipe #bastidores #granito #feitoamao
 
-🪨 *Oferta para anúncio: instalação antes das festas* (Foto)
-  1. Bancada nova antes das festas? — Foto de mesa posta sobre a bancada de pedra
-• *Legenda:* Ainda dá tempo de receber a família com a cozinha nova. 🎄 Orçamentos fechados com medição até 10/12 entram na agenda de instalação antes do Natal (sujeito à disponibilidade da pedra). Toque em 'Enviar mensagem'.
-• #marmoraria #natal #cozinha #bancadadegranito
+🪨 *O erro que virou aprendizado* (Foto)
+  1. Essa peça quebrou. E daí? — Foto real de uma peça trincada na fábrica
+• *Legenda:* Sim, acontece. 😅 Essa chapa trincou no corte semana passada. A gente refez do zero e o cliente recebeu no prazo, sem pagar nada a mais. Mostrar os bastidores é mostrar também o que dá errado e como a gente resolve.
+• #bastidores #marmoraria #transparencia #vidadeempreendedor
 
-🏗️ *5 perguntas antes de contratar uma construtora* (Carrossel)
-  1. 5 perguntas antes de contratar — Foto de reunião na obra
-  2. 1. Tem engenheiro responsável (ART)? — Exija a ART da obra
-  3. 2. O orçamento é por etapa? — Assim você sabe para onde vai o dinheiro
-  4. 3. Tem contrato com prazo? — E multa por atraso
-  5. 4 e 5. Obras e clientes para visitar — Peça referências reais
-• *Legenda:* Antes de fechar sua obra, faça essas 5 perguntas. ✅ Salve para consultar depois! Aqui na nossa construtora você recebe todas as respostas por escrito. Fale com a gente.
-• #construtora #reforma #dicasdeobra #engenhariacivil #construcao
+🏗️ *Da fundação às chaves em 6 fotos* (Carrossel)
+  1. Do zero às chaves 🔑 — Foto do terreno vazio
+  2. Mês 1: fundação — Equipe na escavação
+  3. Mês 3: estrutura — Laje concretada
+  4. Mês 5: acabamento — Revestimento sendo assentado
+  5. Entrega — Família recebendo as chaves com a equipe
+• *Legenda:* Cada foto dessa tem muita gente por trás. 🏗️ Obrigado à equipe que tornou essa casa realidade, e à família que confiou na gente. Arrasta até o fim para ver a entrega!
+• #construtora #obra #construcao #entregadechaves #bastidoresdaobra
 
-🏗️ *Fachada transformada* (Antes e depois)
-  1. Mesma casa, outra fachada — Foto antes da obra
-  2. Depois — Foto depois, de preferência no fim da tarde
-• *Legenda:* Fachada é a primeira impressão da sua casa. 🏡 Essa reforma levou X semanas. Quer transformar a sua? Preencha nosso formulário rápido e receba uma estimativa.
-• #fachada #reforma #antesedepois #construtora
+🏗️ *Mestre de obras conta sua história* (Depoimento)
+  1. "Comecei como servente" — Foto do mestre de obras na obra
+  2. 20 anos depois — Citação curta sobre o orgulho de entregar casas
+• *Legenda:* Conheça o Toninho, nosso mestre de obras. 👷 Começou como servente e hoje coordena equipes inteiras. É gente assim que cuida da sua obra. Deixa um 👏 para ele!
+• #mestredeobras #construtora #nossaequipe #construcaocivil
 
 ━━━━━━━━━━━━
 📱 *STORIES*
 
-🪨 *Qual pedra é a sua? (para virar anúncio de Stories)*
-  Tela 1: Qual dessas vai na sua cozinha? _[Enquete: Granito preto / Quartzo branco]_
-  Tela 2: Foto das duas lado a lado com a faixa de preço
-  Tela 3: Quer o valor exato para a sua medida? _[Link: WhatsApp]_
+🪨 *Bastidores ao vivo: adivinha a pedra*
+  Tela 1: Chegou chapa nova! Adivinha qual 👀 _[Quiz: São Gabriel / Branco Itaúnas / Preto Absoluto]_
+  Tela 2: Revelação: foto da chapa inteira
+  Tela 3: Ficaria bonita na sua cozinha? _[Enquete: Muito! / Prefiro clara]_
+  Tela 4: Quer ver ela de perto? _[Link: WhatsApp]_
 
-🪨 *Agenda de instalação de dezembro*
-  Tela 1: Agenda de dezembro quase cheia 📅
-  Tela 2: Calendário com dias marcados e poucos livres _[Quiz: Até quando dá para instalar antes do Natal? 10/12 / 20/12]_
-  Tela 3: Feche com medição até 10/12 _[Contagem regressiva: 10/12]_
-  Tela 4: Garanta sua vaga _[Link: WhatsApp]_
+🪨 *Pergunte para a equipe*
+  Tela 1: Hoje a equipe responde vocês 🙋 _[Caixinha de perguntas]_
+  Tela 2: Vídeo do polidor respondendo a 1ª pergunta
+  Tela 3: Vídeo do instalador respondendo a 2ª pergunta
+  Tela 4: Qual funcionário você quer conhecer? _[Enquete: Polidor / Instalador]_
 
-🏗️ *Quanto você pretende investir?*
-  Tela 1: Vai reformar em 2027? 🛠️ _[Enquete: Sim / Talvez]_
-  Tela 2: Qual o tamanho da obra? _[Quiz: Um cômodo / Casa toda / Construção nova]_
-  Tela 3: Pergunte ao engenheiro _[Caixinha de perguntas]_
-  Tela 4: Estimativa grátis: preencha o formulário _[Link: formulário]_
+🏗️ *Café da manhã no canteiro*
+  Tela 1: 6h30, café no canteiro ☕
+  Tela 2: Equipe reunida antes de começar _[Enquete: Você toma café antes de trabalhar? Sempre / Nunca]_
+  Tela 3: Hoje: concretagem da laje _[Quiz: Quanto tempo a laje leva para curar? 7 / 28 dias]_
+  Tela 4: Resposta: 28 dias para a resistência total
 
-🏗️ *Bastidores: por que pedimos ART*
-  Tela 1: Você sabe o que é ART? _[Enquete: Sei / Não faço ideia]_
-  Tela 2: É o documento que mostra quem é o engenheiro responsável pela sua obra
-  Tela 3: Toda obra nossa tem ART e contrato com prazo
-  Tela 4: Fale com a gente _[Link: WhatsApp]_
+🏗️ *Problema do dia e como resolvemos*
+  Tela 1: Problema do dia na obra 😬
+  Tela 2: Foto: cano antigo encontrado na demolição _[Enquete: O que você faria? Trocar / Remendar]_
+  Tela 3: Trocamos tudo e explicamos o motivo ao cliente
+  Tela 4: Quer uma obra com transparência assim? _[Link: WhatsApp]_
 
 ━━━━━━━━━━━━
 📅 *GANCHO DA SEMANA*
-Dezembro tem a trend 'Retrospectiva 2026' no Instagram: publique um carrossel ou Reel com as obras do ano e use esse mesmo post como anúncio de remarketing para quem já te segue ou assistiu seus vídeos, que é um criativo pronto e barato. Avise também nos anúncios a data das férias coletivas e o prazo-limite para instalação antes do Natal, e pause ou reduza as campanhas nos dias em que a empresa estiver fechada para não pagar por conversas que ninguém vai responder.
+Dezembro é mês de confraternização: grave e poste a festa de fim de ano da equipe (amigo secreto, churrasco na fábrica ou no canteiro), com os rostos e nomes de quem faz o trabalho. É o conteúdo de humanização mais natural do ano e costuma gerar muitos comentários de clientes e familiares dos funcionários. Use o formato 'POV: a última sexta antes das férias coletivas' com um áudio em alta da semana e publique um carrossel 'Obrigado, equipe' com uma foto de cada um.
 
 ━━━━━━━━━━━━
 📄 *PDF com os exemplos visuais de cada post, story e reel:*
