@@ -1,132 +1,131 @@
-Bom dia! ☀️ *Ideias de marketing de hoje (05/12)*
-_Tema: Bastidores da fábrica e da obra e humanização no Instagram_
+Bom dia! ☀️ *Ideias de marketing de hoje (06/12)*
+_Tema: Algoritmo e frequência no Instagram (horários, constância, métricas, o que mudou)_
 
 ━━━━━━━━━━━━
 💡 *ESTRATÉGIAS*
 
-🪨 *Série fixa "Um dia na marmoraria" gravada sem produção* (Marmoraria)
-• *O que fazer:* Escolha um dia fixo (toda terça, por exemplo) e grave com o celular, sem tripé nem edição elaborada, 5 a 8 trechos curtos do dia: chegada da chapa, corte, polimento, carregamento e instalação. Junte tudo num Reel de 20 a 30 segundos com o mesmo título toda semana, para o seguidor reconhecer a série. Use o som real das máquinas e uma legenda curta.
-• *Por que funciona:* No memorando de fim de 2025, Adam Mosseri, chefe do Instagram, apontou 2026 como o ano do conteúdo 'cru, real e humano', em contraste com o excesso de conteúdo de IA, e recomendou priorizar material que pareça autêntico, mesmo imperfeito. Para quem não tem estúdio, é uma vantagem.
-• Fonte: https://www.mlabs.com.br/blog/autenticidade
+🪨 *Conteúdo feito para ser enviado no Direct* (Marmoraria)
+• *O que fazer:* Em todo Reel ou carrossel, pense: 'para quem a pessoa vai mandar isso?'. Faça conteúdos que alguém envia para o marido, a esposa ou o arquiteto, como '3 pedras para quem tem criança em casa' e 'granito que não mancha com café'. Termine sempre com 'manda pra quem vai reformar a cozinha'. No Insights, acompanhe os 'compartilhamentos' de cada post e repita os temas que mais foram enviados.
+• *Por que funciona:* Segundo Adam Mosseri, chefe do Instagram, os três sinais que mais pesam são o tempo de exibição, as curtidas por alcance e os envios por alcance. Para chegar a quem ainda não te segue, os envios pesam mais.
+• Fonte: https://www.mlabs.com.br/?p=681289
 • Custo: baixo
 
-🪨 *"Quem faz a sua bancada": a equipe com rosto e nome* (Marmoraria)
-• *O que fazer:* Publique um post por semana apresentando um funcionário: foto de rosto no trabalho, nome, função, há quanto tempo está na empresa e uma curiosidade ('o Seu Zé já polia granito antes de existir quartzo'). Junte todos num destaque fixo chamado 'Equipe'. Na hora da instalação, marque no Stories quem foi à casa do cliente.
-• *Por que funciona:* Um estudo do Georgia Tech com a Yahoo Labs analisou 1,1 milhão de fotos do Instagram e concluiu que fotos com rosto humano recebem cerca de 38% mais curtidas e têm 32% mais chance de receber comentários. O estudo é de 2014, mas a lógica de que gente atrai mais que objeto continua valendo.
-• Fonte: https://www.news.gatech.edu/news/2014/03/20/face-it-instagram-pictures-faces-are-more-popular
+🪨 *Testar ganchos com Reels de teste (Trial Reels)* (Marmoraria)
+• *O que fazer:* Grave o mesmo vídeo com 2 ganchos diferentes nos 3 primeiros segundos (ex.: 'Essa pia foi feita de uma pedra só' × 'Quanto custa uma pia esculpida?'). Publique os dois com a opção 'Teste' ligada, que mostra o vídeo só para não seguidores. Depois de 24 a 72 horas, compare as métricas e compartilhe com os seguidores só o que for melhor.
+• *Por que funciona:* O Instagram lançou os Reels de teste para os criadores testarem conteúdo com não seguidores sem expor quem já segue. O painel mostra as métricas em cerca de 24 horas. O próprio Mosseri avisa que o alcance tende a ser menor, então compare só com os seus vídeos.
+• Fonte: https://creators.instagram.com/blog/instagram-trial-reels?locale=pt_BR
 • Custo: baixo
 
-🪨 *Só vídeo próprio: pare de repostar vídeos virais de outras marmorarias* (Marmoraria)
-• *O que fazer:* Revise o perfil e não poste mais vídeos baixados de outras contas (os famosos 'cortes de pia esculpida' de fora). Em vez disso, regrave a mesma ideia com as suas peças e a sua equipe, mesmo que fique mais simples. Em Configurações > Status da conta, confira se o perfil tem algum limite de recomendação.
-• *Por que funciona:* Em abril de 2026 o Instagram passou a deixar de recomendar contas que publicam principalmente conteúdo não original (fotos, carrosséis e reels repostados), para valorizar quem cria. Ou seja, conteúdo próprio de bastidores agora é o que tem chance de aparecer para não seguidores.
-• Fonte: https://petapixel.com/2026/04/30/new-instagram-policies-target-reposted-content/
+🪨 *Descobrir o seu melhor horário em 4 semanas* (Marmoraria)
+• *O que fazer:* Durante 4 semanas, poste os Reels alternando 3 horários: 12h, 18h30 e 20h30. Anote numa planilha o alcance e os envios de cada vídeo depois de 48 horas. No fim, fique com os 2 horários que mais renderam e confira no Insights > Público em que horas seus seguidores estão online.
+• *Por que funciona:* Segundo a Pesquisa Instagram no Brasil 2026 da Opinion Box, citada pela mLabs, 20% dos brasileiros usam mais a rede entre 18h e 20h e 27% entre 20h e meia-noite. Os estudos gerais divergem entre si (Buffer, Sprout, Hootsuite), por isso o teste no seu próprio perfil é o que vale.
+• Fonte: https://www.mlabs.com.br/blog/melhores-horarios-para-postar-no-instagram/
 • Custo: baixo
 
-🏗️ *Diário de obra nos Stories com destaque por cliente* (Construtora)
-• *O que fazer:* Para cada obra em andamento, poste 2 ou 3 Stories por semana com o progresso (o que foi feito hoje, quem trabalhou, um problema resolvido) e salve num destaque com o nome do bairro ('Obra Jardim Europa'). No fim, o destaque vira um portfólio completo, do terreno às chaves, que você manda para quem pede orçamento.
-• *Por que funciona:* O Sprout Social Index mostra que os consumidores querem das marcas conteúdo original que as humanize e sentem falta de transparência sobre como os produtos são feitos. Na pesquisa Pulse do 3º trimestre de 2026, a autenticidade aparece como a característica mais importante de uma marca nas redes. Mostrar a obra de verdade responde às duas coisas.
-• Fonte: https://sproutsocial.com/insights/behind-the-scenes-content/
+🏗️ *Constância realista: 3 a 5 posts por semana* (Construtora)
+• *O que fazer:* Monte um calendário fixo que caiba na rotina da obra: segunda, Reel de bastidor; quarta, carrossel educativo; sexta, antes e depois ou depoimento; sábado (opcional), Reel curto de time-lapse. Grave tudo numa única ida à obra por semana e agende pelo próprio Instagram. Stories todo dia, nem que seja um só.
+• *Por que funciona:* Um estudo da Buffer com 2,1 milhões de posts de 102 mil contas mostrou que postar de 3 a 5 vezes por semana pode mais que dobrar o crescimento de seguidores, comparado a 1 ou 2 vezes. Postar mais ajuda, mas cada post a mais rende menos.
+• Fonte: https://buffer.com/library/how-often-to-post-on-instagram/
 • Custo: baixo
 
-🏗️ *O engenheiro responde comentários com Reels* (Construtora)
-• *O que fazer:* Uma vez por semana, escolha uma pergunta deixada nos comentários ou no Direct ('pode tirar parede?', 'quanto tempo leva uma laje?') e use o recurso de responder ao comentário com um Reel: o engenheiro responde em 30 segundos, de capacete, na obra. O comentário original aparece como figurinha no vídeo, e quem perguntou é notificado.
-• *Por que funciona:* Segundo o Sprout Social Index 2025, 73% dos consumidores trocariam de marca se fossem ignorados nas redes, e a maioria espera respostas personalizadas. Responder em vídeo, com rosto e nome, transforma o atendimento em conteúdo e mostra quem está por trás da construtora.
-• Fonte: https://brandfolder.sproutsocial.com/VXTUTVL1/at/c5xxww63p5qnmhqrw5qsrb9n/index_2025_what-consumers-want-on-social.pdf
+🏗️ *Painel mensal com as 4 métricas que importam* (Construtora)
+• *O que fazer:* No 1º domingo de cada mês, abra o Insights e anote numa planilha: alcance de não seguidores, envios por post, tempo médio de exibição dos Reels e seguidores ganhos. Olhe os 3 posts com mais envios e os 3 com mais tempo de exibição e faça mais conteúdo parecido no mês seguinte. Esqueça o número de curtidas como meta.
+• *Por que funciona:* Guias de 2026 baseados nas falas de Mosseri (Metricool, mLabs) apontam que o crescimento depende principalmente do alcance de quem ainda não segue, puxado por envios e tempo de exibição. O próprio Mosseri orienta olhar taxas de engajamento, e não só visualizações ou curtidas.
+• Fonte: https://metricool.com/pt/algoritmo-instagram/
 • Custo: baixo
 
 ━━━━━━━━━━━━
 🎬 *REELS / VÍDEOS*
 
-🪨 *Um dia na marmoraria em 30 segundos* (30s)
-• *Gancho:* "6h da manhã. A chapa chegou."
-• *Cenas:* Caminhão descarregando a chapa ao amanhecer → Medição e marcação com giz → Corte na serra com água espirrando (som real) → Polimento da borda em close → Peça embalada saindo para entrega + 'até amanhã'
-• *Texto na tela:* Um dia na marmoraria · Ep. 1
-• *Áudio:* Som real das máquinas + áudio em alta 'day in my life' baixinho
-• *Legenda:* É assim que nasce a sua bancada. 🪨 Toda terça tem episódio novo de 'Um dia na marmoraria'. Siga para não perder e comente qual etapa você quer ver de perto!
+🪨 *Manda pra quem tem criança em casa* (20s)
+• *Gancho:* "Tem criança em casa? Não escolha essa pedra"
+• *Cenas:* Suco de uva derramado numa pedra clara porosa → Mesmo suco num quartzo ou granito escuro → Pano limpando: um mancha e o outro não → Marmorista: 'Para quem tem criança, vá de...' → Tela final: 'Manda pra quem vai reformar'
+• *Texto na tela:* Teste do suco de uva 🍇
+• *Áudio:* Áudio em alta de suspense / teste
+• *Legenda:* Teste real na nossa fábrica. 🍇 Qual você escolheria? Manda esse vídeo para quem está escolhendo a pedra da cozinha!
 
-🪨 *O polidor mais antigo da casa* (20s)
-• *Gancho:* "Ele faz isso há 25 anos ✋"
-• *Cenas:* Close das mãos do funcionário polindo → Abre o plano: rosto dele sorrindo → Ele fala uma frase: 'O segredo é não ter pressa' → Antes e depois da borda polida → Ele acenando para a câmera
-• *Texto na tela:* Seu Zé · 25 anos de pedra
-• *Áudio:* Voz dele + música acústica suave
-• *Legenda:* Por trás de cada bancada tem mãos que sabem o que fazem. 💛 Seu Zé está com a gente há 25 anos. Deixa um 👏 para ele aqui nos comentários!
+🪨 *Dois ganchos, um vídeo (para Trial Reels)* (15s)
+• *Gancho:* "Essa pia foi feita de uma pedra só"
+• *Cenas:* Close da pia esculpida pronta → Bloco/chapa original → Corte e escultura em velocidade acelerada → Água escorrendo na pia pronta → Versão B: mesmo vídeo começando com 'Quanto custa uma pia esculpida?'
+• *Texto na tela:* Versão A: 'Uma pedra só' · Versão B: 'Quanto custa?'
+• *Áudio:* Som real + trend 'satisfying'
+• *Legenda:* Pia esculpida inteira em uma única peça de pedra. 🤍 Quer uma no seu banheiro? Chama no Direct com PIA.
 
-🏗️ *O que ninguém vê numa obra* (25s)
-• *Gancho:* "O que você não vê na sua obra 👀"
-• *Cenas:* Engenheiro chegando às 6h30 e conferindo o projeto → Equipe no café da manhã no canteiro → Ferragem sendo amarrada antes da concretagem → Conferência de prumo e nível → Plano final: parede pronta, 'isso fica escondido, mas segura sua casa'
-• *Texto na tela:* O que fica escondido é o que segura sua casa
-• *Áudio:* Áudio em alta de suspense + revelação
-• *Legenda:* Depois do reboco ninguém vê, mas é aqui que se faz uma obra de verdade. 🏗️ Salve e mande para quem está construindo!
+🏗️ *Uma semana de obra em 15 segundos* (15s)
+• *Gancho:* "Segunda × sexta na mesma obra"
+• *Cenas:* Segunda: foto do ponto de partida, mesmo ângulo → Time-lapse do celular preso num poste ou parede → Sexta: mesmo ângulo, obra avançada → Corte final com a data de entrega
+• *Texto na tela:* Semana 12 de 24
+• *Áudio:* Trend de transição rápida
+• *Legenda:* Toda segunda tem um time-lapse novo da obra. 🏗️ Siga para acompanhar até a entrega das chaves!
 
-🏗️ *Engenheiro responde: dá pra tirar essa parede?* (30s)
-• *Gancho:* "Respondendo o comentário da Carla 👇"
-• *Cenas:* Figurinha do comentário na tela ('dá pra tirar parede de apartamento?') → Engenheiro na obra apontando para uma parede → Explica: estrutural × vedação em 2 frases → Mostra uma parede que foi removida numa obra real → 'Manda sua dúvida que eu respondo semana que vem'
-• *Texto na tela:* Estrutural ≠ vedação
-• *Áudio:* Voz do engenheiro com legenda automática
-• *Legenda:* Pergunta boa merece resposta em vídeo! 🎥 Deixe nos comentários a sua dúvida de obra; toda semana o engenheiro responde uma.
+🏗️ *Manda pra quem vai construir* (30s)
+• *Gancho:* "3 erros que encarecem sua obra"
+• *Cenas:* Engenheiro: '3 erros que encarecem sua obra' → Erro 1: começar sem projeto completo → Erro 2: comprar material por conta sem cronograma → Erro 3: mudar layout no meio da obra → 'Manda pra quem vai construir em 2027'
+• *Texto na tela:* 1. Sem projeto 2. Sem cronograma 3. Mudar no meio
+• *Áudio:* Voz do engenheiro + legenda automática
+• *Legenda:* Esses 3 erros custam caro, e a gente vê toda semana. 💸 Salve e envie para quem vai construir ou reformar no ano que vem.
 
 ━━━━━━━━━━━━
 🖼️ *POSTS PARA O FEED*
 
-🪨 *Conheça quem faz sua bancada* (Carrossel)
-  1. Quem faz a sua bancada? 👷 — Foto da equipe toda na fábrica
-  2. Ana · atendimento — Responde seu orçamento no WhatsApp
-  3. Marcos · medição — Vai até a sua casa com a trena e o laser
-  4. Seu Zé · polimento — 25 anos deixando a borda perfeita
-  5. Paulo e Rafa · instalação — Os últimos a sair da sua cozinha
-• *Legenda:* Antes de ser pedra na sua casa, ela passa por essas mãos. 💛 Prazer, essa é a nossa equipe! Qual deles já foi aí na sua casa? Marca aqui nos comentários.
-• #marmoraria #nossaequipe #bastidores #granito #feitoamao
+🪨 *Guia rápido: qual pedra para cada cômodo* (Carrossel)
+  1. Qual pedra para cada cômodo? — Salve para consultar na hora de escolher
+  2. Cozinha — Granito ou quartzo: resistem a manchas e calor
+  3. Banheiro — Mármore ou quartzo com impermeabilização
+  4. Área gourmet — Granito escuro ou sinterizado: aguentam sol e churrasco
+  5. Escada — Granito com acabamento antiderrapante
+• *Legenda:* Guarde este guia! 📌 E mande para quem está reformando. Ficou alguma dúvida? Pergunte nos comentários.
+• #marmoraria #granito #quartzo #reforma #dicasdedecoracao
 
-🪨 *O erro que virou aprendizado* (Foto)
-  1. Essa peça quebrou. E daí? — Foto real de uma peça trincada na fábrica
-• *Legenda:* Sim, acontece. 😅 Essa chapa trincou no corte semana passada. A gente refez do zero e o cliente recebeu no prazo, sem pagar nada a mais. Mostrar os bastidores é mostrar também o que dá errado e como a gente resolve.
-• #bastidores #marmoraria #transparencia #vidadeempreendedor
+🪨 *Enquete no feed: clara ou escura?* (Foto)
+  1. Clara ou escura? Vota aí 👇 — Foto lado a lado de duas cozinhas com bancadas clara e escura
+• *Legenda:* Comente 1 para a clara ou 2 para a escura. 🗳️ Domingo que vem a gente mostra o resultado e os prós e contras de cada uma!
+• #marmoraria #cozinha #bancada #decoracao
 
-🏗️ *Da fundação às chaves em 6 fotos* (Carrossel)
-  1. Do zero às chaves 🔑 — Foto do terreno vazio
-  2. Mês 1: fundação — Equipe na escavação
-  3. Mês 3: estrutura — Laje concretada
-  4. Mês 5: acabamento — Revestimento sendo assentado
-  5. Entrega — Família recebendo as chaves com a equipe
-• *Legenda:* Cada foto dessa tem muita gente por trás. 🏗️ Obrigado à equipe que tornou essa casa realidade, e à família que confiou na gente. Arrasta até o fim para ver a entrega!
-• #construtora #obra #construcao #entregadechaves #bastidoresdaobra
+🏗️ *Quanto tempo leva cada etapa da obra* (Carrossel)
+  1. Quanto tempo leva sua obra? — Casa térrea de 120 m², como referência
+  2. Fundação — 2 a 4 semanas
+  3. Estrutura e alvenaria — 2 a 3 meses
+  4. Instalações e cobertura — 1 a 2 meses
+  5. Acabamento — 2 a 3 meses (é aqui que mais atrasa)
+• *Legenda:* Prazo é a pergunta nº 1 de quem vai construir. ⏳ Salve este post e mande para quem está planejando a obra! Cada projeto é único; peça o seu cronograma pelo link da bio.
+• #construtora #obra #cronograma #construcao #casapropria
 
-🏗️ *Mestre de obras conta sua história* (Depoimento)
-  1. "Comecei como servente" — Foto do mestre de obras na obra
-  2. 20 anos depois — Citação curta sobre o orgulho de entregar casas
-• *Legenda:* Conheça o Toninho, nosso mestre de obras. 👷 Começou como servente e hoje coordena equipes inteiras. É gente assim que cuida da sua obra. Deixa um 👏 para ele!
-• #mestredeobras #construtora #nossaequipe #construcaocivil
+🏗️ *Mesmo ângulo, 6 meses depois* (Antes e depois)
+  1. Mesmo ângulo, 6 meses depois — Foto do terreno
+  2. Hoje — Foto da casa pronta, mesmo ângulo
+• *Legenda:* Arrasta pro lado e vê a mágica (que na verdade é muito trabalho 😅). 🏡 Marque alguém que sonha em construir!
+• #antesedepois #construtora #obra #casanova
 
 ━━━━━━━━━━━━
 📱 *STORIES*
 
-🪨 *Bastidores ao vivo: adivinha a pedra*
-  Tela 1: Chegou chapa nova! Adivinha qual 👀 _[Quiz: São Gabriel / Branco Itaúnas / Preto Absoluto]_
-  Tela 2: Revelação: foto da chapa inteira
-  Tela 3: Ficaria bonita na sua cozinha? _[Enquete: Muito! / Prefiro clara]_
-  Tela 4: Quer ver ela de perto? _[Link: WhatsApp]_
+🪨 *Que horas você vê o Instagram?*
+  Tela 1: Pergunta rápida pra gente melhorar 🙏
+  Tela 2: Que horas você mais vê o Instagram? _[Enquete: Almoço / Noite]_
+  Tela 3: Que tipo de vídeo você quer ver mais? _[Quiz: Bastidores / Antes e depois / Dicas]_
+  Tela 4: Obrigado! Vem novidade nesse horário 😉
 
-🪨 *Pergunte para a equipe*
-  Tela 1: Hoje a equipe responde vocês 🙋 _[Caixinha de perguntas]_
-  Tela 2: Vídeo do polidor respondendo a 1ª pergunta
-  Tela 3: Vídeo do instalador respondendo a 2ª pergunta
-  Tela 4: Qual funcionário você quer conhecer? _[Enquete: Polidor / Instalador]_
+🪨 *Bastidores de um Reel de teste*
+  Tela 1: Estamos testando 2 vídeos novos 🎬
+  Tela 2: Qual começo você assistiria até o fim? _[Enquete: 'Uma pedra só' / 'Quanto custa?']_
+  Tela 3: O vencedor sai sexta no feed _[Contagem regressiva: sexta]_
+  Tela 4: Quer o orçamento de uma pia esculpida? _[Link: WhatsApp]_
 
-🏗️ *Café da manhã no canteiro*
-  Tela 1: 6h30, café no canteiro ☕
-  Tela 2: Equipe reunida antes de começar _[Enquete: Você toma café antes de trabalhar? Sempre / Nunca]_
-  Tela 3: Hoje: concretagem da laje _[Quiz: Quanto tempo a laje leva para curar? 7 / 28 dias]_
-  Tela 4: Resposta: 28 dias para a resistência total
+🏗️ *O que você quer ver da obra?*
+  Tela 1: Você manda no conteúdo 👷 _[Enquete: Time-lapse / Dicas do engenheiro]_
+  Tela 2: Qual dúvida de obra você tem? _[Caixinha de perguntas]_
+  Tela 3: Toda segunda tem time-lapse novo _[Lembrete: ative as notificações]_
 
-🏗️ *Problema do dia e como resolvemos*
-  Tela 1: Problema do dia na obra 😬
-  Tela 2: Foto: cano antigo encontrado na demolição _[Enquete: O que você faria? Trocar / Remendar]_
-  Tela 3: Trocamos tudo e explicamos o motivo ao cliente
-  Tela 4: Quer uma obra com transparência assim? _[Link: WhatsApp]_
+🏗️ *Resumo da semana na obra*
+  Tela 1: Resumo da semana 📋
+  Tela 2: Foto: laje pronta _[Quiz: Quantos caminhões de concreto? 3 / 6 / 9]_
+  Tela 3: Resposta: 6 caminhões!
+  Tela 4: Próxima semana: alvenaria _[Enquete: Acompanhando? 👍 / 👀]_
 
 ━━━━━━━━━━━━
 📅 *GANCHO DA SEMANA*
-Dezembro é mês de confraternização: grave e poste a festa de fim de ano da equipe (amigo secreto, churrasco na fábrica ou no canteiro), com os rostos e nomes de quem faz o trabalho. É o conteúdo de humanização mais natural do ano e costuma gerar muitos comentários de clientes e familiares dos funcionários. Use o formato 'POV: a última sexta antes das férias coletivas' com um áudio em alta da semana e publique um carrossel 'Obrigado, equipe' com uma foto de cada um.
+Começa o mês com mais tempo livre no celular: dezembro tem feriados, recesso e férias, e muita gente planeja a reforma do ano que vem nesse período. Use a trend de fim de ano 'Retrospectiva / Meu 2026 em 10 segundos' (Reel com cortes rápidos das obras do ano num áudio em alta) e aproveite para testar, com Reels de teste, ganchos de 'planejamento 2027' ('Vai reformar em 2027? Comece por aqui'). Mantenha a constância mesmo nas férias coletivas: grave e agende antes 3 posts por semana até a volta.
 
 ━━━━━━━━━━━━
 📄 *PDF com os exemplos visuais de cada post, story e reel:*
