@@ -1,131 +1,141 @@
-Bom dia! ☀️ *Ideias de marketing de hoje (07/12)*
-_Tema: Reels que viralizam (ganchos, tendências, áudios em alta, antes/depois)_
+Bom dia! ☀️ *Ideias de marketing de hoje (08/12)*
+_Tema: Carrosséis educativos e conteúdo que gera salvamentos e compartilhamentos_
 
 ━━━━━━━━━━━━
 💡 *ESTRATÉGIAS*
 
-🪨 *Movimento + texto na tela no primeiro segundo* (Marmoraria)
-• *O que fazer:* Comece todo Reel já com ação: água jorrando na serra, chapa sendo erguida ou a bancada encaixando. Nada de logo ou de 'oi, gente'. Coloque um texto grande na tela desde o 1º frame (ex.: 'Isso aqui era um bloco de pedra'). Depois de publicar, veja no painel do Reel a taxa de pulo e regrave os ganchos dos vídeos em que muita gente saiu cedo.
-• *Por que funciona:* O Instagram está trocando a antiga métrica de visualização pela 'taxa de pulo', que mostra quem sai nos 3 primeiros segundos, segundo a Metricool. A NestScale relata até 50% mais retenção de 3 segundos com texto na tela e movimento logo no início, mas é um dado não publicado: use como direção e confira no seu painel.
-• Fonte: https://metricool.com/instagram-reel-analytics/
+🪨 *Carrossel "de consulta": feito para salvar e voltar depois* (Marmoraria)
+• *O que fazer:* Transforme as dúvidas que mais chegam no Direct em carrosséis de referência: 'como limpar cada pedra', 'tamanhos padrão de bancada', 'o que pode e o que não pode em cima do mármore'. Use 1 dica por slide, letra grande e fundo de pedra real. No 1º slide escreva 'Salve para consultar' e no último 'Manda para quem vai reformar'.
+• *Por que funciona:* No relatório de engajamento da Socialinsider (21,3 milhões de posts de marcas), o carrossel foi o formato com a maior mediana de salvamentos, à frente de Reels e fotos, e liderou a taxa média de engajamento por seguidor. Conteúdo de consulta é o que mais se salva.
+• Fonte: https://www.socialinsider.io/pt/social-media-benchmarks/instagram-engagement-report
 • Custo: baixo
 
-🪨 *Mini-documentário de 45 a 60 segundos: da chapa à pia* (Marmoraria)
-• *O que fazer:* Uma vez por semana, faça um Reel mais longo, de 45 a 60 segundos, contando a história de uma peça: o cliente pediu, a chapa escolhida, o corte, a escultura da cuba, o polimento e a instalação. Narre com a sua voz e troque de cena a cada 2 ou 3 segundos para não cansar. Os outros Reels da semana podem continuar curtos.
-• *Por que funciona:* A análise de 2026 da Socialinsider aponta que, embora os Reels possam ter até 20 minutos, a faixa de 45 a 60 segundos é a que gera mais engajamento e visualizações. A empresa recomenda conferir se os seus melhores vídeos também caem nessa faixa.
-• Fonte: https://socialinsider.io/blog/instagram-reels-length/
+🪨 *Palavras-chave da cidade no texto dos slides e na legenda* (Marmoraria)
+• *O que fazer:* Escreva nas primeiras linhas da legenda e no texto do 1º slide os termos que o cliente digitaria na busca do Instagram: 'bancada de granito em [sua cidade]', 'pia esculpida', 'quartzo branco'. Preencha o texto alternativo da 1ª imagem (Configurações avançadas) descrevendo a foto de verdade. Coloque a cidade também no nome do perfil.
+• *Por que funciona:* Segundo a Buffer, o que mais define o topo da busca do Instagram é a correspondência com as palavras-chave digitadas, procuradas em nome de usuário, bio, legenda, hashtags e local. A Buffer e a Metricool indicam que o texto dentro das imagens e vídeos também ajuda o post a ser encontrado.
+• Fonte: https://buffer.com/library/instagram-search/
 • Custo: baixo
 
-🪨 *Banco de áudios em alta salvos toda segunda* (Marmoraria)
-• *O que fazer:* Toda segunda, reserve 15 minutos para rolar o Reels e a lista de músicas em alta (aparece ao criar um Reel) e salve de 5 a 10 áudios com o botão 'Salvar áudio'. Dê preferência aos que estão começando a subir (poucos milhares de vídeos). Durante a semana, encaixe seus vídeos de fábrica nesses áudios, sem trocar o conteúdo: só a trilha muda.
-• *Por que funciona:* O Instagram permite ver as músicas em alta na tela de criação do Reel e salvar qualquer áudio para usar depois. Ter os áudios separados antes evita perder a onda de uma trend, que costuma durar poucos dias. Ferramentas de agendamento podem não mostrar todos os áudios em alta, por isso salve direto no app.
-• Fonte: https://about.instagram.com/pt_BR/blog/tips-and-tricks/how-to-add-music-to-instagram-reels/
+🪨 *Catálogo de pedras em carrossel de 20 slides com música* (Marmoraria)
+• *O que fazer:* Faça um carrossel-catálogo com até 20 pedras que você tem no pátio: foto da chapa, nome, cor e faixa de preço por m². Adicione uma música calma na hora de publicar (não dá para incluir depois) e fixe o post no perfil. Quando alguém perguntar 'que pedras vocês têm?', mande o link do post. Atenção: com mais de 10 slides, publique direto pelo app.
+• *Por que funciona:* Desde 2024 o Instagram permite até 20 fotos ou vídeos num mesmo post, e a Meta liberou música em carrossel. Um catálogo assim vira material de consulta que o cliente salva e envia para o arquiteto ou o cônjuge.
+• Fonte: https://macmagazine.com.br/post/2024/08/08/instagram-agora-permite-criar-carrosseis-com-ate-20-imagens-e-videos/
 • Custo: baixo
 
-🏗️ *Rosto humano nos 3 primeiros segundos* (Construtora)
-• *O que fazer:* Abra os Reels da obra com uma pessoa falando para a câmera: o engenheiro, o mestre de obras ou o próprio cliente, dizendo uma frase forte ('Essa casa ia cair. Olha o que achamos'). Só depois corte para as imagens da obra. Compare no painel a retenção desses vídeos com a dos que abrem só com imagem da obra.
-• *Por que funciona:* Segundo a Metricool, vídeos com uma pessoa real nos 3 primeiros segundos têm retenção bem maior que os que abrem só com objetos ou paisagem. Numa obra, mostrar quem trabalha também passa confiança.
-• Fonte: https://metricool.com/instagram-reel-analytics/
+🏗️ *Checklist de vistoria para salvar antes de receber as chaves* (Construtora)
+• *O que fazer:* Faça um carrossel em formato de checklist ('□ Testar todas as tomadas', '□ Abrir todas as torneiras', '□ Conferir caimento do box'...) com 6 a 8 itens e uma foto real de cada um. Termine com 'Salve e use no dia da entrega'. Republique a mesma ideia a cada 3 meses com fotos novas.
+• *Por que funciona:* Blogs de estratégia como HubSpot e SocialBee afirmam que o Instagram dá mais peso a salvamentos e compartilhamentos do que a curtidas, e que uma taxa alta de salvamento amplia a distribuição no Explorar. Não há confirmação oficial dos pesos, mas checklist é o formato mais 'salvável' que existe.
+• Fonte: https://blog.hubspot.com/marketing/instagram-seo
 • Custo: baixo
 
-🏗️ *Série em partes: "Reforma da casa da Dona Lúcia – Parte 1"* (Construtora)
-• *O que fazer:* Escolha uma obra com uma boa história (casa antiga, problema escondido, família emocionada) e transforme em série de 4 a 6 Reels numerados. Termine cada parte com um gancho para a próxima ('na parte 2 a gente abriu a parede e…'). Fixe a Parte 1 no perfil e coloque na legenda o link das anteriores.
-• *Por que funciona:* Ganchos de curiosidade mantêm a pessoa assistindo: numa amostra de 120 vídeos de um criador, eles tiveram em média 68% de retenção nos 3 primeiros segundos, mais que outros tipos. A amostra é pequena e autodeclarada. Séries também fazem quem chega pela Parte 2 voltar ao perfil para ver a Parte 1, o que gera seguidores.
-• Fonte: https://dev.to/bulkdl/hook-engineering-the-science-of-the-first-3-seconds-in-short-form-video-2026-2jp9
+🏗️ *Legenda diferente em cada foto do carrossel da obra* (Construtora)
+• *O que fazer:* Use o recurso novo de legendas por foto: no carrossel 'Etapas da obra', cada slide ganha uma explicação própria (o que está sendo feito, por que, quanto tempo leva). A legenda geral fica curta, com chamada para salvar e enviar. Assim a pessoa aprende enquanto arrasta, e você não precisa encher a imagem de texto.
+• *Por que funciona:* Em junho de 2026 o Instagram liberou legendas diferentes para cada foto do carrossel. Mais texto útil por slide aumenta o tempo que a pessoa passa no post e deixa o conteúdo mais educativo, que é o que gera salvamento.
+• Fonte: https://olhardigital.com.br/2026/06/18/internet-e-redes-sociais/instagram-libera-legendas-diferentes-para-cada-foto-do-carrossel-veja-como-usar/
 • Custo: baixo
 
 ━━━━━━━━━━━━
 🎬 *REELS / VÍDEOS*
 
-🪨 *Isso aqui era um bloco de pedra* (12s)
-• *Gancho:* "Isso aqui era um bloco de pedra 🪨"
-• *Cenas:* Plano do bloco/chapa bruta com o texto na tela (1s) → Serra cortando com água (2s) → Escultura da cuba em acelerado (3s) → Polimento revelando o brilho (2s) → Pia instalada com a torneira aberta (3s)
-• *Texto na tela:* Bloco → Pia esculpida
-• *Áudio:* Áudio em alta salvo na segunda (batida que acompanhe os cortes)
-• *Legenda:* Do bruto ao brilho. ✨ Quer uma pia esculpida assim? Chama no Direct com a palavra PIA. Manda para quem ama um 'satisfying'!
+🪨 *Como limpar cada pedra em 20 segundos* (20s)
+• *Gancho:* "Você está limpando sua bancada errado"
+• *Cenas:* Mão com produto de limpeza forte sobre o mármore: 'NÃO!' → Mármore: pano úmido + detergente neutro → Granito: pode usar detergente e álcool → Quartzo: nada de solvente ou palha de aço → Tela final: 'Salve para não esquecer'
+• *Texto na tela:* Mármore · Granito · Quartzo
+• *Áudio:* Áudio em alta de 'erro x acerto'
+• *Legenda:* Cada pedra pede um cuidado diferente. 🧽 Salve este vídeo e mande para quem acabou de instalar bancada nova!
 
-🪨 *Mini-doc: a bancada da família Souza* (55s)
-• *Gancho:* "Ela pediu uma bancada impossível"
-• *Cenas:* Print do pedido do cliente: bancada de 4 m sem emenda → Busca da chapa no pátio: 'achamos a única que dava' → Transporte com 6 pessoas segurando → Corte e acabamento → Instalação tensa + cliente vendo pela 1ª vez → Abraço e plano final da cozinha
-• *Texto na tela:* 4 metros · zero emendas
-• *Áudio:* Narração própria + trilha épica baixa
-• *Legenda:* 4 metros de quartzo, sem nenhuma emenda. Deu frio na barriga, mas deu certo! 😅 Assista até o final para ver a reação. Quer uma bancada assim? Link na bio.
+🪨 *Tour pelo pátio em 30 segundos* (30s)
+• *Gancho:* "Passeia comigo pelas pedras do pátio"
+• *Cenas:* Portão do pátio abrindo → Câmera andando entre as chapas, com o nome de cada uma na tela → Close das texturas → Parada na pedra mais pedida do mês → 'O catálogo completo está fixado no perfil'
+• *Texto na tela:* Nome da pedra em cada chapa
+• *Áudio:* Música calma em alta (lo-fi)
+• *Legenda:* Qual dessas você escolheria? 🪨 O catálogo completo com preços está fixado no perfil. Salve para escolher com calma!
 
-🏗️ *Olha o que achamos na parede* (25s)
-• *Gancho:* "Essa casa ia cair. Olha o que achamos"
-• *Cenas:* Engenheiro falando para a câmera, com a parede atrás → Close da viga podre ou da trinca escondida → Explicação em uma frase do risco → Reforço estrutural sendo feito → Parede pronta: 'agora sim'
-• *Texto na tela:* Problema escondido → resolvido
-• *Áudio:* Áudio de suspense em alta + voz
-• *Legenda:* Por isso a gente sempre faz vistoria antes de reformar. 🔍 Salve e mande para quem vai comprar casa usada!
+🏗️ *Vistoria de entrega: o que testar* (30s)
+• *Gancho:* "Vai receber as chaves? Teste isso antes"
+• *Cenas:* Engenheiro com prancheta na porta do imóvel → Testando tomada com testador → Abrindo torneira e conferindo a pressão → Jogando água no box para ver o caimento → 'Checklist completo no carrossel fixado'
+• *Texto na tela:* Tomadas · Água · Caimento · Portas
+• *Áudio:* Voz do engenheiro + legenda automática
+• *Legenda:* Não assine o termo de entrega sem testar isso! ✅ Salve o vídeo e mande para quem vai receber as chaves.
 
-🏗️ *Reforma da Dona Lúcia – Parte 1* (40s)
-• *Gancho:* "Parte 1: a casa de 1978 da Dona Lúcia"
-• *Cenas:* Dona Lúcia na porta: 'moro aqui há 45 anos' → Tour rápido pelos problemas → Engenheiro mostrando o projeto → Primeiro dia de demolição → Gancho: 'na parte 2 a gente abriu o piso e…'
-• *Texto na tela:* Parte 1 de 5
-• *Áudio:* Música emocional em alta
-• *Legenda:* Começa hoje a série da reforma da casa da Dona Lúcia! 🏠💛 Siga para não perder a Parte 2 e comente o que você mudaria primeiro.
+🏗️ *Quanto de material para 10 m² de parede* (25s)
+• *Gancho:* "Quantos blocos vão em 10 m² de parede?"
+• *Cenas:* Pergunta na tela sobre a parede vazia → Engenheiro conta os blocos por m² → Mostra a argamassa necessária → Resultado na tela com a margem de perda → 'Salve para fazer sua conta'
+• *Texto na tela:* Blocos + argamassa + 10% de perda
+• *Áudio:* Trend 'matemática da obra'
+• *Legenda:* Conta simples que evita desperdício (e viagem extra ao depósito). 🧱 Salve para usar no seu orçamento!
 
 ━━━━━━━━━━━━
 🖼️ *POSTS PARA O FEED*
 
-🪨 *5 ganchos de Reels que viraram vendas (bastidor da marmoraria)* (Carrossel)
-  1. Os vídeos que mais trouxeram clientes — Prints dos 3 Reels com mais visualizações
-  2. 1. 'Isso era um bloco de pedra' — X mil visualizações
-  3. 2. 'Teste do suco de uva' — X mil envios
-  4. 3. 'Pia de uma pedra só' — X orçamentos no Direct
-  5. Qual vídeo você quer ver? — Comente sua ideia
-• *Legenda:* Abrimos os números! 📊 Esses foram os vídeos que mais trouxeram gente aqui para a marmoraria. Qual você quer que a gente grave agora? Comenta aí!
-• #marmoraria #reels #bastidores #pedrasnaturais
+🪨 *Como limpar cada tipo de pedra* (Carrossel)
+  1. Como limpar sua bancada 🧽 — Salve para consultar
+  2. Mármore — Detergente neutro e pano macio. Nada de limão ou vinagre.
+  3. Granito — Detergente e álcool. Seque para não marcar.
+  4. Quartzo — Sabão neutro. Evite solvente e palha de aço.
+  5. Sinterizado — Aguenta quase tudo, mas evite batidas nas bordas
+  6. Manda pra quem tem bancada nova — Dúvidas? Chama no Direct
+• *Legenda:* Bancada de pedra dura a vida toda se for bem cuidada. 💛 Salve este guia e compartilhe com quem acabou de reformar! #bancadadegranito em [sua cidade]
+• #marmoraria #limpezadecasa #bancadadegranito #marmore #quartzo
 
-🪨 *Lavabo antes e depois* (Antes e depois)
-  1. Lavabo comum → lavabo de revista — Foto antes
-  2. Depois — Foto depois com cuba esculpida e iluminação
-• *Legenda:* Lavabo é o cômodo mais barato de transformar e o que mais impressiona as visitas. 😍 Arraste para ver o depois! Orçamento pelo link da bio.
-• #lavabo #antesedepois #marmoraria #cubaesculpida
+🪨 *Medidas padrão de bancada (para salvar)* (Carrossel)
+  1. Medidas que todo projeto usa 📏 — Salve antes de reformar
+  2. Altura da cozinha — Entre 90 e 95 cm
+  3. Profundidade — Em torno de 60 cm
+  4. Banheiro — Altura entre 85 e 95 cm
+  5. Ilha — Deixe 90 cm livres para circular em volta
+• *Legenda:* Essas medidas evitam muita dor de cabeça na hora de projetar. 📐 Mande para o seu arquiteto ou para quem vai reformar. Cada caso é único: confirme com a medição técnica!
+• #marmoraria #projetodecozinha #medidas #reforma #arquitetura
 
-🏗️ *A série da Dona Lúcia: guia dos episódios* (Carrossel)
-  1. Série: a casa da Dona Lúcia — Foto da Dona Lúcia na porta
-  2. Parte 1 — A casa de 1978
-  3. Parte 2 — O que achamos embaixo do piso
-  4. Parte 3 — Telhado novo
-  5. Final — A reação dela (em breve)
-• *Legenda:* Perdeu algum episódio? Tá tudo aqui. 📺 Os Reels estão fixados no perfil. Ative as notificações para ver o final!
-• #reforma #construtora #serie #antesedepois
+🏗️ *Checklist de vistoria de entrega* (Carrossel)
+  1. Checklist: dia de receber as chaves — Salve e leve no celular
+  2. □ Elétrica — Teste todas as tomadas e interruptores
+  3. □ Hidráulica — Abra todas as torneiras e dê descarga
+  4. □ Box e áreas molhadas — Jogue água e confira o caimento
+  5. □ Portas e janelas — Abra, feche e confira as trancas
+  6. □ Acabamento — Procure trincas, manchas e rejunte falhando
+• *Legenda:* Salve este checklist e use no dia da entrega! ✅ Na nossa construtora a vistoria é feita junto com o cliente, item por item. Manda para quem vai receber imóvel novo.
+• #vistoria #imovelnovo #construtora #entregadechaves #dicasdeobra
 
-🏗️ *Meme de obra (trend de humor)* (Foto)
-  1. O cliente: 'é só uma paredinha' — Foto do engenheiro olhando a parede estrutural com cara de espanto
-• *Legenda:* Quem trabalha com obra sabe. 😂 Marque aquele amigo que acha que 'é só uma paredinha'. (E antes de quebrar, chama um engenheiro!)
-• #humordeobra #engenhariacivil #construtora #reforma
+🏗️ *Etapas da obra com legenda em cada foto* (Carrossel)
+  1. As 6 etapas da sua obra — Arraste e leia a legenda de cada foto
+  2. 1. Projeto e aprovação — Antes da primeira pá de terra
+  3. 2. Fundação — A base de tudo
+  4. 3. Estrutura — Pilares, vigas e lajes
+  5. 4. Alvenaria e telhado — A casa ganha forma
+  6. 5 e 6. Instalações e acabamento — Onde mais se decide e mais atrasa
+• *Legenda:* Cada foto tem uma explicação: é só arrastar. 🏗️ Salve para entender o que acontece em cada fase da sua obra!
+• #construcao #obra #construtora #etapasdaobra #casapropria
 
 ━━━━━━━━━━━━
 📱 *STORIES*
 
-🪨 *Vote no próximo Reel*
-  Tela 1: Você escolhe o próximo Reel 🎬
-  Tela 2: Qual vídeo você quer ver? _[Enquete: Pia esculpida / Escada de granito]_
-  Tela 3: Qual música combina? _[Quiz: Funk / Sertanejo / Eletrônica]_
-  Tela 4: Sai quinta! Ative o lembrete _[Contagem regressiva: quinta]_
+🪨 *Quiz: qual pedra mancha com limão?*
+  Tela 1: Quiz rápido! 🍋 _[Quiz: Qual mancha com limão? Mármore / Granito / Quartzo]_
+  Tela 2: Resposta: mármore! O ácido corrói o brilho
+  Tela 3: Quer o guia de limpeza completo? _[Enquete: Quero! / Já salvei]_
+  Tela 4: Está no post de hoje, salva lá 📌 _[Figurinha: post do feed]_
 
-🪨 *Bastidores da gravação*
-  Tela 1: Gravando Reel na fábrica 😅
-  Tela 2: Erro de gravação engraçado _[Enquete: Ficou bom? 😂 / Regrava]_
-  Tela 3: Prévia de 3 segundos do Reel _[Caixinha: O que você acha que é?]_
-  Tela 4: Quer uma peça dessas? _[Link: WhatsApp]_
+🪨 *Você salvou o catálogo?*
+  Tela 1: Catálogo novo no perfil 📖
+  Tela 2: Qual cor você procura? _[Enquete: Clara / Escura]_
+  Tela 3: Qual sua faixa de orçamento? _[Controle deslizante: R$ 💰]_
+  Tela 4: Te mandamos as opções no Direct _[Link: WhatsApp]_
 
-🏗️ *Teaser da Parte 2*
-  Tela 1: Parte 2 sai hoje às 18h 👀 _[Contagem regressiva: 18h]_
-  Tela 2: Foto borrada do que achamos no piso _[Quiz: Cano / Tesouro / Cupim]_
-  Tela 3: Assistiu a Parte 1? _[Enquete: Sim / Vou ver agora]_
+🏗️ *Você sabe vistoriar seu imóvel?*
+  Tela 1: Você sabe vistoriar seu imóvel? _[Enquete: Sei / Não faço ideia]_
+  Tela 2: O que você testaria primeiro? _[Quiz: Tomadas / Torneiras / Portas]_
+  Tela 3: Checklist completo no post de hoje _[Figurinha: post do feed]_
 
-🏗️ *Caixinha: que obra vira série?*
-  Tela 1: Sua casa pode virar série 🎥
-  Tela 2: Vai reformar? Conte sua história _[Caixinha de perguntas]_
-  Tela 3: Que tipo de obra você quer acompanhar? _[Enquete: Casa antiga / Construção do zero]_
-  Tela 4: Fale com a gente _[Link: WhatsApp]_
+🏗️ *Que conteúdo você quer salvar?*
+  Tela 1: Próximo guia: você escolhe 📌
+  Tela 2: Qual guia você quer? _[Enquete: Custos da obra / Documentos da obra]_
+  Tela 3: Deixe sua dúvida _[Caixinha de perguntas]_
+  Tela 4: Respondemos no próximo carrossel
 
 ━━━━━━━━━━━━
 📅 *GANCHO DA SEMANA*
-Semana pré-Natal: no Reels sobem os áudios natalinos e as trends de 'casa pronta para as festas'. Grave um Reel 'Natal na cozinha nova': mesa posta sobre a bancada que você instalou, com áudio natalino em alta, e um antes e depois rápido. Na construtora, use a trend 'Meu último dia de obra antes das férias' com a equipe de gorro de Papai Noel e capacete. Salve agora os áudios de Natal que estão subindo para usar até o dia 24.
+Fim de ano é época de faxina e de receber visitas: aproveite com carrosséis 'Guia de limpeza para a ceia' (marmoraria: como tirar mancha de vinho, gordura e café da bancada antes e depois das festas) e 'Checklist da casa para as férias' (construtora: o que conferir antes de viajar, como registro, telhado e calhas antes das chuvas de verão). Os dois formatos são altamente salváveis e compartilháveis nesta época. Use música natalina em alta no carrossel.
 
 ━━━━━━━━━━━━
 📄 *PDF com os exemplos visuais de cada post, story e reel:*
