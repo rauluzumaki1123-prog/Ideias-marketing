@@ -1,141 +1,133 @@
-Bom dia! ☀️ *Ideias de marketing de hoje (08/12)*
-_Tema: Carrosséis educativos e conteúdo que gera salvamentos e compartilhamentos_
+Bom dia! ☀️ *Ideias de marketing de hoje (09/12)*
+_Tema: Colabs e parcerias no Instagram (arquitetos, designers, lojas de planejados, clientes)_
 
 ━━━━━━━━━━━━
 💡 *ESTRATÉGIAS*
 
-🪨 *Carrossel "de consulta": feito para salvar e voltar depois* (Marmoraria)
-• *O que fazer:* Transforme as dúvidas que mais chegam no Direct em carrosséis de referência: 'como limpar cada pedra', 'tamanhos padrão de bancada', 'o que pode e o que não pode em cima do mármore'. Use 1 dica por slide, letra grande e fundo de pedra real. No 1º slide escreva 'Salve para consultar' e no último 'Manda para quem vai reformar'.
-• *Por que funciona:* No relatório de engajamento da Socialinsider (21,3 milhões de posts de marcas), o carrossel foi o formato com a maior mediana de salvamentos, à frente de Reels e fotos, e liderou a taxa média de engajamento por seguidor. Conteúdo de consulta é o que mais se salva.
-• Fonte: https://www.socialinsider.io/pt/social-media-benchmarks/instagram-engagement-report
+🪨 *Deixe o arquiteto publicar e você aceitar a collab* (Marmoraria)
+• *O que fazer:* Quando terminar uma obra com arquiteto, grave o Reel da bancada pronta e mande o arquivo para ele publicar no perfil dele, convidando a marmoraria como colaboradora. Você só aceita o convite. Combine isso já no fechamento ('a gente grava, você posta'). Assim o vídeo aparece nos dois perfis, mas parte do público e da credibilidade do arquiteto.
+• *Por que funciona:* Num relatório da Emplifi sobre o 1º semestre de 2026, collabs publicados pelo parceiro, principalmente Reels, geraram mais engajamento orgânico e mais compartilhamentos. Para perfis pequenos, as collabs aceitas tiveram 5 vezes mais interações do que os posts comuns da própria marca.
+• Fonte: https://emplifi.io/resources/instagram-collaborations-boost-organic-engagement/
 • Custo: baixo
 
-🪨 *Palavras-chave da cidade no texto dos slides e na legenda* (Marmoraria)
-• *O que fazer:* Escreva nas primeiras linhas da legenda e no texto do 1º slide os termos que o cliente digitaria na busca do Instagram: 'bancada de granito em [sua cidade]', 'pia esculpida', 'quartzo branco'. Preencha o texto alternativo da 1ª imagem (Configurações avançadas) descrevendo a foto de verdade. Coloque a cidade também no nome do perfil.
-• *Por que funciona:* Segundo a Buffer, o que mais define o topo da busca do Instagram é a correspondência com as palavras-chave digitadas, procuradas em nome de usuário, bio, legenda, hashtags e local. A Buffer e a Metricool indicam que o texto dentro das imagens e vídeos também ajuda o post a ser encontrado.
-• Fonte: https://buffer.com/library/instagram-search/
+🪨 *Collab com o cliente: o vídeo dele usando a bancada nova* (Marmoraria)
+• *O que fazer:* Uma semana depois da instalação, mande no WhatsApp: 'Grava 15 segundos fazendo algo na bancada nova? A gente posta junto com você'. Pode ser fazendo café, lavando a louça ou recebendo visitas. Publique em collab com o perfil do cliente (com a autorização dele) e agradeça na legenda. Clientes com perfil aberto e amigos na cidade são os melhores.
+• *Por que funciona:* Num levantamento de 2024 da 1WorldSync, 67% dos consumidores disseram que avaliações com fotos ou vídeos de clientes os convenceram a comprar. Uma pesquisa da PUC Minas também aponta preferência por 'reviews visuais' de pessoas reais. A collab coloca esse depoimento no feed dos amigos do cliente, que moram na sua região.
+• Fonte: https://smashballoon.com/pt/ugc-statistics/
 • Custo: baixo
 
-🪨 *Catálogo de pedras em carrossel de 20 slides com música* (Marmoraria)
-• *O que fazer:* Faça um carrossel-catálogo com até 20 pedras que você tem no pátio: foto da chapa, nome, cor e faixa de preço por m². Adicione uma música calma na hora de publicar (não dá para incluir depois) e fixe o post no perfil. Quando alguém perguntar 'que pedras vocês têm?', mande o link do post. Atenção: com mais de 10 slides, publique direto pelo app.
-• *Por que funciona:* Desde 2024 o Instagram permite até 20 fotos ou vídeos num mesmo post, e a Meta liberou música em carrossel. Um catálogo assim vira material de consulta que o cliente salva e envia para o arquiteto ou o cônjuge.
-• Fonte: https://macmagazine.com.br/post/2024/08/08/instagram-agora-permite-criar-carrosseis-com-ate-20-imagens-e-videos/
+🪨 *Post com 3 autores: marmoraria, marcenaria e arquiteto* (Marmoraria)
+• *O que fazer:* Na cozinha que ficou mais bonita do mês, faça um carrossel ou Reel e convide como colaboradores a loja de planejados e o arquiteto (dá para convidar até 5 contas). Cada slide mostra o trabalho de um: projeto, móveis e pedra. O post aparece no perfil dos três, e cada um leva o público do outro.
+• *Por que funciona:* O Instagram permite até 5 colaboradores por post no feed e no Reels. Segundo a Later (dados de 2025), posts em collab têm em média 34% mais engajamento que os posts comuns, e Reels em collab cerca de 48% a mais. Um estudo acadêmico com 100 posts em collab mostrou que o alcance não é a soma dos perfis, mas fica acima do que cada um teria sozinho.
+• Fonte: https://reportei.com/connect/posts/instagram-collaborators
 • Custo: baixo
 
-🏗️ *Checklist de vistoria para salvar antes de receber as chaves* (Construtora)
-• *O que fazer:* Faça um carrossel em formato de checklist ('□ Testar todas as tomadas', '□ Abrir todas as torneiras', '□ Conferir caimento do box'...) com 6 a 8 itens e uma foto real de cada um. Termine com 'Salve e use no dia da entrega'. Republique a mesma ideia a cada 3 meses com fotos novas.
-• *Por que funciona:* Blogs de estratégia como HubSpot e SocialBee afirmam que o Instagram dá mais peso a salvamentos e compartilhamentos do que a curtidas, e que uma taxa alta de salvamento amplia a distribuição no Explorar. Não há confirmação oficial dos pesos, mas checklist é o formato mais 'salvável' que existe.
-• Fonte: https://blog.hubspot.com/marketing/instagram-seo
+🏗️ *Quadro "Arquiteto convidado na obra" em Reels collab* (Construtora)
+• *O que fazer:* Uma vez por mês, convide o arquiteto de uma obra em andamento para gravar um Reel de 30 a 45 segundos no canteiro, explicando uma decisão do projeto (por que o pé-direito duplo, por que aquela janela). Publique em collab com ele. O arquiteto ganha conteúdo e visibilidade, e você ganha autoridade e um público que já pensa em construir.
+• *Por que funciona:* Análises de 2025 e 2026 (Later, citada pela NetInfluencer, e Emplifi) mostram que posts em collab superam os posts comuns em engajamento, com destaque para Reels. Para o arquiteto o convite também tem valor, porque ele precisa de conteúdo de obra real para o próprio perfil.
+• Fonte: https://www.netinfluencer.com/instagram-collaboration-posts-outperform-standard-content-analysis-finds/
 • Custo: baixo
 
-🏗️ *Legenda diferente em cada foto do carrossel da obra* (Construtora)
-• *O que fazer:* Use o recurso novo de legendas por foto: no carrossel 'Etapas da obra', cada slide ganha uma explicação própria (o que está sendo feito, por que, quanto tempo leva). A legenda geral fica curta, com chamada para salvar e enviar. Assim a pessoa aprende enquanto arrasta, e você não precisa encher a imagem de texto.
-• *Por que funciona:* Em junho de 2026 o Instagram liberou legendas diferentes para cada foto do carrossel. Mais texto útil por slide aumenta o tempo que a pessoa passa no post e deixa o conteúdo mais educativo, que é o que gera salvamento.
-• Fonte: https://olhardigital.com.br/2026/06/18/internet-e-redes-sociais/instagram-libera-legendas-diferentes-para-cada-foto-do-carrossel-veja-como-usar/
+🏗️ *Reative posts antigos convidando colaboradores depois* (Construtora)
+• *O que fazer:* Revise os 10 melhores antes e depois do perfil e veja quem participou da obra e não foi convidado: arquiteto, loja de revestimentos, marmoraria ou o próprio cliente. Pelos três pontinhos do post, vá em Editar > Marcar pessoas > Convidar colaborador e chame cada um. Avise pelo WhatsApp para aceitarem: o post antigo passa a aparecer no perfil deles também.
+• *Por que funciona:* Guias atualizados de 2026 (Reportei, Canaltech) mostram que já é possível adicionar colaboradores depois de publicar, sem apagar o post. Confira no seu app, porque guias antigos dizem que não dá. Um estudo acadêmico sobre collabs mostrou que o alcance de um post colaborativo fica acima do de um post individual e que o momento da colaboração influencia a visibilidade.
+• Fonte: https://canaltech.com.br/redes-sociais/como-fazer-post-colaborativo-no-instagram/
 • Custo: baixo
 
 ━━━━━━━━━━━━
 🎬 *REELS / VÍDEOS*
 
-🪨 *Como limpar cada pedra em 20 segundos* (20s)
-• *Gancho:* "Você está limpando sua bancada errado"
-• *Cenas:* Mão com produto de limpeza forte sobre o mármore: 'NÃO!' → Mármore: pano úmido + detergente neutro → Granito: pode usar detergente e álcool → Quartzo: nada de solvente ou palha de aço → Tela final: 'Salve para não esquecer'
-• *Texto na tela:* Mármore · Granito · Quartzo
-• *Áudio:* Áudio em alta de 'erro x acerto'
-• *Legenda:* Cada pedra pede um cuidado diferente. 🧽 Salve este vídeo e mande para quem acabou de instalar bancada nova!
+🪨 *Projeto × realidade com o arquiteto* (20s)
+• *Gancho:* "O 3D da arquiteta × o que a gente entregou"
+• *Cenas:* Imagem 3D do projeto na tela do celular → Transição para a mesma vista real, com a bancada pronta → Arquiteta aparecendo e dizendo: 'ficou igual!' → Detalhes: borda, cuba e encontro com a parede → Selfie da arquiteta com o marmorista
+• *Texto na tela:* Projeto: @arquiteta · Pedra: @marmoraria
+• *Áudio:* Trend 'expectativa × realidade' em alta
+• *Legenda:* Quando o projeto sai do 3D e fica igualzinho. 🤩 Obrigado, @arquiteta, pela parceria! (Post em collab.) Arquiteto(a)? Chama no Direct para fazer o próximo com a gente.
 
-🪨 *Tour pelo pátio em 30 segundos* (30s)
-• *Gancho:* "Passeia comigo pelas pedras do pátio"
-• *Cenas:* Portão do pátio abrindo → Câmera andando entre as chapas, com o nome de cada uma na tela → Close das texturas → Parada na pedra mais pedida do mês → 'O catálogo completo está fixado no perfil'
-• *Texto na tela:* Nome da pedra em cada chapa
-• *Áudio:* Música calma em alta (lo-fi)
-• *Legenda:* Qual dessas você escolheria? 🪨 O catálogo completo com preços está fixado no perfil. Salve para escolher com calma!
+🪨 *O cliente mostra a cozinha nova* (15s)
+• *Gancho:* "Ela mesma mostra a cozinha nova 💛"
+• *Cenas:* Cliente abrindo a porta da cozinha com o celular na mão → Passando a mão na bancada: 'olha esse brilho' → Fazendo café em cima da pedra → Mostrando a cuba esculpida → 'Recomendo de olhos fechados'
+• *Texto na tela:* Vídeo gravado pela cliente @perfil
+• *Áudio:* Áudio original da cliente
+• *Legenda:* Nada vale mais que a opinião de quem usa todo dia. 🥹 Obrigado, @cliente, por gravar e postar com a gente! Quer a sua cozinha assim? Link na bio.
 
-🏗️ *Vistoria de entrega: o que testar* (30s)
-• *Gancho:* "Vai receber as chaves? Teste isso antes"
-• *Cenas:* Engenheiro com prancheta na porta do imóvel → Testando tomada com testador → Abrindo torneira e conferindo a pressão → Jogando água no box para ver o caimento → 'Checklist completo no carrossel fixado'
-• *Texto na tela:* Tomadas · Água · Caimento · Portas
-• *Áudio:* Voz do engenheiro + legenda automática
-• *Legenda:* Não assine o termo de entrega sem testar isso! ✅ Salve o vídeo e mande para quem vai receber as chaves.
+🏗️ *Arquiteto convidado: por que o pé-direito duplo?* (40s)
+• *Gancho:* "Por que essa sala tem 6 metros de altura?"
+• *Cenas:* Plano de baixo para cima mostrando o pé-direito → Arquiteto explicando ventilação e luz → Engenheiro mostrando o desafio da estrutura → Imagem do projeto 3D → Os dois juntos: 'a obra fica pronta em março'
+• *Texto na tela:* Arquiteto convidado · @arquiteto
+• *Áudio:* Vozes dos dois + música instrumental
+• *Legenda:* Todo mês um arquiteto convidado conta os segredos de um projeto que estamos construindo. 🏗️ Esse é com o @arquiteto (post em collab). Que pergunta você faria para ele?
 
-🏗️ *Quanto de material para 10 m² de parede* (25s)
-• *Gancho:* "Quantos blocos vão em 10 m² de parede?"
-• *Cenas:* Pergunta na tela sobre a parede vazia → Engenheiro conta os blocos por m² → Mostra a argamassa necessária → Resultado na tela com a margem de perda → 'Salve para fazer sua conta'
-• *Texto na tela:* Blocos + argamassa + 10% de perda
-• *Áudio:* Trend 'matemática da obra'
-• *Legenda:* Conta simples que evita desperdício (e viagem extra ao depósito). 🧱 Salve para usar no seu orçamento!
+🏗️ *Quem fez cada parte da casa* (25s)
+• *Gancho:* "Uma casa, 5 empresas. Conheça o time"
+• *Cenas:* Fachada pronta → Corte para o arquiteto: 'eu projetei' → Corte para a construtora: 'a gente construiu' → Marmoraria e marcenaria: 'pedra e móveis' → Família entrando: 'e nós vamos morar'
+• *Texto na tela:* Projeto · Obra · Pedra · Móveis · Família
+• *Áudio:* Trend 'o time completo' com batida
+• *Legenda:* Casa boa é feita a muitas mãos. 🤝 Post em collab com todo mundo que fez essa obra acontecer. Marque aqui quem você chamaria para a sua casa!
 
 ━━━━━━━━━━━━
 🖼️ *POSTS PARA O FEED*
 
-🪨 *Como limpar cada tipo de pedra* (Carrossel)
-  1. Como limpar sua bancada 🧽 — Salve para consultar
-  2. Mármore — Detergente neutro e pano macio. Nada de limão ou vinagre.
-  3. Granito — Detergente e álcool. Seque para não marcar.
-  4. Quartzo — Sabão neutro. Evite solvente e palha de aço.
-  5. Sinterizado — Aguenta quase tudo, mas evite batidas nas bordas
-  6. Manda pra quem tem bancada nova — Dúvidas? Chama no Direct
-• *Legenda:* Bancada de pedra dura a vida toda se for bem cuidada. 💛 Salve este guia e compartilhe com quem acabou de reformar! #bancadadegranito em [sua cidade]
-• #marmoraria #limpezadecasa #bancadadegranito #marmore #quartzo
+🪨 *Cozinha completa em collab com arquiteto e marcenaria* (Carrossel)
+  1. Uma cozinha, três talentos — Foto geral da cozinha pronta
+  2. O projeto — por @arquiteto: planta e 3D
+  3. Os móveis — por @marcenaria: detalhe dos puxadores e nichos
+  4. A pedra — por nós: quartzo branco com borda reta
+  5. O resultado — Foto com a família usando a cozinha
+• *Legenda:* Quando arquitetura, marcenaria e marmoraria trabalham juntas, o resultado é esse. ✨ Post em collab com @arquiteto e @marcenaria. Qual detalhe você mais gostou?
+• #cozinhaplanejada #arquitetura #marmoraria #marcenaria #quartzo
 
-🪨 *Medidas padrão de bancada (para salvar)* (Carrossel)
-  1. Medidas que todo projeto usa 📏 — Salve antes de reformar
-  2. Altura da cozinha — Entre 90 e 95 cm
-  3. Profundidade — Em torno de 60 cm
-  4. Banheiro — Altura entre 85 e 95 cm
-  5. Ilha — Deixe 90 cm livres para circular em volta
-• *Legenda:* Essas medidas evitam muita dor de cabeça na hora de projetar. 📐 Mande para o seu arquiteto ou para quem vai reformar. Cada caso é único: confirme com a medição técnica!
-• #marmoraria #projetodecozinha #medidas #reforma #arquitetura
+🪨 *Depoimento da cliente em collab* (Depoimento)
+  1. "Superou o que eu imaginava" — Foto da cliente na cozinha
+  2. A bancada dela — Granito São Gabriel com cuba dupla
+• *Legenda:* Obrigado pelo carinho, @cliente! 💛 Post em collab com quem mais entende da nossa bancada: quem usa todo dia. Você também recebeu uma peça nossa? Marque a gente que repostamos!
+• #depoimento #clientesatisfeito #marmoraria #granito
 
-🏗️ *Checklist de vistoria de entrega* (Carrossel)
-  1. Checklist: dia de receber as chaves — Salve e leve no celular
-  2. □ Elétrica — Teste todas as tomadas e interruptores
-  3. □ Hidráulica — Abra todas as torneiras e dê descarga
-  4. □ Box e áreas molhadas — Jogue água e confira o caimento
-  5. □ Portas e janelas — Abra, feche e confira as trancas
-  6. □ Acabamento — Procure trincas, manchas e rejunte falhando
-• *Legenda:* Salve este checklist e use no dia da entrega! ✅ Na nossa construtora a vistoria é feita junto com o cliente, item por item. Manda para quem vai receber imóvel novo.
-• #vistoria #imovelnovo #construtora #entregadechaves #dicasdeobra
+🏗️ *Reforma em collab com a designer de interiores* (Antes e depois)
+  1. Antes e depois com @designer — Foto antes da sala
+  2. Depois — Sala pronta, com a decoração da designer
+• *Legenda:* A obra foi nossa, a decoração foi da @designer, e o resultado é dos dois. 🤝 Post em collab. Arraste e veja a transformação!
+• #antesedepois #designdeinteriores #construtora #reforma
 
-🏗️ *Etapas da obra com legenda em cada foto* (Carrossel)
-  1. As 6 etapas da sua obra — Arraste e leia a legenda de cada foto
-  2. 1. Projeto e aprovação — Antes da primeira pá de terra
-  3. 2. Fundação — A base de tudo
-  4. 3. Estrutura — Pilares, vigas e lajes
-  5. 4. Alvenaria e telhado — A casa ganha forma
-  6. 5 e 6. Instalações e acabamento — Onde mais se decide e mais atrasa
-• *Legenda:* Cada foto tem uma explicação: é só arrastar. 🏗️ Salve para entender o que acontece em cada fase da sua obra!
-• #construcao #obra #construtora #etapasdaobra #casapropria
+🏗️ *Parceiros que fazem nossas obras* (Carrossel)
+  1. Quem está com a gente em 2026 — Logos ou fotos dos parceiros
+  2. Arquitetos — @arq1 @arq2
+  3. Marmoraria — @marmoraria
+  4. Planejados — @marcenaria
+  5. Obrigado! 💛 — Juntos fizemos X obras este ano
+• *Legenda:* Nenhuma obra se faz sozinha. Obrigado a todos os parceiros que estiveram com a gente em 2026! 🙌 (Post em collab com até 5 parceiros: os outros vão nos Stories.)
+• #parceria #construtora #arquitetura #obra
 
 ━━━━━━━━━━━━
 📱 *STORIES*
 
-🪨 *Quiz: qual pedra mancha com limão?*
-  Tela 1: Quiz rápido! 🍋 _[Quiz: Qual mancha com limão? Mármore / Granito / Quartzo]_
-  Tela 2: Resposta: mármore! O ácido corrói o brilho
-  Tela 3: Quer o guia de limpeza completo? _[Enquete: Quero! / Já salvei]_
-  Tela 4: Está no post de hoje, salva lá 📌 _[Figurinha: post do feed]_
+🪨 *Repost dos clientes que marcaram a gente*
+  Tela 1: Vocês postaram, a gente ama 💛
+  Tela 2: Repost do Story de um cliente com a bancada _[Enquete: Ficou linda? 😍 / 🔥]_
+  Tela 3: Marque a gente quando postar a sua! _[Figurinha de menção: @marmoraria]_
+  Tela 4: Ainda não tem? Peça orçamento _[Link: WhatsApp]_
 
-🪨 *Você salvou o catálogo?*
-  Tela 1: Catálogo novo no perfil 📖
-  Tela 2: Qual cor você procura? _[Enquete: Clara / Escura]_
-  Tela 3: Qual sua faixa de orçamento? _[Controle deslizante: R$ 💰]_
-  Tela 4: Te mandamos as opções no Direct _[Link: WhatsApp]_
+🪨 *Chamada para arquitetos*
+  Tela 1: Arquiteto, vamos fazer collab?
+  Tela 2: A gente grava o Reel da sua obra e você posta com a gente _[Enquete: Topo! / Quero saber mais]_
+  Tela 3: Qual obra sua você quer mostrar? _[Caixinha de perguntas]_
+  Tela 4: Fale com a gente _[Link: WhatsApp]_
 
-🏗️ *Você sabe vistoriar seu imóvel?*
-  Tela 1: Você sabe vistoriar seu imóvel? _[Enquete: Sei / Não faço ideia]_
-  Tela 2: O que você testaria primeiro? _[Quiz: Tomadas / Torneiras / Portas]_
-  Tela 3: Checklist completo no post de hoje _[Figurinha: post do feed]_
+🏗️ *Bastidor da gravação com o arquiteto*
+  Tela 1: Gravando com arquiteto convidado 🎬
+  Tela 2: Foto dos dois no canteiro _[Caixinha: Pergunte algo ao arquiteto]_
+  Tela 3: Qual tema no próximo episódio? _[Enquete: Iluminação / Fachada]_
+  Tela 4: Sai sexta em collab _[Contagem regressiva: sexta]_
 
-🏗️ *Que conteúdo você quer salvar?*
-  Tela 1: Próximo guia: você escolhe 📌
-  Tela 2: Qual guia você quer? _[Enquete: Custos da obra / Documentos da obra]_
-  Tela 3: Deixe sua dúvida _[Caixinha de perguntas]_
-  Tela 4: Respondemos no próximo carrossel
+🏗️ *Conheça nossos parceiros*
+  Tela 1: Nossos parceiros de obra 🤝
+  Tela 2: Marmoraria parceira _[Figurinha de menção: @marmoraria]_
+  Tela 3: Arquiteta parceira _[Figurinha de menção: @arquiteta]_
+  Tela 4: Você conhece algum deles? _[Enquete: Sim / Vou seguir]_
 
 ━━━━━━━━━━━━
 📅 *GANCHO DA SEMANA*
-Fim de ano é época de faxina e de receber visitas: aproveite com carrosséis 'Guia de limpeza para a ceia' (marmoraria: como tirar mancha de vinho, gordura e café da bancada antes e depois das festas) e 'Checklist da casa para as férias' (construtora: o que conferir antes de viajar, como registro, telhado e calhas antes das chuvas de verão). Os dois formatos são altamente salváveis e compartilháveis nesta época. Use música natalina em alta no carrossel.
+15/12 é o Dia Nacional do Arquiteto e Urbanista: na próxima terça, publique em collab com 2 a 5 arquitetos parceiros um carrossel ou Reel 'Obras que fizemos juntos em 2026', com uma foto de cada parceria. Eles costumam aceitar e repostar nessa data, o que coloca seu perfil no feed de todos. Se ainda não tiver o conteúdo, grave esta semana e já mande o convite.
 
 ━━━━━━━━━━━━
 📄 *PDF com os exemplos visuais de cada post, story e reel:*
