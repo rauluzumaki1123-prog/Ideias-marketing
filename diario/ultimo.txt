@@ -1,133 +1,132 @@
-Bom dia! ☀️ *Ideias de marketing de hoje (09/12)*
-_Tema: Colabs e parcerias no Instagram (arquitetos, designers, lojas de planejados, clientes)_
+Bom dia! ☀️ *Ideias de marketing de hoje (10/12)*
+_Tema: Stories que vendem (enquetes, caixinha, quiz, sequência de bastidores, CTA para o Direct)_
 
 ━━━━━━━━━━━━
 💡 *ESTRATÉGIAS*
 
-🪨 *Deixe o arquiteto publicar e você aceitar a collab* (Marmoraria)
-• *O que fazer:* Quando terminar uma obra com arquiteto, grave o Reel da bancada pronta e mande o arquivo para ele publicar no perfil dele, convidando a marmoraria como colaboradora. Você só aceita o convite. Combine isso já no fechamento ('a gente grava, você posta'). Assim o vídeo aparece nos dois perfis, mas parte do público e da credibilidade do arquiteto.
-• *Por que funciona:* Num relatório da Emplifi sobre o 1º semestre de 2026, collabs publicados pelo parceiro, principalmente Reels, geraram mais engajamento orgânico e mais compartilhamentos. Para perfis pequenos, as collabs aceitas tiveram 5 vezes mais interações do que os posts comuns da própria marca.
-• Fonte: https://emplifi.io/resources/instagram-collaborations-boost-organic-engagement/
+🪨 *Sequência de até 7 Stories com começo, meio e fim* (Marmoraria)
+• *O que fazer:* Em vez de Stories soltos, conte uma história de 4 a 7 telas: 1) problema ('bancada manchada?'), 2) bastidor da solução (troca da pedra), 3) resultado, 4) prova (print ou vídeo do cliente), 5) chamada ('quer saber quanto fica a sua? manda BANCADA no Direct'). Capriche na 1ª tela, que é onde mais gente sai.
+• *Por que funciona:* Num estudo da Buffer com cerca de 15 mil Stories de 200 marcas, sequências de 1 a 7 Stories tiveram as melhores taxas de conclusão, que caem abaixo de 70% depois do 7º. A Socialinsider também mostra que as maiores taxas de saída acontecem nas primeiras telas.
+• Fonte: https://blog.bufferapp.com/instagram-stories-research
 • Custo: baixo
 
-🪨 *Collab com o cliente: o vídeo dele usando a bancada nova* (Marmoraria)
-• *O que fazer:* Uma semana depois da instalação, mande no WhatsApp: 'Grava 15 segundos fazendo algo na bancada nova? A gente posta junto com você'. Pode ser fazendo café, lavando a louça ou recebendo visitas. Publique em collab com o perfil do cliente (com a autorização dele) e agradeça na legenda. Clientes com perfil aberto e amigos na cidade são os melhores.
-• *Por que funciona:* Num levantamento de 2024 da 1WorldSync, 67% dos consumidores disseram que avaliações com fotos ou vídeos de clientes os convenceram a comprar. Uma pesquisa da PUC Minas também aponta preferência por 'reviews visuais' de pessoas reais. A collab coloca esse depoimento no feed dos amigos do cliente, que moram na sua região.
-• Fonte: https://smashballoon.com/pt/ugc-statistics/
+🪨 *Figurinha de link que já abre o WhatsApp com a mensagem pronta* (Marmoraria)
+• *O que fazer:* Crie um link do WhatsApp com mensagem pré-preenchida (wa.me/55DDDNÚMERO?text=Quero%20orçamento%20de%20bancada) e use na figurinha de link, com o texto 'Pedir orçamento'. Coloque sempre na última tela da sequência, depois do conteúdo que gerou desejo. Anote toda semana quantos cliques e quantas conversas vieram dos Stories.
+• *Por que funciona:* A figurinha de link está disponível para todos os perfis, sem mínimo de seguidores, e substituiu o 'arraste para cima', segundo a Metricool. As taxas de clique de referência ficam entre 1% e 3% de quem vê o Story, então tirar atrito (mensagem pronta) e colocar o link no momento certo faz diferença.
+• Fonte: https://metricool.com/pt/links-story-instagram/
 • Custo: baixo
 
-🪨 *Post com 3 autores: marmoraria, marcenaria e arquiteto* (Marmoraria)
-• *O que fazer:* Na cozinha que ficou mais bonita do mês, faça um carrossel ou Reel e convide como colaboradores a loja de planejados e o arquiteto (dá para convidar até 5 contas). Cada slide mostra o trabalho de um: projeto, móveis e pedra. O post aparece no perfil dos três, e cada um leva o público do outro.
-• *Por que funciona:* O Instagram permite até 5 colaboradores por post no feed e no Reels. Segundo a Later (dados de 2025), posts em collab têm em média 34% mais engajamento que os posts comuns, e Reels em collab cerca de 48% a mais. Um estudo acadêmico com 100 posts em collab mostrou que o alcance não é a soma dos perfis, mas fica acima do que cada um teria sozinho.
-• Fonte: https://reportei.com/connect/posts/instagram-collaborators
+🪨 *Enquete de intenção para achar quem está pronto para comprar* (Marmoraria)
+• *O que fazer:* Uma vez por semana, poste uma enquete do tipo 'Vai reformar a cozinha quando?' com as opções 'Nos próximos 3 meses' e 'Só sonhando 😅'. Depois, em Visualizações do Story, veja quem votou 'próximos 3 meses' e mande uma mensagem pessoal no Direct: 'Vi que você vai reformar! Quer que eu te mande umas opções de pedra?'.
+• *Por que funciona:* As figurinhas de enquete mostram quem votou em cada opção, o que transforma um Story em lista de clientes quentes. Guias da Shopify e da Buffer apontam enquetes, quizzes e perguntas como os recursos que mais geram interação nos Stories, e a Socialinsider indica que o foco dos Stories passou do alcance para a retenção e o relacionamento com quem já segue.
+• Fonte: https://www.shopify.com/br/blog/figurinha-do-instagram
 • Custo: baixo
 
-🏗️ *Quadro "Arquiteto convidado na obra" em Reels collab* (Construtora)
-• *O que fazer:* Uma vez por mês, convide o arquiteto de uma obra em andamento para gravar um Reel de 30 a 45 segundos no canteiro, explicando uma decisão do projeto (por que o pé-direito duplo, por que aquela janela). Publique em collab com ele. O arquiteto ganha conteúdo e visibilidade, e você ganha autoridade e um público que já pensa em construir.
-• *Por que funciona:* Análises de 2025 e 2026 (Later, citada pela NetInfluencer, e Emplifi) mostram que posts em collab superam os posts comuns em engajamento, com destaque para Reels. Para o arquiteto o convite também tem valor, porque ele precisa de conteúdo de obra real para o próprio perfil.
-• Fonte: https://www.netinfluencer.com/instagram-collaboration-posts-outperform-standard-content-analysis-finds/
+🏗️ *4 a 5 Stories por dia em 3 blocos fixos* (Construtora)
+• *O que fazer:* Crie uma rotina simples: de manhã, 1 ou 2 Stories da obra começando (café, equipe, o que será feito); à tarde, 1 ou 2 do avanço ou de um detalhe técnico; à noite, 1 interativo (enquete, quiz ou caixinha). O mestre de obras ou o engenheiro grava, e quem cuida do Instagram só publica.
+• *Por que funciona:* Num estudo da Dash Social, marcas que postam cerca de 30 Stories por semana (4 a 5 por dia) tiveram as maiores taxas de conclusão. Uma análise anterior da Socialinsider, com 962 mil Stories, encontrou retenção acima de 70% para quem posta até 5 por dia.
+• Fonte: https://www.dashsocial.com/blog/how-often-should-you-post-on-instagram
 • Custo: baixo
 
-🏗️ *Reative posts antigos convidando colaboradores depois* (Construtora)
-• *O que fazer:* Revise os 10 melhores antes e depois do perfil e veja quem participou da obra e não foi convidado: arquiteto, loja de revestimentos, marmoraria ou o próprio cliente. Pelos três pontinhos do post, vá em Editar > Marcar pessoas > Convidar colaborador e chame cada um. Avise pelo WhatsApp para aceitarem: o post antigo passa a aparecer no perfil deles também.
-• *Por que funciona:* Guias atualizados de 2026 (Reportei, Canaltech) mostram que já é possível adicionar colaboradores depois de publicar, sem apagar o post. Confira no seu app, porque guias antigos dizem que não dá. Um estudo acadêmico sobre collabs mostrou que o alcance de um post colaborativo fica acima do de um post individual e que o momento da colaboração influencia a visibilidade.
-• Fonte: https://canaltech.com.br/redes-sociais/como-fazer-post-colaborativo-no-instagram/
+🏗️ *Contagem regressiva para abrir a agenda de obras de 2027* (Construtora)
+• *O que fazer:* Anuncie nos Stories, com a figurinha de contagem regressiva, a data em que você abre a agenda de obras de 2027 (ex.: 'Agenda de 2027 abre em 15/12'). Quem tocar em 'Lembrar' é avisado pelo Instagram quando a contagem acaba. No dia, poste a sequência com as vagas e o link do WhatsApp.
+• *Por que funciona:* A contagem regressiva notifica automaticamente quem ativou o lembrete, o que gera um pico de visualizações e de mensagens no dia da abertura. Guias de figurinhas (Shopify, Buffer) a indicam para lançamentos. Escassez real, com vagas limitadas, aumenta a urgência de quem já estava em dúvida.
+• Fonte: https://buffer.com/pt/resources/guia-stories-instagram
 • Custo: baixo
 
 ━━━━━━━━━━━━
 🎬 *REELS / VÍDEOS*
 
-🪨 *Projeto × realidade com o arquiteto* (20s)
-• *Gancho:* "O 3D da arquiteta × o que a gente entregou"
-• *Cenas:* Imagem 3D do projeto na tela do celular → Transição para a mesma vista real, com a bancada pronta → Arquiteta aparecendo e dizendo: 'ficou igual!' → Detalhes: borda, cuba e encontro com a parede → Selfie da arquiteta com o marmorista
-• *Texto na tela:* Projeto: @arquiteta · Pedra: @marmoraria
-• *Áudio:* Trend 'expectativa × realidade' em alta
-• *Legenda:* Quando o projeto sai do 3D e fica igualzinho. 🤩 Obrigado, @arquiteta, pela parceria! (Post em collab.) Arquiteto(a)? Chama no Direct para fazer o próximo com a gente.
+🪨 *A mancha que não sai (e a solução)* (20s)
+• *Gancho:* "Essa mancha não sai de jeito nenhum…"
+• *Cenas:* Close da bancada clara manchada na casa do cliente → Cliente tentando limpar, sem sucesso → Equipe retirando a pedra antiga → Instalação do quartzo novo → Cliente derramando café e limpando fácil
+• *Texto na tela:* Mármore poroso → quartzo
+• *Áudio:* Trend de 'problema e solução' em alta
+• *Legenda:* Nem toda pedra serve para todo uso. 😉 Quer saber qual é a ideal para a sua rotina? Manda BANCADA no Direct que a gente te ajuda a escolher.
 
-🪨 *O cliente mostra a cozinha nova* (15s)
-• *Gancho:* "Ela mesma mostra a cozinha nova 💛"
-• *Cenas:* Cliente abrindo a porta da cozinha com o celular na mão → Passando a mão na bancada: 'olha esse brilho' → Fazendo café em cima da pedra → Mostrando a cuba esculpida → 'Recomendo de olhos fechados'
-• *Texto na tela:* Vídeo gravado pela cliente @perfil
-• *Áudio:* Áudio original da cliente
-• *Legenda:* Nada vale mais que a opinião de quem usa todo dia. 🥹 Obrigado, @cliente, por gravar e postar com a gente! Quer a sua cozinha assim? Link na bio.
+🪨 *Bastidores: um orçamento do começo ao fim* (18s)
+• *Gancho:* "Mandou mensagem às 10h. Veja o que aconteceu"
+• *Cenas:* Notificação do Direct chegando → Atendente respondendo e pedindo a medida → Marmorista calculando na chapa → Orçamento enviado com foto da pedra → Cliente respondendo 'fechado!'
+• *Texto na tela:* 10h mensagem · 11h orçamento · 'fechado!'
+• *Áudio:* Trend de linha do tempo rápida
+• *Legenda:* Rapidez e transparência do primeiro 'oi' ao 'fechado'. 💬 Chama no Direct ou pelo link da bio!
 
-🏗️ *Arquiteto convidado: por que o pé-direito duplo?* (40s)
-• *Gancho:* "Por que essa sala tem 6 metros de altura?"
-• *Cenas:* Plano de baixo para cima mostrando o pé-direito → Arquiteto explicando ventilação e luz → Engenheiro mostrando o desafio da estrutura → Imagem do projeto 3D → Os dois juntos: 'a obra fica pronta em março'
-• *Texto na tela:* Arquiteto convidado · @arquiteto
-• *Áudio:* Vozes dos dois + música instrumental
-• *Legenda:* Todo mês um arquiteto convidado conta os segredos de um projeto que estamos construindo. 🏗️ Esse é com o @arquiteto (post em collab). Que pergunta você faria para ele?
+🏗️ *Obra ao vivo: o dia da laje* (25s)
+• *Gancho:* "Hoje é o dia mais tenso da obra 😬"
+• *Cenas:* Caminhão-betoneira chegando → Bomba lançando concreto → Equipe espalhando e vibrando → Engenheiro conferindo o nível → Laje pronta ao pôr do sol
+• *Texto na tela:* Dia da concretagem
+• *Áudio:* Trend épica em alta
+• *Legenda:* Dia de laje é dia de festa (e de tensão) na obra! 🏗️ Acompanhe tudo ao vivo nos nossos Stories.
 
-🏗️ *Quem fez cada parte da casa* (25s)
-• *Gancho:* "Uma casa, 5 empresas. Conheça o time"
-• *Cenas:* Fachada pronta → Corte para o arquiteto: 'eu projetei' → Corte para a construtora: 'a gente construiu' → Marmoraria e marcenaria: 'pedra e móveis' → Família entrando: 'e nós vamos morar'
-• *Texto na tela:* Projeto · Obra · Pedra · Móveis · Família
-• *Áudio:* Trend 'o time completo' com batida
-• *Legenda:* Casa boa é feita a muitas mãos. 🤝 Post em collab com todo mundo que fez essa obra acontecer. Marque aqui quem você chamaria para a sua casa!
+🏗️ *Responda o quiz e veja a resposta* (25s)
+• *Gancho:* "Quanto tempo leva para construir uma casa?"
+• *Cenas:* Pergunta na tela com 3 opções → Pausa: 'responde nos comentários antes de ver' → Engenheiro explica as etapas rapidamente → Resposta: depende, mas a média é… → 'Agenda de 2027 abre dia 15: ative o lembrete nos Stories'
+• *Texto na tela:* A) 3 meses B) 8 meses C) 2 anos
+• *Áudio:* Voz do engenheiro + som de quiz
+• *Legenda:* Acertou? 🤔 Comente sua resposta! E fique de olho nos Stories: a agenda de obras de 2027 abre dia 15.
 
 ━━━━━━━━━━━━
 🖼️ *POSTS PARA O FEED*
 
-🪨 *Cozinha completa em collab com arquiteto e marcenaria* (Carrossel)
-  1. Uma cozinha, três talentos — Foto geral da cozinha pronta
-  2. O projeto — por @arquiteto: planta e 3D
-  3. Os móveis — por @marcenaria: detalhe dos puxadores e nichos
-  4. A pedra — por nós: quartzo branco com borda reta
-  5. O resultado — Foto com a família usando a cozinha
-• *Legenda:* Quando arquitetura, marcenaria e marmoraria trabalham juntas, o resultado é esse. ✨ Post em collab com @arquiteto e @marcenaria. Qual detalhe você mais gostou?
-• #cozinhaplanejada #arquitetura #marmoraria #marcenaria #quartzo
+🪨 *Bancada para quem tem rotina corrida* (Carrossel)
+  1. Rotina corrida? Escolha essa pedra — Foto de cozinha em uso
+  2. Não mancha fácil — Quartzo e granitos escuros
+  3. Limpeza rápida — Pano úmido e detergente neutro
+  4. Aguenta panela quente? — Granito sim; quartzo, use descanso de panela
+  5. Quer ajuda para escolher? — Manda BANCADA no Direct
+• *Legenda:* Nem toda bancada combina com toda rotina. 🍳 Salve para lembrar na hora de escolher e chama no Direct para um orçamento!
+• #marmoraria #quartzo #granito #cozinhapratica #reforma
 
-🪨 *Depoimento da cliente em collab* (Depoimento)
-  1. "Superou o que eu imaginava" — Foto da cliente na cozinha
-  2. A bancada dela — Granito São Gabriel com cuba dupla
-• *Legenda:* Obrigado pelo carinho, @cliente! 💛 Post em collab com quem mais entende da nossa bancada: quem usa todo dia. Você também recebeu uma peça nossa? Marque a gente que repostamos!
-• #depoimento #clientesatisfeito #marmoraria #granito
+🪨 *Print de conversa que virou venda* (Foto)
+  1. "Vocês responderam no domingo!" — Print de conversa do Direct com nome borrado + foto da bancada entregue
+• *Legenda:* A conversa começou por uma enquete nos Stories e terminou nessa cozinha linda. 💛 Já votou na enquete de hoje? Corre lá!
+• #marmoraria #clientesatisfeito #bancada #atendimento
 
-🏗️ *Reforma em collab com a designer de interiores* (Antes e depois)
-  1. Antes e depois com @designer — Foto antes da sala
-  2. Depois — Sala pronta, com a decoração da designer
-• *Legenda:* A obra foi nossa, a decoração foi da @designer, e o resultado é dos dois. 🤝 Post em collab. Arraste e veja a transformação!
-• #antesedepois #designdeinteriores #construtora #reforma
+🏗️ *Como acompanhar sua obra pelos Stories* (Carrossel)
+  1. Sua obra ao vivo, todo dia — Foto do celular mostrando Stories da obra
+  2. Manhã — O que será feito hoje
+  3. Tarde — O avanço e os detalhes técnicos
+  4. Noite — Enquete ou pergunta para você participar
+  5. Ative as notificações — Toque no sininho do perfil
+• *Legenda:* Aqui obra não é caixa-preta: você acompanha tudo, todo dia. 📲 Ative as notificações dos Stories e acompanhe com a gente!
+• #construtora #obra #transparencia #construcao
 
-🏗️ *Parceiros que fazem nossas obras* (Carrossel)
-  1. Quem está com a gente em 2026 — Logos ou fotos dos parceiros
-  2. Arquitetos — @arq1 @arq2
-  3. Marmoraria — @marmoraria
-  4. Planejados — @marcenaria
-  5. Obrigado! 💛 — Juntos fizemos X obras este ano
-• *Legenda:* Nenhuma obra se faz sozinha. Obrigado a todos os parceiros que estiveram com a gente em 2026! 🙌 (Post em collab com até 5 parceiros: os outros vão nos Stories.)
-• #parceria #construtora #arquitetura #obra
+🏗️ *Agenda de 2027 abre dia 15* (Foto)
+  1. Agenda de obras 2027: dia 15/12 — Foto da equipe com o calendário
+• *Legenda:* Vai construir ou reformar em 2027? 📅 No dia 15/12 abrimos a agenda, com vagas limitadas por mês. Ative o lembrete na contagem regressiva dos nossos Stories!
+• #construtora #reforma2027 #obra #agenda
 
 ━━━━━━━━━━━━
 📱 *STORIES*
 
-🪨 *Repost dos clientes que marcaram a gente*
-  Tela 1: Vocês postaram, a gente ama 💛
-  Tela 2: Repost do Story de um cliente com a bancada _[Enquete: Ficou linda? 😍 / 🔥]_
-  Tela 3: Marque a gente quando postar a sua! _[Figurinha de menção: @marmoraria]_
-  Tela 4: Ainda não tem? Peça orçamento _[Link: WhatsApp]_
+🪨 *Sequência: da mancha à bancada nova*
+  Tela 1: Bancada manchada? Olha isso 👀
+  Tela 2: Foto da pedra antiga manchada _[Enquete: Já passou por isso? Sim / Ainda não]_
+  Tela 3: Vídeo da troca pelo quartzo
+  Tela 4: Resultado final + cliente feliz _[Controle deslizante 😍]_
+  Tela 5: Quer saber quanto fica a sua? _[Link: WhatsApp com mensagem pronta]_
 
-🪨 *Chamada para arquitetos*
-  Tela 1: Arquiteto, vamos fazer collab?
-  Tela 2: A gente grava o Reel da sua obra e você posta com a gente _[Enquete: Topo! / Quero saber mais]_
-  Tela 3: Qual obra sua você quer mostrar? _[Caixinha de perguntas]_
-  Tela 4: Fale com a gente _[Link: WhatsApp]_
+🪨 *Enquete de intenção de reforma*
+  Tela 1: Vai reformar a cozinha quando? _[Enquete: Nos próximos 3 meses / Só sonhando 😅]_
+  Tela 2: O que mais pesa na escolha? _[Quiz: Preço / Beleza / Resistência]_
+  Tela 3: Tem dúvida sobre pedras? _[Caixinha de perguntas]_
+  Tela 4: Respondo tudo no Direct 💬
 
-🏗️ *Bastidor da gravação com o arquiteto*
-  Tela 1: Gravando com arquiteto convidado 🎬
-  Tela 2: Foto dos dois no canteiro _[Caixinha: Pergunte algo ao arquiteto]_
-  Tela 3: Qual tema no próximo episódio? _[Enquete: Iluminação / Fachada]_
-  Tela 4: Sai sexta em collab _[Contagem regressiva: sexta]_
+🏗️ *Contagem regressiva: agenda 2027*
+  Tela 1: Agenda 2027 abre em breve ⏳ _[Contagem regressiva: 15/12]_
+  Tela 2: Vagas limitadas por mês _[Enquete: Quero vaga! / Só olhando]_
+  Tela 3: Que tipo de obra você vai fazer? _[Quiz: Reforma / Construção / Ampliação]_
+  Tela 4: Garanta prioridade agora _[Link: WhatsApp]_
 
-🏗️ *Conheça nossos parceiros*
-  Tela 1: Nossos parceiros de obra 🤝
-  Tela 2: Marmoraria parceira _[Figurinha de menção: @marmoraria]_
-  Tela 3: Arquiteta parceira _[Figurinha de menção: @arquiteta]_
-  Tela 4: Você conhece algum deles? _[Enquete: Sim / Vou seguir]_
+🏗️ *Bloco da manhã na obra*
+  Tela 1: Bom dia da obra ☀️
+  Tela 2: Hoje: assentamento do revestimento _[Enquete: Porcelanato / Cerâmica]_
+  Tela 3: Detalhe do nível a laser _[Quiz: Para que serve? Nivelar / Medir / Iluminar]_
+  Tela 4: À tarde mostramos o resultado
 
 ━━━━━━━━━━━━
 📅 *GANCHO DA SEMANA*
-15/12 é o Dia Nacional do Arquiteto e Urbanista: na próxima terça, publique em collab com 2 a 5 arquitetos parceiros um carrossel ou Reel 'Obras que fizemos juntos em 2026', com uma foto de cada parceria. Eles costumam aceitar e repostar nessa data, o que coloca seu perfil no feed de todos. Se ainda não tiver o conteúdo, grave esta semana e já mande o convite.
+Últimas duas semanas antes do Natal: use nos Stories a figurinha de contagem regressiva para o 'último dia de medição antes das férias coletivas' (marmoraria) e para a 'abertura da agenda 2027' (construtora). Nas festas o uso do celular aumenta: poste uma enquete natalina leve ('Ceia na bancada de granito ou na mesa?') para aquecer o engajamento e, em seguida, uma tela com o link do WhatsApp.
 
 ━━━━━━━━━━━━
 📄 *PDF com os exemplos visuais de cada post, story e reel:*
