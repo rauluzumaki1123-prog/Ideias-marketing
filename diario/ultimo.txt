@@ -1,132 +1,134 @@
-Bom dia! ☀️ *Ideias de marketing de hoje (10/12)*
-_Tema: Stories que vendem (enquetes, caixinha, quiz, sequência de bastidores, CTA para o Direct)_
+Bom dia! ☀️ *Ideias de marketing de hoje (11/12)*
+_Tema: Perfil que converte (bio, destaques, fixados, prova social, depoimentos de clientes)_
 
 ━━━━━━━━━━━━
 💡 *ESTRATÉGIAS*
 
-🪨 *Sequência de até 7 Stories com começo, meio e fim* (Marmoraria)
-• *O que fazer:* Em vez de Stories soltos, conte uma história de 4 a 7 telas: 1) problema ('bancada manchada?'), 2) bastidor da solução (troca da pedra), 3) resultado, 4) prova (print ou vídeo do cliente), 5) chamada ('quer saber quanto fica a sua? manda BANCADA no Direct'). Capriche na 1ª tela, que é onde mais gente sai.
-• *Por que funciona:* Num estudo da Buffer com cerca de 15 mil Stories de 200 marcas, sequências de 1 a 7 Stories tiveram as melhores taxas de conclusão, que caem abaixo de 70% depois do 7º. A Socialinsider também mostra que as maiores taxas de saída acontecem nas primeiras telas.
-• Fonte: https://blog.bufferapp.com/instagram-stories-research
+🪨 *Bio em 3 linhas: o quê, onde e o que fazer agora* (Marmoraria)
+• *O que fazer:* No campo 'Nome' (o que aparece em negrito e é lido pela busca), escreva 'Marmoraria [Cidade] | Granito e Quartzo'. Na bio, use 3 linhas: 1) o que você faz ('Bancadas, pias esculpidas e escadas sob medida'), 2) a prova ('+800 cozinhas entregues desde 2005'), 3) a ação ('👇 Orçamento pelo WhatsApp em até 1 h'). O link vai direto para o WhatsApp com mensagem pronta.
+• *Por que funciona:* Guias de 2026 (Metricool, Shopify) lembram que a bio tem só 150 caracteres e que nome, categoria e palavras-chave ajudam o perfil a ser encontrado na busca do Instagram. Uma agência estima que uma bio clara converte de 10% a 15% dos visitantes em seguidores, contra 2% a 4% das confusas. O dado não tem fonte primária, mas mostra o tamanho da diferença.
+• Fonte: https://metricool.com/pt/bio-instagram-como-criar/
 • Custo: baixo
 
-🪨 *Figurinha de link que já abre o WhatsApp com a mensagem pronta* (Marmoraria)
-• *O que fazer:* Crie um link do WhatsApp com mensagem pré-preenchida (wa.me/55DDDNÚMERO?text=Quero%20orçamento%20de%20bancada) e use na figurinha de link, com o texto 'Pedir orçamento'. Coloque sempre na última tela da sequência, depois do conteúdo que gerou desejo. Anote toda semana quantos cliques e quantas conversas vieram dos Stories.
-• *Por que funciona:* A figurinha de link está disponível para todos os perfis, sem mínimo de seguidores, e substituiu o 'arraste para cima', segundo a Metricool. As taxas de clique de referência ficam entre 1% e 3% de quem vê o Story, então tirar atrito (mensagem pronta) e colocar o link no momento certo faz diferença.
-• Fonte: https://metricool.com/pt/links-story-instagram/
+🪨 *Destaque "Clientes" com pelo menos 10 depoimentos* (Marmoraria)
+• *O que fazer:* Crie um destaque chamado 'Clientes ⭐' e coloque nele, no mínimo, 10 provas reais: prints de mensagens de agradecimento (com nome borrado), vídeos curtos de clientes, fotos que eles marcaram e prints de avaliações do Google. Ele deve ser o 1º destaque da fila. Toda semana acrescente um novo e tire os mais antigos.
+• *Por que funciona:* Num levantamento do Reclame Aqui com a Harmo (2025), 43% dos consumidores disseram precisar ler pelo menos 10 avaliações antes de escolher uma loja, e 96% leem avaliações antes de comprar. Quem chega ao perfil quer essa prova logo no topo.
+• Fonte: https://mercadoeconsumo.com.br/26/03/2025/noticias-varejo/reclame-aqui-96-dos-consumidores-leem-avaliacoes-no-google-antes-de-comprar/
 • Custo: baixo
 
-🪨 *Enquete de intenção para achar quem está pronto para comprar* (Marmoraria)
-• *O que fazer:* Uma vez por semana, poste uma enquete do tipo 'Vai reformar a cozinha quando?' com as opções 'Nos próximos 3 meses' e 'Só sonhando 😅'. Depois, em Visualizações do Story, veja quem votou 'próximos 3 meses' e mande uma mensagem pessoal no Direct: 'Vi que você vai reformar! Quer que eu te mande umas opções de pedra?'.
-• *Por que funciona:* As figurinhas de enquete mostram quem votou em cada opção, o que transforma um Story em lista de clientes quentes. Guias da Shopify e da Buffer apontam enquetes, quizzes e perguntas como os recursos que mais geram interação nos Stories, e a Socialinsider indica que o foco dos Stories passou do alcance para a retenção e o relacionamento com quem já segue.
-• Fonte: https://www.shopify.com/br/blog/figurinha-do-instagram
+🪨 *3 posts fixados + capas pensadas para a grade 3:4* (Marmoraria)
+• *O que fazer:* Fixe no topo do perfil os 3 posts que respondem às perguntas de quem acabou de chegar: 1) o melhor antes e depois (o 'uau'), 2) o catálogo de pedras com faixa de preço, 3) um depoimento de cliente em vídeo. Crie capas de Reels com o texto no centro, porque a grade agora mostra as miniaturas em 3:4 e corta as laterais.
+• *Por que funciona:* Em 2025 o Instagram trocou a grade quadrada por miniaturas verticais (prévia 3:4), e segundo a Buffer, a Planoly e outras ferramentas, capas que não foram pensadas para esse corte ficam com texto cortado ou imagem aleatória. Os posts fixados são a primeira coisa que o visitante vê.
+• Fonte: https://buffer.com/resources/instagram-grid/
 • Custo: baixo
 
-🏗️ *4 a 5 Stories por dia em 3 blocos fixos* (Construtora)
-• *O que fazer:* Crie uma rotina simples: de manhã, 1 ou 2 Stories da obra começando (café, equipe, o que será feito); à tarde, 1 ou 2 do avanço ou de um detalhe técnico; à noite, 1 interativo (enquete, quiz ou caixinha). O mestre de obras ou o engenheiro grava, e quem cuida do Instagram só publica.
-• *Por que funciona:* Num estudo da Dash Social, marcas que postam cerca de 30 Stories por semana (4 a 5 por dia) tiveram as maiores taxas de conclusão. Uma análise anterior da Socialinsider, com 962 mil Stories, encontrou retenção acima de 70% para quem posta até 5 por dia.
-• Fonte: https://www.dashsocial.com/blog/how-often-should-you-post-on-instagram
+🏗️ *Responder todo comentário e mostrar isso no perfil* (Construtora)
+• *O que fazer:* Responda todos os comentários do perfil em até 24 horas, inclusive críticas, com educação e solução. Uma vez por mês, faça um post ou Story 'Vocês perguntaram, a gente respondeu' com prints de comentários respondidos e de avaliações do Google com a resposta da construtora. Fixe um comentário positivo de cliente no topo dos posts de obra.
+• *Por que funciona:* Numa pesquisa da BrightLocal com consumidores, 88% disseram que usariam uma empresa que responde a todas as avaliações, contra só 47% no caso das que não respondem nenhuma. A pesquisa local de 2026 da mesma empresa mostra que 97% dos consumidores leem avaliações. Resposta pública é prova de confiança.
+• Fonte: https://www.brightlocal.com/research/local-consumer-review-survey/
 • Custo: baixo
 
-🏗️ *Contagem regressiva para abrir a agenda de obras de 2027* (Construtora)
-• *O que fazer:* Anuncie nos Stories, com a figurinha de contagem regressiva, a data em que você abre a agenda de obras de 2027 (ex.: 'Agenda de 2027 abre em 15/12'). Quem tocar em 'Lembrar' é avisado pelo Instagram quando a contagem acaba. No dia, poste a sequência com as vagas e o link do WhatsApp.
-• *Por que funciona:* A contagem regressiva notifica automaticamente quem ativou o lembrete, o que gera um pico de visualizações e de mensagens no dia da abertura. Guias de figurinhas (Shopify, Buffer) a indicam para lançamentos. Escassez real, com vagas limitadas, aumenta a urgência de quem já estava em dúvida.
-• Fonte: https://buffer.com/pt/resources/guia-stories-instagram
+🏗️ *Destaques organizados como a jornada do cliente* (Construtora)
+• *O que fazer:* Reorganize os destaques na ordem que o cliente pensa: 'Como funciona' (etapas e prazos), 'Obras entregues', 'Obra ao vivo' (em andamento), 'Clientes' (depoimentos), 'Dúvidas' (respostas da caixinha) e 'Orçamento' (com o link do WhatsApp). Faça capas simples com ícone e a mesma cor. Configure na conta profissional os botões de contato (WhatsApp e ligar) e a categoria 'Construtora'.
+• *Por que funciona:* Guias de perfil profissional em 2026 (Fast Company Brasil, Metricool) destacam que a conta comercial libera botões de contato e a categoria, que ajuda o Instagram a entender para quem mostrar o perfil. Destaques organizados respondem às dúvidas antes da conversa e deixam a pessoa pronta para pedir orçamento.
+• Fonte: https://fastcompanybrasil.com/tech/quer-usar-o-instagram-de-forma-profissional-em-2026-veja-como/
 • Custo: baixo
 
 ━━━━━━━━━━━━
 🎬 *REELS / VÍDEOS*
 
-🪨 *A mancha que não sai (e a solução)* (20s)
-• *Gancho:* "Essa mancha não sai de jeito nenhum…"
-• *Cenas:* Close da bancada clara manchada na casa do cliente → Cliente tentando limpar, sem sucesso → Equipe retirando a pedra antiga → Instalação do quartzo novo → Cliente derramando café e limpando fácil
-• *Texto na tela:* Mármore poroso → quartzo
-• *Áudio:* Trend de 'problema e solução' em alta
-• *Legenda:* Nem toda pedra serve para todo uso. 😉 Quer saber qual é a ideal para a sua rotina? Manda BANCADA no Direct que a gente te ajuda a escolher.
+🪨 *Por que 800 famílias confiaram na gente* (25s)
+• *Gancho:* "800 cozinhas depois, isso é o que ouvimos"
+• *Cenas:* Sequência rápida de 6 cozinhas entregues → Trechos curtos de 3 clientes falando uma frase cada → Print de avaliação 5 estrelas → Equipe acenando na fábrica → 'Veja mais no destaque Clientes ⭐'
+• *Texto na tela:* +800 cozinhas · 5 ⭐ no Google
+• *Áudio:* Música inspiradora em alta
+• *Legenda:* Cada cozinha dessas é uma família que confiou no nosso trabalho. 💛 Veja todos os depoimentos no destaque 'Clientes' do perfil. Orçamento pelo link da bio!
 
-🪨 *Bastidores: um orçamento do começo ao fim* (18s)
-• *Gancho:* "Mandou mensagem às 10h. Veja o que aconteceu"
-• *Cenas:* Notificação do Direct chegando → Atendente respondendo e pedindo a medida → Marmorista calculando na chapa → Orçamento enviado com foto da pedra → Cliente respondendo 'fechado!'
-• *Texto na tela:* 10h mensagem · 11h orçamento · 'fechado!'
-• *Áudio:* Trend de linha do tempo rápida
-• *Legenda:* Rapidez e transparência do primeiro 'oi' ao 'fechado'. 💬 Chama no Direct ou pelo link da bio!
+🪨 *Tour pelo nosso perfil* (20s)
+• *Gancho:* "Chegou agora? Comece por aqui 👇"
+• *Cenas:* Gravação da tela do perfil → Seta apontando os 3 fixados: 'o antes e depois, o catálogo e o depoimento' → Seta nos destaques: 'Clientes, Pedras, Como cuidar' → Toque no link: abre o WhatsApp → 'Pronto, agora é só pedir o seu'
+• *Texto na tela:* Fixados · Destaques · Link
+• *Áudio:* Voz própria + música leve
+• *Legenda:* Seja bem-vindo(a)! 👋 Tudo o que você precisa para escolher sua pedra está aqui no perfil. Dúvidas? Manda no Direct.
 
-🏗️ *Obra ao vivo: o dia da laje* (25s)
-• *Gancho:* "Hoje é o dia mais tenso da obra 😬"
-• *Cenas:* Caminhão-betoneira chegando → Bomba lançando concreto → Equipe espalhando e vibrando → Engenheiro conferindo o nível → Laje pronta ao pôr do sol
-• *Texto na tela:* Dia da concretagem
-• *Áudio:* Trend épica em alta
-• *Legenda:* Dia de laje é dia de festa (e de tensão) na obra! 🏗️ Acompanhe tudo ao vivo nos nossos Stories.
+🏗️ *Respondendo comentários na obra* (30s)
+• *Gancho:* "Vocês comentaram, a gente respondeu na obra"
+• *Cenas:* Print do comentário na tela → Engenheiro lendo no celular, no canteiro → Resposta rápida em vídeo → Outro comentário + resposta → 'Deixe o seu que a gente responde'
+• *Texto na tela:* Comentário → resposta na obra
+• *Áudio:* Vozes + música de fundo
+• *Legenda:* Aqui nenhum comentário fica sem resposta. 💬 Qual é a sua dúvida de obra? Comente que a gente responde no próximo vídeo!
 
-🏗️ *Responda o quiz e veja a resposta* (25s)
-• *Gancho:* "Quanto tempo leva para construir uma casa?"
-• *Cenas:* Pergunta na tela com 3 opções → Pausa: 'responde nos comentários antes de ver' → Engenheiro explica as etapas rapidamente → Resposta: depende, mas a média é… → 'Agenda de 2027 abre dia 15: ative o lembrete nos Stories'
-• *Texto na tela:* A) 3 meses B) 8 meses C) 2 anos
-• *Áudio:* Voz do engenheiro + som de quiz
-• *Legenda:* Acertou? 🤔 Comente sua resposta! E fique de olho nos Stories: a agenda de obras de 2027 abre dia 15.
+🏗️ *Como funciona construir com a gente* (25s)
+• *Gancho:* "Do primeiro 'oi' às chaves em 5 passos"
+• *Cenas:* Passo 1: conversa no WhatsApp → Passo 2: visita técnica → Passo 3: projeto e orçamento por etapa → Passo 4: obra com relatório semanal → Passo 5: vistoria e entrega das chaves
+• *Texto na tela:* 5 passos · tudo no destaque 'Como funciona'
+• *Áudio:* Trend de passo a passo com batida
+• *Legenda:* Simples, transparente e sem surpresas. 🏗️ O passo a passo completo está no destaque 'Como funciona'. Vamos conversar? Link na bio.
 
 ━━━━━━━━━━━━
 🖼️ *POSTS PARA O FEED*
 
-🪨 *Bancada para quem tem rotina corrida* (Carrossel)
-  1. Rotina corrida? Escolha essa pedra — Foto de cozinha em uso
-  2. Não mancha fácil — Quartzo e granitos escuros
-  3. Limpeza rápida — Pano úmido e detergente neutro
-  4. Aguenta panela quente? — Granito sim; quartzo, use descanso de panela
-  5. Quer ajuda para escolher? — Manda BANCADA no Direct
-• *Legenda:* Nem toda bancada combina com toda rotina. 🍳 Salve para lembrar na hora de escolher e chama no Direct para um orçamento!
-• #marmoraria #quartzo #granito #cozinhapratica #reforma
+🪨 *Post fixado: comece por aqui* (Carrossel)
+  1. Novo por aqui? Comece por aqui 👋 — Foto da fachada ou da equipe
+  2. Quem somos — Marmoraria em [cidade] desde 2005
+  3. O que fazemos — Bancadas, pias esculpidas, escadas e revestimentos
+  4. Como pedir orçamento — Foto e medida no WhatsApp; resposta em até 1 h
+  5. Onde ver mais — Destaques: Clientes ⭐ · Pedras · Como cuidar
+• *Legenda:* Seja bem-vindo(a)! 🪨 Este post explica tudo sobre a gente. Salve e, quando for reformar, é só chamar no link da bio. #marmoraria em [cidade]
+• #marmoraria #granito #quartzo #bancadas #reforma
 
-🪨 *Print de conversa que virou venda* (Foto)
-  1. "Vocês responderam no domingo!" — Print de conversa do Direct com nome borrado + foto da bancada entregue
-• *Legenda:* A conversa começou por uma enquete nos Stories e terminou nessa cozinha linda. 💛 Já votou na enquete de hoje? Corre lá!
-• #marmoraria #clientesatisfeito #bancada #atendimento
+🪨 *Depoimento em vídeo para fixar* (Depoimento)
+  1. "Recomendo de olhos fechados" — Capa do vídeo com a cliente na cozinha
+  2. Avaliação no Google — Print da avaliação 5 estrelas dela
+• *Legenda:* Quando a cliente grava um vídeo sem a gente pedir, é porque deu certo. 🥹 Obrigado, Dona Cláudia! Veja mais depoimentos no destaque 'Clientes ⭐'.
+• #depoimento #clientesatisfeito #marmoraria #cozinha
 
-🏗️ *Como acompanhar sua obra pelos Stories* (Carrossel)
-  1. Sua obra ao vivo, todo dia — Foto do celular mostrando Stories da obra
-  2. Manhã — O que será feito hoje
-  3. Tarde — O avanço e os detalhes técnicos
-  4. Noite — Enquete ou pergunta para você participar
-  5. Ative as notificações — Toque no sininho do perfil
-• *Legenda:* Aqui obra não é caixa-preta: você acompanha tudo, todo dia. 📲 Ative as notificações dos Stories e acompanhe com a gente!
-• #construtora #obra #transparencia #construcao
+🏗️ *Vocês perguntaram, a gente respondeu* (Carrossel)
+  1. Vocês perguntaram 💬 — Prints dos comentários do mês
+  2. 'Vocês fazem projeto?' — Sim, com arquitetos parceiros
+  3. 'Atendem qual região?' — Cidade e bairros atendidos
+  4. 'Quanto custa o m²?' — Depende do padrão; veja o destaque 'Como funciona'
+  5. Mais dúvidas? — Comente aqui ou chame no WhatsApp
+• *Legenda:* Todo mês juntamos as perguntas mais comuns dos comentários. 👷 Ficou alguma? Deixe aqui que a gente responde!
+• #construtora #duvidas #obra #reforma #construcao
 
-🏗️ *Agenda de 2027 abre dia 15* (Foto)
-  1. Agenda de obras 2027: dia 15/12 — Foto da equipe com o calendário
-• *Legenda:* Vai construir ou reformar em 2027? 📅 No dia 15/12 abrimos a agenda, com vagas limitadas por mês. Ative o lembrete na contagem regressiva dos nossos Stories!
-• #construtora #reforma2027 #obra #agenda
+🏗️ *Obra entregue com avaliação do cliente* (Antes e depois)
+  1. Antes, depois e a nota do cliente — Foto antes
+  2. Depois — Foto da casa pronta
+  3. ⭐⭐⭐⭐⭐ — Print da avaliação do cliente no Google
+• *Legenda:* A melhor parte da obra é ler isso no final. ⭐ Obrigado, família Ramos! Veja mais obras no destaque 'Obras entregues'.
+• #antesedepois #construtora #obraentregue #avaliacao
 
 ━━━━━━━━━━━━
 📱 *STORIES*
 
-🪨 *Sequência: da mancha à bancada nova*
-  Tela 1: Bancada manchada? Olha isso 👀
-  Tela 2: Foto da pedra antiga manchada _[Enquete: Já passou por isso? Sim / Ainda não]_
-  Tela 3: Vídeo da troca pelo quartzo
-  Tela 4: Resultado final + cliente feliz _[Controle deslizante 😍]_
-  Tela 5: Quer saber quanto fica a sua? _[Link: WhatsApp com mensagem pronta]_
+🪨 *Me ajuda a melhorar o perfil?*
+  Tela 1: Me ajuda a melhorar nosso perfil? 🙏
+  Tela 2: O que você procura quando entra aqui? _[Enquete: Preços / Fotos de obras]_
+  Tela 3: Qual destaque você mais olha? _[Quiz: Clientes / Pedras / Como cuidar]_
+  Tela 4: O que falta no perfil? _[Caixinha de perguntas]_
 
-🪨 *Enquete de intenção de reforma*
-  Tela 1: Vai reformar a cozinha quando? _[Enquete: Nos próximos 3 meses / Só sonhando 😅]_
-  Tela 2: O que mais pesa na escolha? _[Quiz: Preço / Beleza / Resistência]_
-  Tela 3: Tem dúvida sobre pedras? _[Caixinha de perguntas]_
-  Tela 4: Respondo tudo no Direct 💬
+🪨 *Novo depoimento no destaque*
+  Tela 1: Chegou depoimento novo ⭐
+  Tela 2: Print da mensagem da cliente _[Controle deslizante 😍]_
+  Tela 3: Já salvamos no destaque Clientes
+  Tela 4: Quer a sua cozinha assim? _[Link: WhatsApp]_
 
-🏗️ *Contagem regressiva: agenda 2027*
-  Tela 1: Agenda 2027 abre em breve ⏳ _[Contagem regressiva: 15/12]_
-  Tela 2: Vagas limitadas por mês _[Enquete: Quero vaga! / Só olhando]_
-  Tela 3: Que tipo de obra você vai fazer? _[Quiz: Reforma / Construção / Ampliação]_
-  Tela 4: Garanta prioridade agora _[Link: WhatsApp]_
+🏗️ *Conheça nossos destaques*
+  Tela 1: Tudo sobre a gente em 6 destaques 👆
+  Tela 2: Como funciona · Obras · Obra ao vivo _[Enquete: Já conhecia? Sim / Não]_
+  Tela 3: Clientes · Dúvidas · Orçamento
+  Tela 4: Qual você vai ver primeiro? _[Quiz: Obras / Clientes / Como funciona]_
 
-🏗️ *Bloco da manhã na obra*
-  Tela 1: Bom dia da obra ☀️
-  Tela 2: Hoje: assentamento do revestimento _[Enquete: Porcelanato / Cerâmica]_
-  Tela 3: Detalhe do nível a laser _[Quiz: Para que serve? Nivelar / Medir / Iluminar]_
-  Tela 4: À tarde mostramos o resultado
+🏗️ *Peça avaliação ao cliente entregue*
+  Tela 1: Entregamos mais uma casa 🔑
+  Tela 2: Família recebendo as chaves _[Controle deslizante 🎉]_
+  Tela 3: Cliente nosso? Deixe sua avaliação _[Link: avaliação no Google]_
+  Tela 4: Sua opinião ajuda outras famílias
 
 ━━━━━━━━━━━━
 📅 *GANCHO DA SEMANA*
-Últimas duas semanas antes do Natal: use nos Stories a figurinha de contagem regressiva para o 'último dia de medição antes das férias coletivas' (marmoraria) e para a 'abertura da agenda 2027' (construtora). Nas festas o uso do celular aumenta: poste uma enquete natalina leve ('Ceia na bancada de granito ou na mesa?') para aquecer o engajamento e, em seguida, uma tela com o link do WhatsApp.
+Fim de ano é a hora ideal para arrumar o perfil, porque muita gente vai pesquisar fornecedores para reformar em janeiro. Nesta semana: troque a 3ª linha da bio por 'Agenda de janeiro aberta 👇', crie o destaque 'Retrospectiva 2026' com as obras do ano, peça aos clientes de 2026 uma avaliação ou depoimento em vídeo (muitos estão de folga e respondem) e fixe o melhor deles no topo. Ah, e 15/12 é o Dia do Arquiteto: marque os parceiros no destaque 'Parceiros'.
 
 ━━━━━━━━━━━━
 📄 *PDF com os exemplos visuais de cada post, story e reel:*
