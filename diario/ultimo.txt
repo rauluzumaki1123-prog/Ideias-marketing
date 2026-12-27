@@ -1,131 +1,132 @@
-Bom dia! ☀️ *Ideias de marketing de hoje (26/12)*
-_Tema: Bastidores da fábrica e da obra e humanização no Instagram_
+Bom dia! ☀️ *Ideias de marketing de hoje (27/12)*
+_Tema: Algoritmo e frequência no Instagram (o que mudou em 2026, métricas e planejamento)_
 
 ━━━━━━━━━━━━
 💡 *ESTRATÉGIAS*
 
-🪨 *Funcionário grava, posta do próprio perfil e faz collab com a empresa* (Marmoraria)
-• *O que fazer:* Convide 2 ou 3 funcionários que já usam Instagram para gravar, com o próprio celular, um vídeo curto por semana do trabalho deles (o corte de hoje, a peça mais difícil do mês). Eles postam no perfil pessoal e convidam a marmoraria como colaboradora, e você aceita. Dê um pequeno prêmio mensal para o vídeo com mais visualizações.
-• *Por que funciona:* Um relatório da MSL Group, citado pela Single Grain e pela Oktopost, aponta que conteúdo compartilhado por funcionários gera cerca de 8 vezes mais engajamento que os posts da marca. A DSMN8 encontrou 9 vezes mais engajamento em posts pessoais do que em textos prontos. Os números vêm de fornecedores, mas a lógica é a mesma: gente real gera mais confiança que logotipo.
-• Fonte: https://singlegrain.com/blog-posts/employee-generated-content/
+🪨 *No máximo 5 hashtags, só as que descrevem o post* (Marmoraria)
+• *O que fazer:* Pare de colar 30 hashtags genéricas. Use até 5 que descrevam de fato o conteúdo e a região: 1 do produto (#bancadadegranito), 1 do material (#quartzobranco), 1 do ambiente (#cozinhaplanejada), 1 da cidade (#marmorariacampinas) e 1 da sua marca. Escreva a palavra-chave principal também na 1ª linha da legenda.
+• *Por que funciona:* Segundo análises de 2026 (Creators Network, postd.ai), o Instagram passou a limitar a 5 hashtags por post desde dezembro de 2025. Mosseri explicou que elas servem para descrever o conteúdo, não para aumentar a distribuição. Hashtag descritiva ajuda a classificar o post; a genérica só ocupa espaço.
+• Fonte: https://creatorsnetwork.co/instagram-algorithm-2026-update-what-changed/
 • Custo: baixo
 
-🪨 *POV com o celular no peito: as mãos do marmorista em ação* (Marmoraria)
-• *O que fazer:* Compre um suporte de peito para celular (cerca de R$ 50) e grave em primeira pessoa o polimento de uma borda, o acabamento de uma cuba ou a colagem de uma emenda. Sem fala: só o som real e uma legenda na tela ('POV: você é marmorista por 15 segundos'). É um formato fácil de repetir toda semana.
-• *Por que funciona:* Guias de vídeo da CapCut e da Insta360 mostram que o POV com câmera no peito deixa as mãos livres e faz o espectador entender a tarefa mais rápido, como se estivesse fazendo. Segundo a DJI, vídeos 'dia a dia' em POV estão em alta em 2026. Trabalho manual com som real prende quem gosta de vídeo 'satisfatório'.
-• Fonte: https://www.capcut.com/resource/make-first-person-pov-ads
+🪨 *Séries temáticas para quem assiste em sequência* (Marmoraria)
+• *O que fazer:* Organize os Reels em séries com o mesmo formato e título ('Pedra da semana', 'Erro que a gente conserta', 'POV marmorista'), publicadas sempre no mesmo dia. Use a mesma capa e o mesmo texto de abertura em todos. Quem gosta de um episódio tende a ver o próximo, e o Instagram passa a entender que tipo de público curte cada série.
+• *Por que funciona:* Segundo artigos que citam a teleconferência de resultados da Meta de outubro de 2026, o Reels passou a usar um modelo que ranqueia sequências de vídeos, e não só vídeos soltos. Conteúdo em série, coerente entre si, favorece quem assiste vários seguidos.
+• Fonte: https://postd.ai/blog/news/instagram-algorithm-2026
 • Custo: baixo
 
-🪨 *O caminho da pedra: da pedreira até a cozinha* (Marmoraria)
-• *O que fazer:* Monte uma série curta em 3 Reels: 1) de onde vem a pedra (fotos ou vídeo do fornecedor ou da pedreira), 2) a chapa chegando e sendo escolhida no pátio, 3) a transformação na fábrica até a instalação. Explique em uma frase por que cada etapa importa para o cliente (espessura, veios, acabamento). Fixe a série num destaque chamado 'Da pedreira à sua casa'.
-• *Por que funciona:* O Sprout Social Index mostra que os consumidores sentem falta de transparência sobre como os produtos são feitos e que, segundo as pesquisas do Sprout em 2026, a autenticidade é o traço de marca mais valorizado nas redes. Mostrar a origem e o processo explica o preço e diferencia você de quem só revende.
-• Fonte: https://sproutsocial.com/insights/authentic-marketing/
+🪨 *Acompanhar o % de visualizações de não seguidores* (Marmoraria)
+• *O que fazer:* Em cada Reel, abra Insights e anote o percentual de visualizações que veio de quem não te segue. Quando passar de 50%, o vídeo está sendo recomendado: repita o tema e o gancho em outro formato na mesma semana. Se ficar abaixo de 20%, o conteúdo só está falando com quem já te conhece (o que serve para vender, mas não para crescer).
+• *Por que funciona:* Desde 2025, 'visualizações' é a principal métrica do Instagram e substituiu as impressões, e o painel mostra a divisão entre seguidores e não seguidores, segundo a Metricool e a Reportei. A Reportei recomenda acompanhar justamente esse percentual nos Reels para medir alcance novo.
+• Fonte: https://reportei.com/views-no-instagram/
 • Custo: baixo
 
-🏗️ *Takeover semanal dos Stories pelo mestre de obras* (Construtora)
-• *O que fazer:* Toda quinta, o mestre de obras (ou um encarregado) assume os Stories da construtora por um dia: grava o que está fazendo, explica um detalhe e responde a uma caixinha de perguntas no fim do dia. Abra com 'Hoje quem fala é o Toninho 👷'. Salve num destaque chamado 'Dia do Toninho'.
-• *Por que funciona:* Segundo a DSMN8, que analisou meio milhão de posts, posts pessoais de funcionários geraram 9 vezes mais engajamento que textos prontos da empresa. A Socialinsider descreve o conteúdo gerado por funcionários como uma das formas mais eficazes de humanizar marcas. Na construção, quem está na obra é quem passa mais confiança.
-• Fonte: https://socialinsider.io/blog/employee-generated-content
+🏗️ *A primeira hora do post: responder tudo e repostar no Story* (Construtora)
+• *O que fazer:* Publique quando puder ficar 30 a 60 minutos de olho: responda cada comentário (com pergunta de volta, para virar conversa), reposte o post nos Stories com uma enquete e mande o link para 3 ou 4 clientes ou parceiros que vão gostar. Evite postar e sumir, ou postar quando a equipe está na obra sem sinal.
+• *Por que funciona:* Mosseri tem citado a recência e o engajamento inicial entre os fatores de distribuição, além de testes com o conteúdo de criadores pequenos, segundo análises de 2026 (SHM Studio, Creators Network). As primeiras interações mostram ao Instagram se o post merece ir mais longe.
+• Fonte: https://shm.studio/en/news/algoritmo-instagram-2026-mosseri-consigli-creator/
 • Custo: baixo
 
-🏗️ *Bastidor do escritório: como nasce um orçamento de obra* (Construtora)
-• *O que fazer:* Mostre o lado da obra que ninguém vê: a reunião de planejamento, o engenheiro desenhando no tablet, a planilha de orçamento por etapa e a ligação com o fornecedor para cotar material. Grave em 4 ou 5 cenas curtas e explique na legenda por que o orçamento leva alguns dias para ficar pronto. Isso reduz a ansiedade de quem está esperando o seu.
-• *Por que funciona:* Segundo a Single Grain e a Socialinsider, conteúdo de bastidores feito pela própria equipe é visto como mais autêntico e gera mais engajamento que conteúdo institucional. Mostrar o trabalho do escritório também explica o valor do serviço, não só da obra.
-• Fonte: https://www.oktopost.com/blog/power-employee-generated-content-marketing-strategy/
+🏗️ *Refazer os 3 vídeos com maior taxa de pulo* (Construtora)
+• *O que fazer:* No painel de cada Reel, compare a taxa de pulo (quem sai nos primeiros segundos) dos vídeos do mês. Pegue os 3 com mais pulos mas com bom conteúdo e regrave só o começo: troque a abertura por uma cena de ação ou uma frase forte, corte o 'oi, pessoal' e coloque texto na tela. Publique de novo como vídeo novo e compare.
+• *Por que funciona:* O painel atualizado de Insights de 2026 traz taxa de compartilhamento, taxa de pulo e visualizações ao longo do tempo, segundo a Inro e a TechJuice. A taxa de pulo mostra exatamente onde o vídeo perde gente, e reaproveitar conteúdo bom com um gancho melhor é o jeito mais barato de ganhar alcance.
+• Fonte: https://inro.social/blog/instagram-insights-update-2025
 • Custo: baixo
 
 ━━━━━━━━━━━━
 🎬 *REELS / VÍDEOS*
 
-🪨 *POV: você é marmorista por 15 segundos* (15s)
-• *Gancho:* "POV: você é marmorista por 15 segundos"
-• *Cenas:* Mãos colocando o EPI (luva e óculos) → Visão de cima da peça na bancada de trabalho → Lixadeira polindo a borda, com som real → Mão passando na borda lisa → Peça pronta, com reflexo da luz
-• *Texto na tela:* POV: você é marmorista
-• *Áudio:* Só o som real da máquina
-• *Legenda:* Você aguentaria o barulho? 😅 Comente 'eu aguentaria' ou 'tô fora'. Esse é o nosso dia a dia para deixar sua bancada perfeita.
+🪨 *Pedra da semana – episódio 1* (20s)
+• *Gancho:* "Pedra da semana: conheça o Taj Mahal"
+• *Cenas:* Capa padrão da série com o nome da pedra → Close da chapa com a luz batendo → 3 informações rápidas na tela: cor, resistência, faixa de preço → Onde ela fica linda (foto de uma obra) → 'Domingo que vem tem outra. Siga!'
+• *Texto na tela:* Pedra da semana · Ep. 1
+• *Áudio:* Música calma em alta (lo-fi)
+• *Legenda:* Toda semana uma pedra nova explicada em 20 segundos. 🪨 Qual você quer ver no próximo episódio? #quartzito #marmoraria #pedradasemana
 
-🪨 *Da pedreira à sua cozinha – Parte 1* (30s)
-• *Gancho:* "Essa pedra tem milhões de anos"
-• *Cenas:* Imagem da pedreira/bloco (do fornecedor) → Bloco sendo serrado em chapas → Caminhão chegando com as chapas na fábrica → Escolha da chapa com o cliente → 'Na parte 2: a transformação'
-• *Texto na tela:* Da pedreira à sua casa · Parte 1
-• *Áudio:* Narração própria + trilha documental
-• *Legenda:* Antes de virar sua bancada, essa pedra fez uma longa viagem. 🪨 Siga para ver a parte 2 e salve para mostrar para quem acha que pedra é tudo igual!
+🪨 *Regravação: gancho novo para o vídeo da cuba* (15s)
+• *Gancho:* "Essa cuba saiu de uma pedra só 😮"
+• *Cenas:* Abertura nova: água caindo direto na cuba pronta → Corte para o bloco bruto → Escultura em acelerado → Polimento → Instalação final
+• *Texto na tela:* 1 bloco → 1 cuba
+• *Áudio:* Som real + batida em alta
+• *Legenda:* Fizemos esse vídeo de novo com um começo melhor: diz aí se ficou bom! 😄 Quer uma cuba esculpida? Chama no Direct com CUBA.
 
-🏗️ *Hoje quem fala é o mestre de obras* (30s)
-• *Gancho:* "Hoje quem manda no Instagram sou eu 👷"
-• *Cenas:* Mestre de obras se apresentando com o capacete → Mostra a tarefa do dia → Dá uma dica rápida ('nunca economize no impermeabilizante') → Equipe acenando → 'Toda quinta eu volto'
-• *Texto na tela:* Dia do Toninho 👷
-• *Áudio:* Voz dele + música animada baixa
-• *Legenda:* O Toninho tem 20 anos de obra e hoje assumiu nosso Instagram! 👷 Deixe uma pergunta para ele nos comentários; ele responde na próxima quinta.
+🏗️ *O que mudou no Instagram para quem vai construir* (30s)
+• *Gancho:* "Você pesquisa construtora no Instagram?"
+• *Cenas:* Engenheiro com o celular na mão → 'Hoje muita gente procura construtora pela busca do Instagram' → Mostra o perfil: destaques de obras, avaliações e bio → 'Antes de contratar, confira isso no perfil' → Lista na tela: ART, obras reais, depoimentos
+• *Texto na tela:* Confira: obras reais · depoimentos · ART
+• *Áudio:* Voz + música leve
+• *Legenda:* Antes de contratar uma construtora pelo Instagram, confira esses 3 pontos. ✅ Salve e mande para quem vai construir em 2027!
 
-🏗️ *Como nasce um orçamento de obra* (25s)
-• *Gancho:* "Por que seu orçamento demora 5 dias?"
-• *Cenas:* Engenheiro na visita técnica medindo → Escritório: projeto aberto no computador → Planilha sendo preenchida etapa por etapa → Ligação com fornecedor cotando material → Orçamento impresso sendo entregue ao cliente
-• *Texto na tela:* Visita · Projeto · Planilha · Cotação · Entrega
-• *Áudio:* Trend de 'processo' com batida
-• *Legenda:* Orçamento sério leva alguns dias porque cada item é calculado. 📋 Quer um orçamento detalhado por etapa? Peça pelo link da bio.
+🏗️ *Retrospectiva de obra em 1 segundo por dia* (30s)
+• *Gancho:* "Uma obra inteira em 1 segundo por dia"
+• *Cenas:* Mesmo ângulo, 1 segundo de cada semana da obra → Terreno → fundação → estrutura → telhado → acabamento → Família recebendo as chaves → Texto final: 'Próxima obra: a sua?'
+• *Texto na tela:* 180 dias em 30 segundos
+• *Áudio:* Trend de fim de ano 'meu ano em 1 segundo por dia'
+• *Legenda:* Seis meses de trabalho em 30 segundos. 🏗️ Essa foi a nossa obra favorita de 2026. Comente 🔥 se você também ficou arrepiado(a)!
 
 ━━━━━━━━━━━━
 🖼️ *POSTS PARA O FEED*
 
-🪨 *Um ano de bastidores em 5 fotos* (Carrossel)
-  1. 2026 por trás das bancadas — Foto da equipe na fábrica
-  2. A peça mais difícil — Foto da pia esculpida de 1 bloco
-  3. O maior susto — Chapa de 4 m sendo carregada por 6 pessoas
-  4. O dia mais feliz — Cliente emocionada na entrega
-  5. Obrigado, equipe! 💛 — Foto de todos juntos
-• *Legenda:* Por trás de cada bancada de 2026 tem uma história. Essas foram as nossas favoritas. 💛 Obrigado, equipe, por mais um ano! Qual foto você mais gostou?
-• #marmoraria #bastidores #nossaequipe #retrospectiva2026
+🪨 *As 5 pedras mais pedidas de 2026* (Carrossel)
+  1. As 5 pedras mais pedidas de 2026 — Salve para escolher a sua
+  2. 1. Quartzo branco — Clássico que não mancha
+  3. 2. Granito São Gabriel — Escuro, resistente e com bom preço
+  4. 3. Quartzito Taj Mahal — O queridinho dos arquitetos
+  5. 4 e 5. Branco Itaúnas e sinterizado — Tendências para 2027
+• *Legenda:* Esse foi o ranking das pedras que mais saíram daqui em 2026. 🏆 Qual é a sua favorita? Comente o número! #marmoraria #quartzo #granito #retrospectiva2026 #pedrasnaturais
+• #marmoraria #quartzo #granito #retrospectiva2026 #pedrasnaturais
 
-🪨 *As mãos que fazem sua bancada* (Foto)
-  1. Mãos de 25 anos de pedra — Close das mãos calejadas segurando a lixadeira
-• *Legenda:* Essas mãos já poliram mais de mil bancadas. 👐 Por trás de toda peça perfeita tem muito trabalho de verdade. Deixe um 👏 para o Seu Zé!
-• #feitoamao #marmoraria #artesanato #profissao
+🪨 *Calendário de conteúdo de janeiro (convite)* (Foto)
+  1. Em janeiro tem série nova 📅 — Foto da fábrica com o calendário da série
+• *Legenda:* A partir de janeiro: segunda tem 'Pedra da semana', quarta tem 'POV marmorista' e sexta tem 'Antes e depois'. 🗓️ Ative as notificações para não perder nenhum episódio!
+• #marmoraria #novidade #bastidores #reels
 
-🏗️ *Quem é quem na nossa obra* (Carrossel)
-  1. Quem é quem na obra 👷 — Foto da equipe no canteiro
-  2. Engenheiro — Responsável técnico; assina a ART
-  3. Mestre de obras — Coordena a equipe no dia a dia
-  4. Pedreiros e serventes — Constroem cada parede
-  5. Eletricista e encanador — O que fica escondido e não pode falhar
-• *Legenda:* Sabe quem faz o quê na sua obra? 👷 Salve e mande para quem vai construir! Na nossa equipe você conhece todo mundo pelo nome.
-• #construtora #obra #equipe #construcaocivil #bastidores
+🏗️ *Checklist: como avaliar uma construtora no Instagram* (Carrossel)
+  1. Avalie a construtora pelo perfil — Salve antes de contratar
+  2. □ Obras reais com localização — Não só imagens 3D
+  3. □ Depoimentos de clientes — Em vídeo, de preferência
+  4. □ Responde comentários — Sinal de que vai responder você também
+  5. □ Engenheiro aparece — Quem assina a obra tem rosto
+• *Legenda:* Seu próximo fornecedor vai cuidar do seu maior investimento. Avalie bem! ✅ Salve e mande para quem vai construir.
+• #construtora #dicasdeobra #construcao #casapropria #reforma
 
-🏗️ *Último dia de obra do ano* (Foto)
-  1. Último dia de obra de 2026 — Foto da equipe toda na frente da obra, ao fim do dia
-• *Legenda:* Hoje fechamos o canteiro para o recesso. Obrigado a cada profissional que deu o sangue em 2026! 💪 Voltamos dia X com tudo.
-• #construtora #equipe #fimdeano #obra
+🏗️ *A obra mais vista do nosso ano* (Antes e depois)
+  1. A obra que mais vocês viram em 2026 — Foto antes
+  2. Depois — Foto da casa pronta
+• *Legenda:* Essa obra teve mais de X mil visualizações no nosso perfil em 2026! 🏡 Obrigado por acompanhar cada etapa. Qual obra você quer ver em 2027?
+• #antesedepois #construtora #obra #retrospectiva2026
 
 ━━━━━━━━━━━━
 📱 *STORIES*
 
-🪨 *Adivinhe quem está gravando*
-  Tela 1: Hoje quem grava é alguém da equipe 🎥 _[Quiz: Quem é? Zé / Marcos / Ana]_
-  Tela 2: Vídeo POV das mãos trabalhando
-  Tela 3: Revelação: foto de quem gravou _[Controle deslizante 👏]_
-  Tela 4: Siga o perfil dele também! _[Figurinha de menção: @funcionario]_
+🪨 *Vote na série de 2027*
+  Tela 1: Que série você quer em 2027? 🎬 _[Enquete: Pedra da semana / POV marmorista]_
+  Tela 2: Que dia você mais vê nossos vídeos? _[Quiz: Segunda / Quarta / Sexta]_
+  Tela 3: Que pedra estreia a série? _[Caixinha de perguntas]_
+  Tela 4: Estreia em janeiro! _[Contagem regressiva: estreia]_
 
-🪨 *De onde vem a pedra?*
-  Tela 1: De onde vem a sua bancada? 🌍 _[Quiz: ES / MG / Itália]_
-  Tela 2: Resposta: a maioria dos granitos vem do Espírito Santo e de Minas
-  Tela 3: Foto da chapa chegando _[Enquete: Sabia disso? Sim / Não]_
-  Tela 4: Série completa no Reels 🎬
+🪨 *Bastidores das métricas*
+  Tela 1: Nosso vídeo mais visto de 2026 👀
+  Tela 2: Print com o número de visualizações _[Quiz: Quantas? 10 mil / 50 mil / 100 mil]_
+  Tela 3: Revelação + 'obrigado!'
+  Tela 4: Você já viu esse? _[Figurinha: Reel]_
 
-🏗️ *Dia do mestre de obras*
-  Tela 1: Hoje é o Dia do Toninho 👷
-  Tela 2: O que ele está fazendo agora _[Enquete: Já sabia disso? Sim / Não]_
-  Tela 3: Pergunte qualquer coisa para ele _[Caixinha de perguntas]_
-  Tela 4: Respostas no fim do dia
+🏗️ *Que conteúdo você quer em 2027?*
+  Tela 1: Planejando 2027 com vocês 🗓️
+  Tela 2: O que você quer ver mais? _[Enquete: Obras ao vivo / Dicas do engenheiro]_
+  Tela 3: Qual é a sua maior dúvida de obra? _[Caixinha de perguntas]_
+  Tela 4: Respostas em janeiro!
 
-🏗️ *Recesso: o que a equipe vai fazer*
-  Tela 1: Recesso chegando! 🏖️
-  Tela 2: O que a equipe vai fazer nas férias? _[Quiz: Praia / Família / Descansar]_
-  Tela 3: Fotos da equipe se despedindo _[Controle deslizante 💛]_
-  Tela 4: Voltamos dia X. Agenda 2027 aberta _[Link: WhatsApp]_
+🏗️ *Resumo do ano em números*
+  Tela 1: Nosso 2026 no Instagram 📊
+  Tela 2: X mil pessoas acompanharam nossas obras _[Controle deslizante 🔥]_
+  Tela 3: O post mais salvo foi o checklist de vistoria _[Figurinha: post]_
+  Tela 4: Obrigado por estar aqui! 💛
 
 ━━━━━━━━━━━━
 📅 *GANCHO DA SEMANA*
-Semana entre o Natal e o Ano-Novo: é o momento mais humano do ano. Poste o 'último dia de trabalho de 2026' com a equipe, faça um Reel 'Metas da equipe para 2027' (cada funcionário fala uma meta em 3 segundos) e use a trend de fim de ano 'Um ano em 1 segundo por dia' com cenas da fábrica e da obra. Avise no Story e na bio a data de volta do recesso.
+Última semana do ano: o dia 31 tem muito uso de celular e a trend 'Meu ano em 1 segundo por dia' / 'Retrospectiva' está no auge. Publique a sua até o dia 30 e use os Insights do ano para escolher as 2 ou 3 séries que mais funcionaram e transformá-las no calendário fixo de janeiro. Durante o recesso, deixe ao menos 2 Reels por semana agendados para não quebrar a constância.
 
 ━━━━━━━━━━━━
 📄 *PDF com os exemplos visuais de cada post, story e reel:*
