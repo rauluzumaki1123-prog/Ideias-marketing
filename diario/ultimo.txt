@@ -1,132 +1,136 @@
-Bom dia! ☀️ *Ideias de marketing de hoje (27/12)*
-_Tema: Algoritmo e frequência no Instagram (o que mudou em 2026, métricas e planejamento)_
+Bom dia! ☀️ *Ideias de marketing de hoje (28/12)*
+_Tema: Reels que viralizam (ganchos, tendências, áudios em alta, antes/depois)_
 
 ━━━━━━━━━━━━
 💡 *ESTRATÉGIAS*
 
-🪨 *No máximo 5 hashtags, só as que descrevem o post* (Marmoraria)
-• *O que fazer:* Pare de colar 30 hashtags genéricas. Use até 5 que descrevam de fato o conteúdo e a região: 1 do produto (#bancadadegranito), 1 do material (#quartzobranco), 1 do ambiente (#cozinhaplanejada), 1 da cidade (#marmorariacampinas) e 1 da sua marca. Escreva a palavra-chave principal também na 1ª linha da legenda.
-• *Por que funciona:* Segundo análises de 2026 (Creators Network, postd.ai), o Instagram passou a limitar a 5 hashtags por post desde dezembro de 2025. Mosseri explicou que elas servem para descrever o conteúdo, não para aumentar a distribuição. Hashtag descritiva ajuda a classificar o post; a genérica só ocupa espaço.
-• Fonte: https://creatorsnetwork.co/instagram-algorithm-2026-update-what-changed/
+🪨 *Reels "A ou B?" que fazem o público escolher um lado* (Marmoraria)
+• *O que fazer:* Grave duas opções lado a lado e peça um voto nos comentários: 'Granito preto ou quartzo branco?', 'Borda reta ou boleada?', 'Cuba esculpida ou cuba de apoio?'. Mostre cada opção por 3 segundos, com o nome na tela, e termine com 'Comenta A ou B'. No dia seguinte, poste um Story com o resultado e a sua opinião técnica.
+• *Por que funciona:* Num guia de formatos que mais geram compartilhamentos em 2026, Rafael Terra aponta 'A ou B?' e 'red flag / green flag' como formatos que funcionam por causa da 'polarização leve': duas opções claras fazem a pessoa comentar e mandar para alguém decidir junto.
+• Fonte: https://rafaelterra.com.br/modelos-de-reels-mais-compartilhados-2026/
 • Custo: baixo
 
-🪨 *Séries temáticas para quem assiste em sequência* (Marmoraria)
-• *O que fazer:* Organize os Reels em séries com o mesmo formato e título ('Pedra da semana', 'Erro que a gente conserta', 'POV marmorista'), publicadas sempre no mesmo dia. Use a mesma capa e o mesmo texto de abertura em todos. Quem gosta de um episódio tende a ver o próximo, e o Instagram passa a entender que tipo de público curte cada série.
-• *Por que funciona:* Segundo artigos que citam a teleconferência de resultados da Meta de outubro de 2026, o Reels passou a usar um modelo que ranqueia sequências de vídeos, e não só vídeos soltos. Conteúdo em série, coerente entre si, favorece quem assiste vários seguidos.
-• Fonte: https://postd.ai/blog/news/instagram-algorithm-2026
+🪨 *Todo Reel entendível sem som* (Marmoraria)
+• *O que fazer:* Ative as legendas automáticas antes de publicar (opção de acessibilidade do Reel) e coloque o texto-chave na tela em letra grande, longe das bordas, para não ficar atrás dos botões. Teste: assista ao vídeo no mudo; se não der para entender, falta texto. Nos vídeos com som de máquina, escreva o que está acontecendo ('polindo a borda 3x').
+• *Por que funciona:* O Instagram oferece legendas automáticas em Reels e no feed, segundo a Meta e o Tecnoblog. Blogs como Predis e Submagic citam que cerca de 85% dos vídeos são vistos sem som e que legendas aumentam o tempo de exibição em 12%. A fonte original não foi encontrada, mas quem rola o feed em público costuma estar no mudo.
+• Fonte: https://tecnoblog.net/responde/como-colocar-legenda-em-reels-ou-outros-videos-do-instagram/
 • Custo: baixo
 
-🪨 *Acompanhar o % de visualizações de não seguidores* (Marmoraria)
-• *O que fazer:* Em cada Reel, abra Insights e anote o percentual de visualizações que veio de quem não te segue. Quando passar de 50%, o vídeo está sendo recomendado: repita o tema e o gancho em outro formato na mesma semana. Se ficar abaixo de 20%, o conteúdo só está falando com quem já te conhece (o que serve para vender, mas não para crescer).
-• *Por que funciona:* Desde 2025, 'visualizações' é a principal métrica do Instagram e substituiu as impressões, e o painel mostra a divisão entre seguidores e não seguidores, segundo a Metricool e a Reportei. A Reportei recomenda acompanhar justamente esse percentual nos Reels para medir alcance novo.
-• Fonte: https://reportei.com/views-no-instagram/
+🪨 *Entrar na trend nos 3 primeiros dias* (Marmoraria)
+• *O que fazer:* Quando uma trend ou áudio começar a aparecer muito no seu feed, grave a sua versão no mesmo dia ou no seguinte, adaptando para a pedra (ex.: trend 'expectativa × realidade' vira 'o que o cliente pediu × o que entregamos'). Deixe 2 ou 3 cenas genéricas de fábrica já gravadas para encaixar rápido em qualquer áudio novo.
+• *Por que funciona:* Segundo a Path Social, formatos, músicas e efeitos em alta costumam durar de 1 a 3 semanas, com exceção de algumas músicas que duram meses. Quem entra no começo pega a onda de alcance; quem entra no fim chega com o público já cansado.
+• Fonte: https://www.pathsocial.com/pt-br/resources/the-hottest-instagram-reels-trends-to-try-now/
 • Custo: baixo
 
-🏗️ *A primeira hora do post: responder tudo e repostar no Story* (Construtora)
-• *O que fazer:* Publique quando puder ficar 30 a 60 minutos de olho: responda cada comentário (com pergunta de volta, para virar conversa), reposte o post nos Stories com uma enquete e mande o link para 3 ou 4 clientes ou parceiros que vão gostar. Evite postar e sumir, ou postar quando a equipe está na obra sem sinal.
-• *Por que funciona:* Mosseri tem citado a recência e o engajamento inicial entre os fatores de distribuição, além de testes com o conteúdo de criadores pequenos, segundo análises de 2026 (SHM Studio, Creators Network). As primeiras interações mostram ao Instagram se o post merece ir mais longe.
-• Fonte: https://shm.studio/en/news/algoritmo-instagram-2026-mosseri-consigli-creator/
+🏗️ *Roteiro de 3 atos antes de gravar na obra* (Construtora)
+• *O que fazer:* Antes de ligar a câmera, escreva no celular 3 linhas: 1) gancho (o problema ou a pergunta), 2) conflito (o que deu trabalho ou o risco), 3) resolução (o resultado e a dica). Grave só as cenas dessas 3 partes, sem enrolação. Ex.: 'Essa laje estava rachada' → 'o risco era…' → 'veja como ficou'.
+• *Por que funciona:* Um artigo do Mundo do Marketing sobre tendências de 2026 defende que 'Reels sem roteiro viram ruído; Reels com roteiro viram conversa'. A Predis reforça que a relevância passou a valer mais que a frequência. Um roteiro simples garante que o vídeo tenha começo, meio e fim, o que segura o espectador até o final.
+• Fonte: https://mundodomarketing.com.br/26-tendencias-de-marketing-no-instagram-para-2026
 • Custo: baixo
 
-🏗️ *Refazer os 3 vídeos com maior taxa de pulo* (Construtora)
-• *O que fazer:* No painel de cada Reel, compare a taxa de pulo (quem sai nos primeiros segundos) dos vídeos do mês. Pegue os 3 com mais pulos mas com bom conteúdo e regrave só o começo: troque a abertura por uma cena de ação ou uma frase forte, corte o 'oi, pessoal' e coloque texto na tela. Publique de novo como vídeo novo e compare.
-• *Por que funciona:* O painel atualizado de Insights de 2026 traz taxa de compartilhamento, taxa de pulo e visualizações ao longo do tempo, segundo a Inro e a TechJuice. A taxa de pulo mostra exatamente onde o vídeo perde gente, e reaproveitar conteúdo bom com um gancho melhor é o jeito mais barato de ganhar alcance.
-• Fonte: https://inro.social/blog/instagram-insights-update-2025
+🏗️ *Transformar o arquivo de fotos em Reels de antes e depois* (Construtora)
+• *O que fazer:* Separe as fotos de antes e depois das obras dos últimos anos (do celular do engenheiro e do mestre de obras) e monte Reels de transição: 1 segundo do antes, troca no ritmo do áudio, 3 segundos do depois. Com 20 obras arquivadas você tem 20 Reels prontos para janeiro, sem precisar ir à obra.
+• *Por que funciona:* Um levantamento da Metricool com dados de 2026 aponta que a taxa de engajamento dos Reels subiu cerca de 25% em relação ao ano anterior, o único formato que continuou crescendo. Antes e depois é o formato mais natural da construção, e as fotos que já existem viram vídeo com custo zero.
+• Fonte: https://metricool.com/pt/tendencias-instagram/
 • Custo: baixo
 
 ━━━━━━━━━━━━
 🎬 *REELS / VÍDEOS*
 
-🪨 *Pedra da semana – episódio 1* (20s)
-• *Gancho:* "Pedra da semana: conheça o Taj Mahal"
-• *Cenas:* Capa padrão da série com o nome da pedra → Close da chapa com a luz batendo → 3 informações rápidas na tela: cor, resistência, faixa de preço → Onde ela fica linda (foto de uma obra) → 'Domingo que vem tem outra. Siga!'
-• *Texto na tela:* Pedra da semana · Ep. 1
-• *Áudio:* Música calma em alta (lo-fi)
-• *Legenda:* Toda semana uma pedra nova explicada em 20 segundos. 🪨 Qual você quer ver no próximo episódio? #quartzito #marmoraria #pedradasemana
+🪨 *Granito preto ou quartzo branco?* (12s)
+• *Gancho:* "A ou B? Escolhe sua cozinha 👇"
+• *Cenas:* Tela dividida: A = granito preto, B = quartzo branco → Close da opção A em uso → Close da opção B em uso → Texto: 'Comenta A ou B' → Pausa final nas duas opções lado a lado
+• *Texto na tela:* A: Granito preto · B: Quartzo branco
+• *Áudio:* Áudio em alta de 'escolha'
+• *Legenda:* Time A ou time B? 🤔 Comenta sua escolha! Amanhã nos Stories a gente conta qual é a mais resistente.
 
-🪨 *Regravação: gancho novo para o vídeo da cuba* (15s)
-• *Gancho:* "Essa cuba saiu de uma pedra só 😮"
-• *Cenas:* Abertura nova: água caindo direto na cuba pronta → Corte para o bloco bruto → Escultura em acelerado → Polimento → Instalação final
-• *Texto na tela:* 1 bloco → 1 cuba
-• *Áudio:* Som real + batida em alta
-• *Legenda:* Fizemos esse vídeo de novo com um começo melhor: diz aí se ficou bom! 😄 Quer uma cuba esculpida? Chama no Direct com CUBA.
+🪨 *O que o cliente pediu × o que entregamos* (15s)
+• *Gancho:* "Ela mandou essa foto do Pinterest…"
+• *Cenas:* Print da foto de referência do Pinterest (borrada se precisar) → Transição no ritmo do áudio → Cozinha real entregue, mesmo ângulo → Close dos detalhes → Cliente aprovando
+• *Texto na tela:* Pinterest × Realidade
+• *Áudio:* Trend 'expectativa × realidade' em alta
+• *Legenda:* Quando o Pinterest vira realidade. 😍 Mande sua referência no Direct que a gente diz qual pedra usar!
 
-🏗️ *O que mudou no Instagram para quem vai construir* (30s)
-• *Gancho:* "Você pesquisa construtora no Instagram?"
-• *Cenas:* Engenheiro com o celular na mão → 'Hoje muita gente procura construtora pela busca do Instagram' → Mostra o perfil: destaques de obras, avaliações e bio → 'Antes de contratar, confira isso no perfil' → Lista na tela: ART, obras reais, depoimentos
-• *Texto na tela:* Confira: obras reais · depoimentos · ART
-• *Áudio:* Voz + música leve
-• *Legenda:* Antes de contratar uma construtora pelo Instagram, confira esses 3 pontos. ✅ Salve e mande para quem vai construir em 2027!
+🏗️ *Red flag ou green flag na obra?* (20s)
+• *Gancho:* "Red flag ou green flag? 🚩✅"
+• *Cenas:* 'Pedreiro que não usa nível' 🚩 → 'Construtora que manda relatório toda semana' ✅ → 'Orçamento sem detalhamento' 🚩 → 'Engenheiro que aparece na obra' ✅ → 'Comenta a maior red flag que você já viu'
+• *Texto na tela:* 🚩 ou ✅
+• *Áudio:* Trend 'red flag / green flag' em alta
+• *Legenda:* Qual é a maior red flag de obra que você já viu? 🚩 Conta aqui nos comentários (a gente sabe que tem história boa).
 
-🏗️ *Retrospectiva de obra em 1 segundo por dia* (30s)
-• *Gancho:* "Uma obra inteira em 1 segundo por dia"
-• *Cenas:* Mesmo ângulo, 1 segundo de cada semana da obra → Terreno → fundação → estrutura → telhado → acabamento → Família recebendo as chaves → Texto final: 'Próxima obra: a sua?'
-• *Texto na tela:* 180 dias em 30 segundos
-• *Áudio:* Trend de fim de ano 'meu ano em 1 segundo por dia'
-• *Legenda:* Seis meses de trabalho em 30 segundos. 🏗️ Essa foi a nossa obra favorita de 2026. Comente 🔥 se você também ficou arrepiado(a)!
+🏗️ *Antes e depois do arquivo: a casa de 2023* (15s)
+• *Gancho:* "Essa casa em 2023 × hoje"
+• *Cenas:* Foto antiga do terreno ou da casa velha (1s) → Transição na batida do áudio → Foto atual da casa pronta (3s) → Detalhes: fachada, sala, cozinha → 'Sua casa pode ser a próxima'
+• *Texto na tela:* 2023 → 2026
+• *Áudio:* Áudio de transição em alta
+• *Legenda:* Abrimos o baú de fotos! 📸 Essa obra entregamos em 2023 e continua linda. Comente 🔥 se quer ver mais antes e depois do arquivo.
 
 ━━━━━━━━━━━━
 🖼️ *POSTS PARA O FEED*
 
-🪨 *As 5 pedras mais pedidas de 2026* (Carrossel)
-  1. As 5 pedras mais pedidas de 2026 — Salve para escolher a sua
-  2. 1. Quartzo branco — Clássico que não mancha
-  3. 2. Granito São Gabriel — Escuro, resistente e com bom preço
-  4. 3. Quartzito Taj Mahal — O queridinho dos arquitetos
-  5. 4 e 5. Branco Itaúnas e sinterizado — Tendências para 2027
-• *Legenda:* Esse foi o ranking das pedras que mais saíram daqui em 2026. 🏆 Qual é a sua favorita? Comente o número! #marmoraria #quartzo #granito #retrospectiva2026 #pedrasnaturais
-• #marmoraria #quartzo #granito #retrospectiva2026 #pedrasnaturais
+🪨 *Resultado da votação: A ou B* (Carrossel)
+  1. Vocês votaram: deu A! 🏆 — Foto do granito preto
+  2. Placar — X% A · Y% B
+  3. Prós do granito preto — Esconde manchas, aguenta calor
+  4. Prós do quartzo branco — Ilumina, visual clean, uniforme
+  5. Próxima votação? — Comente o que vocês querem comparar
+• *Legenda:* A votação bombou! 🗳️ Os dois são ótimos, o melhor depende da sua rotina. Salve para lembrar e comente a próxima dupla que vocês querem ver!
+• #marmoraria #granitopreto #quartzobranco #cozinha
 
-🪨 *Calendário de conteúdo de janeiro (convite)* (Foto)
-  1. Em janeiro tem série nova 📅 — Foto da fábrica com o calendário da série
-• *Legenda:* A partir de janeiro: segunda tem 'Pedra da semana', quarta tem 'POV marmorista' e sexta tem 'Antes e depois'. 🗓️ Ative as notificações para não perder nenhum episódio!
-• #marmoraria #novidade #bastidores #reels
+🪨 *Pinterest × realidade* (Antes e depois)
+  1. A referência × o resultado — Foto do Pinterest enviada pela cliente
+  2. O que entregamos — Foto real, mesmo ângulo
+• *Legenda:* Manda a sua foto de referência que a gente transforma em realidade. ✨ Orçamento pelo link da bio.
+• #antesedepois #marmoraria #pinterest #decoracao
 
-🏗️ *Checklist: como avaliar uma construtora no Instagram* (Carrossel)
-  1. Avalie a construtora pelo perfil — Salve antes de contratar
-  2. □ Obras reais com localização — Não só imagens 3D
-  3. □ Depoimentos de clientes — Em vídeo, de preferência
-  4. □ Responde comentários — Sinal de que vai responder você também
-  5. □ Engenheiro aparece — Quem assina a obra tem rosto
-• *Legenda:* Seu próximo fornecedor vai cuidar do seu maior investimento. Avalie bem! ✅ Salve e mande para quem vai construir.
-• #construtora #dicasdeobra #construcao #casapropria #reforma
+🏗️ *Red flags ao contratar uma obra* (Carrossel)
+  1. 5 red flags na hora de contratar 🚩 — Salve e mande para quem vai construir
+  2. 🚩 Sem contrato — Tudo 'de boca' é risco
+  3. 🚩 Sem ART — Ninguém assina a responsabilidade
+  4. 🚩 Pede tudo adiantado — Pagamento deve seguir as etapas
+  5. 🚩 Sem obras para mostrar — Peça endereços e referências
+• *Legenda:* Viu alguma dessas? Corre! 🏃 Salve este post e mande para quem está orçando obra para 2027.
+• #construtora #dicasdeobra #redflag #reforma #construcao
 
-🏗️ *A obra mais vista do nosso ano* (Antes e depois)
-  1. A obra que mais vocês viram em 2026 — Foto antes
-  2. Depois — Foto da casa pronta
-• *Legenda:* Essa obra teve mais de X mil visualizações no nosso perfil em 2026! 🏡 Obrigado por acompanhar cada etapa. Qual obra você quer ver em 2027?
-• #antesedepois #construtora #obra #retrospectiva2026
+🏗️ *Do arquivo: 5 obras que entregamos* (Carrossel)
+  1. Abrindo o baú de obras 📸 — Colagem de fotos antigas
+  2. 2022 — Antes e depois da obra 1
+  3. 2023 — Antes e depois da obra 2
+  4. 2024 — Antes e depois da obra 3
+  5. 2025 e 2026 — Antes e depois das obras 4 e 5
+• *Legenda:* Cada ano, uma história. Qual dessas você mais gostou? 🏡 Comente o ano!
+• #antesedepois #construtora #obras #tbt
 
 ━━━━━━━━━━━━
 📱 *STORIES*
 
-🪨 *Vote na série de 2027*
-  Tela 1: Que série você quer em 2027? 🎬 _[Enquete: Pedra da semana / POV marmorista]_
-  Tela 2: Que dia você mais vê nossos vídeos? _[Quiz: Segunda / Quarta / Sexta]_
-  Tela 3: Que pedra estreia a série? _[Caixinha de perguntas]_
-  Tela 4: Estreia em janeiro! _[Contagem regressiva: estreia]_
+🪨 *Resultado do A ou B*
+  Tela 1: Resultado da votação 🗳️
+  Tela 2: Deu A: granito preto! _[Quiz: Qual é mais resistente? A / B]_
+  Tela 3: Resposta técnica: os dois aguentam bem; o granito leva vantagem no calor
+  Tela 4: Qual dupla na próxima? _[Caixinha de perguntas]_
 
-🪨 *Bastidores das métricas*
-  Tela 1: Nosso vídeo mais visto de 2026 👀
-  Tela 2: Print com o número de visualizações _[Quiz: Quantas? 10 mil / 50 mil / 100 mil]_
-  Tela 3: Revelação + 'obrigado!'
-  Tela 4: Você já viu esse? _[Figurinha: Reel]_
+🪨 *Mande sua referência do Pinterest*
+  Tela 1: Tem uma foto do Pinterest salva? 📌 _[Enquete: Tenho! / Várias 😅]_
+  Tela 2: Mande no Direct que a gente diz qual pedra usar
+  Tela 3: A melhor referência vira Reel
+  Tela 4: Manda agora _[Link: WhatsApp]_
 
-🏗️ *Que conteúdo você quer em 2027?*
-  Tela 1: Planejando 2027 com vocês 🗓️
-  Tela 2: O que você quer ver mais? _[Enquete: Obras ao vivo / Dicas do engenheiro]_
-  Tela 3: Qual é a sua maior dúvida de obra? _[Caixinha de perguntas]_
-  Tela 4: Respostas em janeiro!
+🏗️ *Red flag ou green flag?*
+  Tela 1: Red flag ou green flag? 🚩✅
+  Tela 2: 'Pedreiro que trabalha sem projeto' _[Enquete: 🚩 / ✅]_
+  Tela 3: 'Construtora que manda foto toda semana' _[Enquete: 🚩 / ✅]_
+  Tela 4: Conte a pior red flag que você já viu _[Caixinha de perguntas]_
 
-🏗️ *Resumo do ano em números*
-  Tela 1: Nosso 2026 no Instagram 📊
-  Tela 2: X mil pessoas acompanharam nossas obras _[Controle deslizante 🔥]_
-  Tela 3: O post mais salvo foi o checklist de vistoria _[Figurinha: post]_
-  Tela 4: Obrigado por estar aqui! 💛
+🏗️ *Adivinhe o ano da obra*
+  Tela 1: Adivinhe o ano dessa obra 📅 _[Quiz: 2022 / 2023 / 2024]_
+  Tela 2: Foto do antes
+  Tela 3: Foto do depois + resposta _[Controle deslizante 😍]_
+  Tela 4: Mais antes e depois no Reels
 
 ━━━━━━━━━━━━
 📅 *GANCHO DA SEMANA*
-Última semana do ano: o dia 31 tem muito uso de celular e a trend 'Meu ano em 1 segundo por dia' / 'Retrospectiva' está no auge. Publique a sua até o dia 30 e use os Insights do ano para escolher as 2 ou 3 séries que mais funcionaram e transformá-las no calendário fixo de janeiro. Durante o recesso, deixe ao menos 2 Reels por semana agendados para não quebrar a constância.
+Semana do Réveillon: as trends de 'virada' e 'metas para 2027' dominam os Reels. Adapte: 'Minha meta para 2027: uma cozinha nova' (marmoraria) e 'Casa própria em 2027?' (construtora), usando o áudio de Ano-Novo que estiver em alta. Publique até o dia 30, porque no dia 31 o público está distraído. No dia 2 de janeiro, aproveite o pico de quem decide reformar no começo do ano com um Reel 'Começou 2027: quanto custa reformar a cozinha?'.
 
 ━━━━━━━━━━━━
 📄 *PDF com os exemplos visuais de cada post, story e reel:*
