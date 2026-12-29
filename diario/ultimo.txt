@@ -1,136 +1,145 @@
-Bom dia! ☀️ *Ideias de marketing de hoje (28/12)*
-_Tema: Reels que viralizam (ganchos, tendências, áudios em alta, antes/depois)_
+Bom dia! ☀️ *Ideias de marketing de hoje (29/12)*
+_Tema: Carrosséis educativos e conteúdo que gera salvamentos e compartilhamentos_
 
 ━━━━━━━━━━━━
 💡 *ESTRATÉGIAS*
 
-🪨 *Reels "A ou B?" que fazem o público escolher um lado* (Marmoraria)
-• *O que fazer:* Grave duas opções lado a lado e peça um voto nos comentários: 'Granito preto ou quartzo branco?', 'Borda reta ou boleada?', 'Cuba esculpida ou cuba de apoio?'. Mostre cada opção por 3 segundos, com o nome na tela, e termine com 'Comenta A ou B'. No dia seguinte, poste um Story com o resultado e a sua opinião técnica.
-• *Por que funciona:* Num guia de formatos que mais geram compartilhamentos em 2026, Rafael Terra aponta 'A ou B?' e 'red flag / green flag' como formatos que funcionam por causa da 'polarização leve': duas opções claras fazem a pessoa comentar e mandar para alguém decidir junto.
-• Fonte: https://rafaelterra.com.br/modelos-de-reels-mais-compartilhados-2026/
+🪨 *Carrossel de 7 a 10 slides, sem slide de enchimento* (Marmoraria)
+• *O que fazer:* Planeje cada carrossel educativo com 7 a 10 slides, mas só se cada slide trouxer uma informação nova: 1 gancho, 5 a 8 dicas (uma por slide) e 1 chamada final. Corte qualquer slide que só repete o anterior ou só tem logo. Compare no Insights o alcance e os salvamentos dos carrosséis de 5 slides com os de 8.
+• *Por que funciona:* Numa análise de mais de 14 mil posts, a PostEverywhere viu que carrosséis de 7 a 10 slides tiveram desempenho 17% acima da média. Segundo a Kontentino, Mosseri disse numa sessão de perguntas de julho de 2026 que o carrossel deve ter os slides que a ideia exige, porque slides de enchimento prejudicam a taxa de avanço.
+• Fonte: https://posteverywhere.ai/blog/instagram-carousel-best-practices
 • Custo: baixo
 
-🪨 *Todo Reel entendível sem som* (Marmoraria)
-• *O que fazer:* Ative as legendas automáticas antes de publicar (opção de acessibilidade do Reel) e coloque o texto-chave na tela em letra grande, longe das bordas, para não ficar atrás dos botões. Teste: assista ao vídeo no mudo; se não der para entender, falta texto. Nos vídeos com som de máquina, escreva o que está acontecendo ('polindo a borda 3x').
-• *Por que funciona:* O Instagram oferece legendas automáticas em Reels e no feed, segundo a Meta e o Tecnoblog. Blogs como Predis e Submagic citam que cerca de 85% dos vídeos são vistos sem som e que legendas aumentam o tempo de exibição em 12%. A fonte original não foi encontrada, mas quem rola o feed em público costuma estar no mudo.
-• Fonte: https://tecnoblog.net/responde/como-colocar-legenda-em-reels-ou-outros-videos-do-instagram/
+🪨 *1º slide que obriga a arrastar* (Marmoraria)
+• *O que fazer:* No 1º slide, use uma promessa com número ou uma pergunta que só se responde arrastando: '7 erros que mancham sua bancada (o 4º todo mundo comete)' ou 'Seu granito é original? Faça o teste →'. Use letra enorme sobre foto real de pedra e uma seta ou '1/8' no canto. Deixe a resposta para o penúltimo slide.
+• *Por que funciona:* Só o 1º slide aparece no feed, com os pontinhos indicando que há mais, então é ele que precisa convencer a pessoa a arrastar. Guias como o da Nuvemshop lembram que cada deslize aumenta o tempo de permanência no post, o que favorece o engajamento.
+• Fonte: https://www.nuvemshop.com.br/blog/carrosseis-instagram/
 • Custo: baixo
 
-🪨 *Entrar na trend nos 3 primeiros dias* (Marmoraria)
-• *O que fazer:* Quando uma trend ou áudio começar a aparecer muito no seu feed, grave a sua versão no mesmo dia ou no seguinte, adaptando para a pedra (ex.: trend 'expectativa × realidade' vira 'o que o cliente pediu × o que entregamos'). Deixe 2 ou 3 cenas genéricas de fábrica já gravadas para encaixar rápido em qualquer áudio novo.
-• *Por que funciona:* Segundo a Path Social, formatos, músicas e efeitos em alta costumam durar de 1 a 3 semanas, com exceção de algumas músicas que duram meses. Quem entra no começo pega a onda de alcance; quem entra no fim chega com o público já cansado.
-• Fonte: https://www.pathsocial.com/pt-br/resources/the-hottest-instagram-reels-trends-to-try-now/
+🪨 *Série "Mito ou verdade" sobre pedras* (Marmoraria)
+• *O que fazer:* Crie carrosséis no formato mito ou verdade: 1 afirmação por slide ('Granito não mancha nunca', 'Quartzo aguenta panela quente', 'Mármore não serve para cozinha'), com MITO ou VERDADE em destaque e uma explicação curta. Termine com 'Qual desses você acreditava?'. São perguntas que o próprio cliente faz no Direct.
+• *Por que funciona:* Desmentir crenças com explicação técnica é um formato educativo que gera discussão e envios (gente marcando quem 'acreditava nisso'). Blogs como mLabs e Predis destacam o conteúdo educativo de dicas e mitos como um dos motivos do alto engajamento dos carrosséis.
+• Fonte: https://www.mlabs.com.br/blog/mitos-instagram/
 • Custo: baixo
 
-🏗️ *Roteiro de 3 atos antes de gravar na obra* (Construtora)
-• *O que fazer:* Antes de ligar a câmera, escreva no celular 3 linhas: 1) gancho (o problema ou a pergunta), 2) conflito (o que deu trabalho ou o risco), 3) resolução (o resultado e a dica). Grave só as cenas dessas 3 partes, sem enrolação. Ex.: 'Essa laje estava rachada' → 'o risco era…' → 'veja como ficou'.
-• *Por que funciona:* Um artigo do Mundo do Marketing sobre tendências de 2026 defende que 'Reels sem roteiro viram ruído; Reels com roteiro viram conversa'. A Predis reforça que a relevância passou a valer mais que a frequência. Um roteiro simples garante que o vídeo tenha começo, meio e fim, o que segura o espectador até o final.
-• Fonte: https://mundodomarketing.com.br/26-tendencias-de-marketing-no-instagram-para-2026
+🏗️ *Carrossel comparativo: opção econômica × opção premium* (Construtora)
+• *O que fazer:* Faça carrosséis comparando escolhas de obra lado a lado, com prós, contras e faixa de custo: 'Bloco cerâmico × bloco de concreto', 'Laje treliçada × laje maciça', 'Telha cerâmica × termoacústica'. Use 2 colunas por slide e uma recomendação final ('para quem quer economizar' / 'para quem quer durabilidade').
+• *Por que funciona:* Comparativos ajudam a decidir, e por isso são salvos e enviados para o cônjuge ou para o arquiteto. A Hootsuite, citada pela Visme, relata que carrosséis têm cerca de 1,4 vez mais alcance e 3,1 vezes mais engajamento que posts comuns. É dado de segunda mão, mas aponta na mesma direção da Socialinsider.
+• Fonte: https://visme.co/blog/pt-br/infografico-para-instagram/
 • Custo: baixo
 
-🏗️ *Transformar o arquivo de fotos em Reels de antes e depois* (Construtora)
-• *O que fazer:* Separe as fotos de antes e depois das obras dos últimos anos (do celular do engenheiro e do mestre de obras) e monte Reels de transição: 1 segundo do antes, troca no ritmo do áudio, 3 segundos do depois. Com 20 obras arquivadas você tem 20 Reels prontos para janeiro, sem precisar ir à obra.
-• *Por que funciona:* Um levantamento da Metricool com dados de 2026 aponta que a taxa de engajamento dos Reels subiu cerca de 25% em relação ao ano anterior, o único formato que continuou crescendo. Antes e depois é o formato mais natural da construção, e as fotos que já existem viram vídeo com custo zero.
-• Fonte: https://metricool.com/pt/tendencias-instagram/
+🏗️ *Guia "Planeje sua obra de 2027 mês a mês"* (Construtora)
+• *O que fazer:* Publique um carrossel-calendário: janeiro (projeto e aprovação), fevereiro e março (orçamento e contratação), abril (início da obra, fora do pico de chuvas em muitas regiões) e assim por diante. Cada slide tem 1 mês, o que fazer e o que evitar. Termine com 'Salve e marque quem vai construir com você'.
+• *Por que funciona:* Guias de boas práticas de 2026 (Metricool) mostram que carrosséis de passo a passo e planejamento estão entre os mais salvos. No começo do ano, muita gente decide construir ou reformar, e um guia de planejamento é exatamente o que essa pessoa quer guardar.
+• Fonte: https://metricool.com/instagram-carousels/
 • Custo: baixo
 
 ━━━━━━━━━━━━
 🎬 *REELS / VÍDEOS*
 
-🪨 *Granito preto ou quartzo branco?* (12s)
-• *Gancho:* "A ou B? Escolhe sua cozinha 👇"
-• *Cenas:* Tela dividida: A = granito preto, B = quartzo branco → Close da opção A em uso → Close da opção B em uso → Texto: 'Comenta A ou B' → Pausa final nas duas opções lado a lado
-• *Texto na tela:* A: Granito preto · B: Quartzo branco
-• *Áudio:* Áudio em alta de 'escolha'
-• *Legenda:* Time A ou time B? 🤔 Comenta sua escolha! Amanhã nos Stories a gente conta qual é a mais resistente.
+🪨 *Mito ou verdade em 15 segundos* (15s)
+• *Gancho:* "Granito não mancha nunca. Mito ou verdade?"
+• *Cenas:* Pergunta na tela com a bancada ao fundo → Pausa: 'responde antes de ver' → Teste: gota de óleo num granito claro → Mancha aparece → 'MITO! Granito claro absorve, por isso impermeabilizamos'
+• *Texto na tela:* MITO ❌
+• *Áudio:* Som de quiz + voz
+• *Legenda:* Você acreditava nisso? 😅 Salve para não esquecer e mande para quem está escolhendo pedra. No carrossel de hoje tem mais 6 mitos!
 
-🪨 *O que o cliente pediu × o que entregamos* (15s)
-• *Gancho:* "Ela mandou essa foto do Pinterest…"
-• *Cenas:* Print da foto de referência do Pinterest (borrada se precisar) → Transição no ritmo do áudio → Cozinha real entregue, mesmo ângulo → Close dos detalhes → Cliente aprovando
-• *Texto na tela:* Pinterest × Realidade
-• *Áudio:* Trend 'expectativa × realidade' em alta
-• *Legenda:* Quando o Pinterest vira realidade. 😍 Mande sua referência no Direct que a gente diz qual pedra usar!
+🪨 *Seu granito é original? Faça o teste* (25s)
+• *Gancho:* "Seu granito é original? Faça o teste"
+• *Cenas:* Moeda batendo levemente na pedra (som) → Gota de água: absorve ou não → Olhar os veios contra a luz → Comparação com uma imitação → 'Salve para testar na loja'
+• *Texto na tela:* Som · Água · Veios
+• *Áudio:* Som real + voz
+• *Legenda:* Três testes simples para não levar gato por lebre. 🔍 Salve e use na hora de escolher!
 
-🏗️ *Red flag ou green flag na obra?* (20s)
-• *Gancho:* "Red flag ou green flag? 🚩✅"
-• *Cenas:* 'Pedreiro que não usa nível' 🚩 → 'Construtora que manda relatório toda semana' ✅ → 'Orçamento sem detalhamento' 🚩 → 'Engenheiro que aparece na obra' ✅ → 'Comenta a maior red flag que você já viu'
-• *Texto na tela:* 🚩 ou ✅
-• *Áudio:* Trend 'red flag / green flag' em alta
-• *Legenda:* Qual é a maior red flag de obra que você já viu? 🚩 Conta aqui nos comentários (a gente sabe que tem história boa).
+🏗️ *Bloco cerâmico ou de concreto?* (30s)
+• *Gancho:* "Bloco cerâmico ou de concreto? 🧱"
+• *Cenas:* Engenheiro segurando um bloco em cada mão → Prós do cerâmico (conforto térmico, preço) → Prós do concreto (resistência, estrutural) → Quando usar cada um → 'Comparativo completo no carrossel'
+• *Texto na tela:* Cerâmico × Concreto
+• *Áudio:* Voz do engenheiro + música leve
+• *Legenda:* Não existe o melhor, existe o certo para a sua obra. 🧱 Salve e mande para quem vai construir!
 
-🏗️ *Antes e depois do arquivo: a casa de 2023* (15s)
-• *Gancho:* "Essa casa em 2023 × hoje"
-• *Cenas:* Foto antiga do terreno ou da casa velha (1s) → Transição na batida do áudio → Foto atual da casa pronta (3s) → Detalhes: fachada, sala, cozinha → 'Sua casa pode ser a próxima'
-• *Texto na tela:* 2023 → 2026
-• *Áudio:* Áudio de transição em alta
-• *Legenda:* Abrimos o baú de fotos! 📸 Essa obra entregamos em 2023 e continua linda. Comente 🔥 se quer ver mais antes e depois do arquivo.
+🏗️ *Quando começar sua obra em 2027* (20s)
+• *Gancho:* "O melhor mês para começar sua obra"
+• *Cenas:* Calendário na mesa do escritório → Engenheiro aponta janeiro: 'projeto' → Março: 'orçamento fechado' → Abril: 'começa a obra' → 'Guia completo no carrossel; salve'
+• *Texto na tela:* Jan projeto · Mar orçamento · Abr obra
+• *Áudio:* Trend de planejamento de Ano-Novo
+• *Legenda:* Quem planeja em janeiro começa a obra com menos surpresa. 📅 Salve e marque quem vai construir com você em 2027!
 
 ━━━━━━━━━━━━
 🖼️ *POSTS PARA O FEED*
 
-🪨 *Resultado da votação: A ou B* (Carrossel)
-  1. Vocês votaram: deu A! 🏆 — Foto do granito preto
-  2. Placar — X% A · Y% B
-  3. Prós do granito preto — Esconde manchas, aguenta calor
-  4. Prós do quartzo branco — Ilumina, visual clean, uniforme
-  5. Próxima votação? — Comente o que vocês querem comparar
-• *Legenda:* A votação bombou! 🗳️ Os dois são ótimos, o melhor depende da sua rotina. Salve para lembrar e comente a próxima dupla que vocês querem ver!
-• #marmoraria #granitopreto #quartzobranco #cozinha
+🪨 *7 mitos sobre pedras* (Carrossel)
+  1. 7 mitos sobre pedras (o 4º é o pior) — Arraste →
+  2. 'Granito não mancha nunca' — MITO: os claros absorvem; impermeabilize
+  3. 'Quartzo aguenta panela quente' — MITO: use descanso de panela
+  4. 'Mármore não serve para cozinha' — MEIO MITO: serve, com cuidado com ácidos
+  5. 'Pedra escura esquenta mais' — VERDADE: ao sol, sim; atenção nas áreas externas
+  6. 'Emenda sempre aparece' — MITO: bem feita, quase some
+  7. 'Sinterizado é frágil' — MITO: é resistente, só cuidado nas quinas
+  8. 'Toda pedra precisa de manutenção' — VERDADE: em graus diferentes
+  9. Qual você acreditava? — Comente o número!
+• *Legenda:* Quantos desses você acreditava? 😅 Salve e mande para quem está escolhendo pedra para a cozinha!
+• #marmoraria #mitoouverdade #granito #quartzo #marmore
 
-🪨 *Pinterest × realidade* (Antes e depois)
-  1. A referência × o resultado — Foto do Pinterest enviada pela cliente
-  2. O que entregamos — Foto real, mesmo ângulo
-• *Legenda:* Manda a sua foto de referência que a gente transforma em realidade. ✨ Orçamento pelo link da bio.
-• #antesedepois #marmoraria #pinterest #decoracao
+🪨 *7 erros que mancham sua bancada* (Carrossel)
+  1. 7 erros que mancham sua bancada — O 4º todo mundo comete
+  2. 1. Limão e vinagre — Ácido corrói mármore
+  3. 2. Deixar óleo secar — Limpe na hora
+  4. 3. Esponja de aço — Risca o brilho
+  5. 4. Não impermeabilizar — O erro mais comum!
+  6. 5, 6 e 7 — Panela quente, água sanitária, café derramado
+  7. Salve e mande para quem tem bancada — Dúvidas? Direct
+• *Legenda:* Evite esses erros e sua bancada dura a vida toda. 💛 Salve este post!
+• #marmoraria #limpeza #bancada #dicas
 
-🏗️ *Red flags ao contratar uma obra* (Carrossel)
-  1. 5 red flags na hora de contratar 🚩 — Salve e mande para quem vai construir
-  2. 🚩 Sem contrato — Tudo 'de boca' é risco
-  3. 🚩 Sem ART — Ninguém assina a responsabilidade
-  4. 🚩 Pede tudo adiantado — Pagamento deve seguir as etapas
-  5. 🚩 Sem obras para mostrar — Peça endereços e referências
-• *Legenda:* Viu alguma dessas? Corre! 🏃 Salve este post e mande para quem está orçando obra para 2027.
-• #construtora #dicasdeobra #redflag #reforma #construcao
+🏗️ *Cerâmico × concreto: qual bloco usar?* (Carrossel)
+  1. Cerâmico ou concreto? 🧱 — Salve antes de comprar
+  2. Preço — Cerâmico costuma ser mais barato
+  3. Conforto térmico — Cerâmico leva vantagem
+  4. Resistência — Concreto é mais resistente e pode ser estrutural
+  5. Quando usar cada um — Depende do projeto: pergunte ao engenheiro
+• *Legenda:* Essa é uma das dúvidas que mais recebemos! 🧱 Salve e mande para quem está orçando a obra.
+• #construtora #obra #construcao #dicasdeobra #materiais
 
-🏗️ *Do arquivo: 5 obras que entregamos* (Carrossel)
-  1. Abrindo o baú de obras 📸 — Colagem de fotos antigas
-  2. 2022 — Antes e depois da obra 1
-  3. 2023 — Antes e depois da obra 2
-  4. 2024 — Antes e depois da obra 3
-  5. 2025 e 2026 — Antes e depois das obras 4 e 5
-• *Legenda:* Cada ano, uma história. Qual dessas você mais gostou? 🏡 Comente o ano!
-• #antesedepois #construtora #obras #tbt
+🏗️ *Sua obra de 2027 mês a mês* (Carrossel)
+  1. Planeje sua obra de 2027 📅 — Salve este guia
+  2. Janeiro — Projeto e documentação
+  3. Fevereiro e março — Orçamentos e contrato
+  4. Abril — Início da obra
+  5. Maio a outubro — Estrutura, alvenaria e acabamento
+  6. Novembro — Entrega antes das festas 🎄
+• *Legenda:* Quer passar o próximo Natal na casa nova? Comece em janeiro! 🏡 Salve e marque quem vai construir com você.
+• #construtora #planejamento #casapropria #obra2027
 
 ━━━━━━━━━━━━
 📱 *STORIES*
 
-🪨 *Resultado do A ou B*
-  Tela 1: Resultado da votação 🗳️
-  Tela 2: Deu A: granito preto! _[Quiz: Qual é mais resistente? A / B]_
-  Tela 3: Resposta técnica: os dois aguentam bem; o granito leva vantagem no calor
-  Tela 4: Qual dupla na próxima? _[Caixinha de perguntas]_
+🪨 *Quiz de mito ou verdade*
+  Tela 1: Mito ou verdade? 🤔 _[Quiz: 'Quartzo aguenta panela quente' Mito / Verdade]_
+  Tela 2: Resposta: MITO! Use descanso
+  Tela 3: Mais 6 mitos no post de hoje _[Figurinha: post do feed]_
+  Tela 4: Qual mito você quer que a gente teste? _[Caixinha de perguntas]_
 
-🪨 *Mande sua referência do Pinterest*
-  Tela 1: Tem uma foto do Pinterest salva? 📌 _[Enquete: Tenho! / Várias 😅]_
-  Tela 2: Mande no Direct que a gente diz qual pedra usar
-  Tela 3: A melhor referência vira Reel
-  Tela 4: Manda agora _[Link: WhatsApp]_
+🪨 *Você comete esse erro?*
+  Tela 1: Você limpa a bancada com vinagre? _[Enquete: Sim 😬 / Nunca]_
+  Tela 2: Se for mármore, pare agora!
+  Tela 3: Guia dos 7 erros no feed _[Figurinha: post do feed]_
 
-🏗️ *Red flag ou green flag?*
-  Tela 1: Red flag ou green flag? 🚩✅
-  Tela 2: 'Pedreiro que trabalha sem projeto' _[Enquete: 🚩 / ✅]_
-  Tela 3: 'Construtora que manda foto toda semana' _[Enquete: 🚩 / ✅]_
-  Tela 4: Conte a pior red flag que você já viu _[Caixinha de perguntas]_
+🏗️ *Vai construir em 2027?*
+  Tela 1: Vai construir em 2027? 🏗️ _[Enquete: Sim! / Talvez]_
+  Tela 2: Em que mês quer começar? _[Quiz: Jan-Mar / Abr-Jun / 2º semestre]_
+  Tela 3: Salve nosso guia mês a mês _[Figurinha: post do feed]_
+  Tela 4: Converse com a gente _[Link: WhatsApp]_
 
-🏗️ *Adivinhe o ano da obra*
-  Tela 1: Adivinhe o ano dessa obra 📅 _[Quiz: 2022 / 2023 / 2024]_
-  Tela 2: Foto do antes
-  Tela 3: Foto do depois + resposta _[Controle deslizante 😍]_
-  Tela 4: Mais antes e depois no Reels
+🏗️ *Qual comparativo você quer?*
+  Tela 1: Próximo comparativo: você escolhe
+  Tela 2: Qual dúvida? _[Enquete: Telhas / Pisos]_
+  Tela 3: Outra comparação? _[Caixinha de perguntas]_
+  Tela 4: Sai na próxima terça!
 
 ━━━━━━━━━━━━
 📅 *GANCHO DA SEMANA*
-Semana do Réveillon: as trends de 'virada' e 'metas para 2027' dominam os Reels. Adapte: 'Minha meta para 2027: uma cozinha nova' (marmoraria) e 'Casa própria em 2027?' (construtora), usando o áudio de Ano-Novo que estiver em alta. Publique até o dia 30, porque no dia 31 o público está distraído. No dia 2 de janeiro, aproveite o pico de quem decide reformar no começo do ano com um Reel 'Começou 2027: quanto custa reformar a cozinha?'.
+Virada do ano = planejamento. Os carrosséis mais salvos desta semana tendem a ser 'listas para 2027'. Publique até o dia 30 um 'Guia para planejar sua reforma/obra de 2027' e, no dia 1º ou 2, um 'Checklist do ano novo para a casa' (marmoraria: revisar a impermeabilização da bancada; construtora: revisar calhas, telhado e infiltrações antes das chuvas). São conteúdos que as pessoas guardam e mandam para a família nesta época.
 
 ━━━━━━━━━━━━
 📄 *PDF com os exemplos visuais de cada post, story e reel:*
