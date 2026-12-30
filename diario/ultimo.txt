@@ -1,145 +1,130 @@
-Bom dia! ☀️ *Ideias de marketing de hoje (29/12)*
-_Tema: Carrosséis educativos e conteúdo que gera salvamentos e compartilhamentos_
+Bom dia! ☀️ *Ideias de marketing de hoje (30/12)*
+_Tema: Colabs e parcerias no Instagram (arquitetos, designers, lojas de planejados, clientes)_
 
 ━━━━━━━━━━━━
 💡 *ESTRATÉGIAS*
 
-🪨 *Carrossel de 7 a 10 slides, sem slide de enchimento* (Marmoraria)
-• *O que fazer:* Planeje cada carrossel educativo com 7 a 10 slides, mas só se cada slide trouxer uma informação nova: 1 gancho, 5 a 8 dicas (uma por slide) e 1 chamada final. Corte qualquer slide que só repete o anterior ou só tem logo. Compare no Insights o alcance e os salvamentos dos carrosséis de 5 slides com os de 8.
-• *Por que funciona:* Numa análise de mais de 14 mil posts, a PostEverywhere viu que carrosséis de 7 a 10 slides tiveram desempenho 17% acima da média. Segundo a Kontentino, Mosseri disse numa sessão de perguntas de julho de 2026 que o carrossel deve ter os slides que a ideia exige, porque slides de enchimento prejudicam a taxa de avanço.
-• Fonte: https://posteverywhere.ai/blog/instagram-carousel-best-practices
+🪨 *Live a dois: "Pergunte ao arquiteto e ao marmorista"* (Marmoraria)
+• *O que fazer:* Marque uma live de 30 minutos com um arquiteto parceiro, convidando-o pelo botão de câmera durante a transmissão (a tela é dividida e o público dos dois é avisado). Divulgue 3 dias antes com a figurinha de contagem regressiva nos Stories dos dois perfis. Responda dúvidas ao vivo sobre bancadas e ponha na live o link do WhatsApp. Depois, publique os melhores trechos como Reels em collab.
+• *Por que funciona:* O Instagram permite lives com convidados (até 4 pessoas na tela) e, segundo o Tecnoblog e o Canaltech, os espectadores podem pedir para participar. Recursos recentes incluem link externo na própria live. A Shopify recomenda trazer convidados às lives justamente porque isso soma credibilidade e alcance dos dois perfis.
+• Fonte: https://tecnoblog.net/responde/como-convidar-um-amigo-para-fazer-um-ao-vivo-no-instagram/
 • Custo: baixo
 
-🪨 *1º slide que obriga a arrastar* (Marmoraria)
-• *O que fazer:* No 1º slide, use uma promessa com número ou uma pergunta que só se responde arrastando: '7 erros que mancham sua bancada (o 4º todo mundo comete)' ou 'Seu granito é original? Faça o teste →'. Use letra enorme sobre foto real de pedra e uma seta ou '1/8' no canto. Deixe a resposta para o penúltimo slide.
-• *Por que funciona:* Só o 1º slide aparece no feed, com os pontinhos indicando que há mais, então é ele que precisa convencer a pessoa a arrastar. Guias como o da Nuvemshop lembram que cada deslize aumenta o tempo de permanência no post, o que favorece o engajamento.
-• Fonte: https://www.nuvemshop.com.br/blog/carrosseis-instagram/
+🪨 *Permuta com uma nanoinfluenciadora de casa e decoração da cidade* (Marmoraria)
+• *O que fazer:* Procure perfis locais de 'casa', 'reforma' ou 'decor' com 2 mil a 15 mil seguidores e comentários reais. Ofereça uma peça (bancada do lavabo, nicho ou soleira) em troca de 1 Reel em collab mostrando do orçamento à instalação, mais 3 Stories com marcação. Combine por escrito o que será entregue e peça que ela fale com as palavras dela.
+• *Por que funciona:* No relatório de 2026 da HypeAuditor, citado pela eMarketer, os nanoinfluenciadores (1 mil a 10 mil seguidores) tiveram a maior taxa de engajamento no Instagram, 1,78%, acima dos maiores perfis. Perfis pequenos e locais falam exatamente com o público que pode virar cliente.
+• Fonte: https://www.emarketer.com/content/smaller-creators-deliver-efficiency-roi-pressure-mounts
+• Custo: médio
+
+🪨 *Collab com as lojas vizinhas de metais, cubas e eletros* (Marmoraria)
+• *O que fazer:* Na entrega de uma cozinha, fotografe também a torneira, a cuba e o cooktop que o cliente comprou nas lojas da região. Faça um Reel ou carrossel 'Cozinha completa' e convide essas lojas como colaboradoras. Proponha a elas fazer o mesmo: quando venderem um cooktop, marcar a marmoraria que fez a bancada.
+• *Por que funciona:* Posts colaborativos aparecem no perfil e no feed de todos os colaboradores aceitos, segundo o guia de collab posts da Meltwater, e somam a credibilidade de cada parceiro. Lojas de metais e eletros atendem o mesmo cliente na mesma época da obra, um público pronto para comprar pedra.
+• Fonte: https://www.meltwater.com/en/blog/instagram-collab-post
 • Custo: baixo
 
-🪨 *Série "Mito ou verdade" sobre pedras* (Marmoraria)
-• *O que fazer:* Crie carrosséis no formato mito ou verdade: 1 afirmação por slide ('Granito não mancha nunca', 'Quartzo aguenta panela quente', 'Mármore não serve para cozinha'), com MITO ou VERDADE em destaque e uma explicação curta. Termine com 'Qual desses você acreditava?'. São perguntas que o próprio cliente faz no Direct.
-• *Por que funciona:* Desmentir crenças com explicação técnica é um formato educativo que gera discussão e envios (gente marcando quem 'acreditava nisso'). Blogs como mLabs e Predis destacam o conteúdo educativo de dicas e mitos como um dos motivos do alto engajamento dos carrosséis.
-• Fonte: https://www.mlabs.com.br/blog/mitos-instagram/
+🏗️ *Tour do imóvel entregue em collab com o corretor* (Construtora)
+• *O que fazer:* Quando entregar uma casa à venda ou um empreendimento, grave um tour de 45 a 60 segundos com o corretor apresentando o imóvel e o engenheiro comentando um detalhe técnico. Publique em collab com o corretor (e a imobiliária, se houver). O corretor usa o vídeo para vender, e você aparece para todos os compradores que seguem ele.
+• *Por que funciona:* Segundo a Vista Social e a Emplifi, posts colaborativos alcançam os públicos dos dois perfis e tendem a ter mais engajamento que posts comuns, principalmente em Reels. Para o corretor, vídeo com o engenheiro dá argumento técnico; para a construtora, é vitrine para quem está comprando imóvel.
+• Fonte: https://vistasocial.com/insights/instagram-collab-posts/
 • Custo: baixo
 
-🏗️ *Carrossel comparativo: opção econômica × opção premium* (Construtora)
-• *O que fazer:* Faça carrosséis comparando escolhas de obra lado a lado, com prós, contras e faixa de custo: 'Bloco cerâmico × bloco de concreto', 'Laje treliçada × laje maciça', 'Telha cerâmica × termoacústica'. Use 2 colunas por slide e uma recomendação final ('para quem quer economizar' / 'para quem quer durabilidade').
-• *Por que funciona:* Comparativos ajudam a decidir, e por isso são salvos e enviados para o cônjuge ou para o arquiteto. A Hootsuite, citada pela Visme, relata que carrosséis têm cerca de 1,4 vez mais alcance e 3,1 vezes mais engajamento que posts comuns. É dado de segunda mão, mas aponta na mesma direção da Socialinsider.
-• Fonte: https://visme.co/blog/pt-br/infografico-para-instagram/
-• Custo: baixo
-
-🏗️ *Guia "Planeje sua obra de 2027 mês a mês"* (Construtora)
-• *O que fazer:* Publique um carrossel-calendário: janeiro (projeto e aprovação), fevereiro e março (orçamento e contratação), abril (início da obra, fora do pico de chuvas em muitas regiões) e assim por diante. Cada slide tem 1 mês, o que fazer e o que evitar. Termine com 'Salve e marque quem vai construir com você'.
-• *Por que funciona:* Guias de boas práticas de 2026 (Metricool) mostram que carrosséis de passo a passo e planejamento estão entre os mais salvos. No começo do ano, muita gente decide construir ou reformar, e um guia de planejamento é exatamente o que essa pessoa quer guardar.
-• Fonte: https://metricool.com/instagram-carousels/
-• Custo: baixo
+🏗️ *Microinfluenciador local acompanhando uma obra do início ao fim* (Construtora)
+• *O que fazer:* Convide um criador local (10 mil a 50 mil seguidores) que vai reformar ou construir para registrar a própria obra com a sua construtora: um Reel por fase, sempre em collab. Combine desconto ou condição especial em troca do conteúdo e deixe claro na legenda que é parceria. A série vira prova social de uma obra real, contada por quem é dono dela.
+• *Por que funciona:* Uma pesquisa da Influency.me mostra que as marcas no Brasil têm preferido criadores menores, com mais campanhas no Instagram em perfis de 10 mil a 50 mil seguidores. Benchmarks de 2026 apontam engajamento médio de 2% a 4% para microinfluenciadores, contra menos de 1% dos grandes.
+• Fonte: https://www.meioemensagem.com.br/midia/micro-medios-quais-influenciadores-as-marcas-preferem
+• Custo: médio
 
 ━━━━━━━━━━━━
 🎬 *REELS / VÍDEOS*
 
-🪨 *Mito ou verdade em 15 segundos* (15s)
-• *Gancho:* "Granito não mancha nunca. Mito ou verdade?"
-• *Cenas:* Pergunta na tela com a bancada ao fundo → Pausa: 'responde antes de ver' → Teste: gota de óleo num granito claro → Mancha aparece → 'MITO! Granito claro absorve, por isso impermeabilizamos'
-• *Texto na tela:* MITO ❌
-• *Áudio:* Som de quiz + voz
-• *Legenda:* Você acreditava nisso? 😅 Salve para não esquecer e mande para quem está escolhendo pedra. No carrossel de hoje tem mais 6 mitos!
+🪨 *Melhores momentos da live com o arquiteto* (40s)
+• *Gancho:* "A pergunta que mais apareceu na nossa live"
+• *Cenas:* Tela dividida da live: marmorista e arquiteto → Pergunta de um seguidor na tela → Resposta do arquiteto (10s) → Complemento do marmorista mostrando uma pedra → 'Próxima live dia X: ative o lembrete'
+• *Texto na tela:* Live com @arquiteto
+• *Áudio:* Áudio original da live
+• *Legenda:* Separamos a pergunta mais feita na nossa live com o @arquiteto! 🎙️ (Post em collab.) Quer participar da próxima? Deixe sua dúvida aqui.
 
-🪨 *Seu granito é original? Faça o teste* (25s)
-• *Gancho:* "Seu granito é original? Faça o teste"
-• *Cenas:* Moeda batendo levemente na pedra (som) → Gota de água: absorve ou não → Olhar os veios contra a luz → Comparação com uma imitação → 'Salve para testar na loja'
-• *Texto na tela:* Som · Água · Veios
-• *Áudio:* Som real + voz
-• *Legenda:* Três testes simples para não levar gato por lebre. 🔍 Salve e use na hora de escolher!
+🪨 *A influenciadora mostrou o lavabo novo* (30s)
+• *Gancho:* "Ela trocou a bancada do lavabo com a gente"
+• *Cenas:* Influenciadora mostrando o lavabo antigo → Visita à fábrica escolhendo a pedra → Instalação → Reação dela ao lavabo pronto → Ela recomendando com as próprias palavras
+• *Texto na tela:* Parceria com @influenciadora
+• *Áudio:* Voz dela + música em alta
+• *Legenda:* Olha o que a @influenciadora achou do lavabo novo! 💛 (Parceria em collab.) Quer transformar o seu? Link na bio.
 
-🏗️ *Bloco cerâmico ou de concreto?* (30s)
-• *Gancho:* "Bloco cerâmico ou de concreto? 🧱"
-• *Cenas:* Engenheiro segurando um bloco em cada mão → Prós do cerâmico (conforto térmico, preço) → Prós do concreto (resistência, estrutural) → Quando usar cada um → 'Comparativo completo no carrossel'
-• *Texto na tela:* Cerâmico × Concreto
-• *Áudio:* Voz do engenheiro + música leve
-• *Legenda:* Não existe o melhor, existe o certo para a sua obra. 🧱 Salve e mande para quem vai construir!
+🏗️ *Tour com o corretor e o engenheiro* (55s)
+• *Gancho:* "Casa pronta: o corretor e o engenheiro mostram"
+• *Cenas:* Corretor abrindo o portão: 'olha essa casa' → Sala e cozinha → Engenheiro mostrando a estrutura da área gourmet → Suíte e acabamentos → Corretor: 'para visitar, me chama'
+• *Texto na tela:* Corretor @corretor · Construtora @construtora
+• *Áudio:* Vozes + música elegante
+• *Legenda:* Casa nova saindo do forno! 🏡 Tour em collab com o @corretor. Interessado(a)? Fale com ele pelo Direct.
 
-🏗️ *Quando começar sua obra em 2027* (20s)
-• *Gancho:* "O melhor mês para começar sua obra"
-• *Cenas:* Calendário na mesa do escritório → Engenheiro aponta janeiro: 'projeto' → Março: 'orçamento fechado' → Abril: 'começa a obra' → 'Guia completo no carrossel; salve'
-• *Texto na tela:* Jan projeto · Mar orçamento · Abr obra
-• *Áudio:* Trend de planejamento de Ano-Novo
-• *Legenda:* Quem planeja em janeiro começa a obra com menos surpresa. 📅 Salve e marque quem vai construir com você em 2027!
+🏗️ *Diário da obra do influenciador – Parte 1* (35s)
+• *Gancho:* "Vou construir minha casa e vou mostrar tudo"
+• *Cenas:* Influenciador no terreno vazio → Reunião com o engenheiro olhando o projeto → Primeiro dia de obra → Ele contando o maior medo → 'Siga para acompanhar'
+• *Texto na tela:* Diário da obra · Parte 1
+• *Áudio:* Trend de 'começo de jornada'
+• *Legenda:* Começa a série da obra da casa do @influenciador com a nossa construtora! 🏗️ (Parceria.) Siga os dois perfis para acompanhar cada etapa.
 
 ━━━━━━━━━━━━
 🖼️ *POSTS PARA O FEED*
 
-🪨 *7 mitos sobre pedras* (Carrossel)
-  1. 7 mitos sobre pedras (o 4º é o pior) — Arraste →
-  2. 'Granito não mancha nunca' — MITO: os claros absorvem; impermeabilize
-  3. 'Quartzo aguenta panela quente' — MITO: use descanso de panela
-  4. 'Mármore não serve para cozinha' — MEIO MITO: serve, com cuidado com ácidos
-  5. 'Pedra escura esquenta mais' — VERDADE: ao sol, sim; atenção nas áreas externas
-  6. 'Emenda sempre aparece' — MITO: bem feita, quase some
-  7. 'Sinterizado é frágil' — MITO: é resistente, só cuidado nas quinas
-  8. 'Toda pedra precisa de manutenção' — VERDADE: em graus diferentes
-  9. Qual você acreditava? — Comente o número!
-• *Legenda:* Quantos desses você acreditava? 😅 Salve e mande para quem está escolhendo pedra para a cozinha!
-• #marmoraria #mitoouverdade #granito #quartzo #marmore
+🪨 *Convite para a live com o arquiteto* (Foto)
+  1. Live: arquiteto + marmorista — Foto dos dois lado a lado, com data e hora
+• *Legenda:* Dia X, às 19h, ao vivo com o @arquiteto: tire todas as suas dúvidas sobre bancadas, cubas e revestimentos! 🎙️ Deixe sua pergunta aqui nos comentários que respondemos na live. (Post em collab.)
+• #live #arquitetura #marmoraria #decoracao
 
-🪨 *7 erros que mancham sua bancada* (Carrossel)
-  1. 7 erros que mancham sua bancada — O 4º todo mundo comete
-  2. 1. Limão e vinagre — Ácido corrói mármore
-  3. 2. Deixar óleo secar — Limpe na hora
-  4. 3. Esponja de aço — Risca o brilho
-  5. 4. Não impermeabilizar — O erro mais comum!
-  6. 5, 6 e 7 — Panela quente, água sanitária, café derramado
-  7. Salve e mande para quem tem bancada — Dúvidas? Direct
-• *Legenda:* Evite esses erros e sua bancada dura a vida toda. 💛 Salve este post!
-• #marmoraria #limpeza #bancada #dicas
+🪨 *Cozinha completa com os parceiros da região* (Carrossel)
+  1. Uma cozinha, 4 parceiros — Foto geral da cozinha
+  2. A bancada — por nós: granito São Gabriel
+  3. A torneira e a cuba — da @lojademetais
+  4. O cooktop — da @lojadeeletros
+  5. Os móveis — da @marcenaria
+• *Legenda:* Juntos, os parceiros do bairro fazem cozinhas assim. 🤝 Post em collab. Quer a sua? Chama qualquer um de nós!
+• #cozinha #marmoraria #parceria #comerciolocal
 
-🏗️ *Cerâmico × concreto: qual bloco usar?* (Carrossel)
-  1. Cerâmico ou concreto? 🧱 — Salve antes de comprar
-  2. Preço — Cerâmico costuma ser mais barato
-  3. Conforto térmico — Cerâmico leva vantagem
-  4. Resistência — Concreto é mais resistente e pode ser estrutural
-  5. Quando usar cada um — Depende do projeto: pergunte ao engenheiro
-• *Legenda:* Essa é uma das dúvidas que mais recebemos! 🧱 Salve e mande para quem está orçando a obra.
-• #construtora #obra #construcao #dicasdeobra #materiais
+🏗️ *Casa à venda: tour em fotos com o corretor* (Carrossel)
+  1. Pronta para morar 🔑 — Fachada
+  2. Sala integrada — Foto
+  3. Cozinha gourmet — Foto
+  4. Suíte master — Foto
+  5. Visite com o @corretor — Agende pelo Direct dele
+• *Legenda:* Construída por nós, à venda com o @corretor. 🏡 Post em collab. Construção com ART e todos os documentos em dia.
+• #casaavenda #construtora #imoveis #corretor
 
-🏗️ *Sua obra de 2027 mês a mês* (Carrossel)
-  1. Planeje sua obra de 2027 📅 — Salve este guia
-  2. Janeiro — Projeto e documentação
-  3. Fevereiro e março — Orçamentos e contrato
-  4. Abril — Início da obra
-  5. Maio a outubro — Estrutura, alvenaria e acabamento
-  6. Novembro — Entrega antes das festas 🎄
-• *Legenda:* Quer passar o próximo Natal na casa nova? Comece em janeiro! 🏡 Salve e marque quem vai construir com você.
-• #construtora #planejamento #casapropria #obra2027
+🏗️ *Anúncio da série com o influenciador* (Foto)
+  1. Vem aí: a obra do @influenciador — Foto dos dois no terreno
+• *Legenda:* Começa em janeiro: a obra da casa do @influenciador, do terreno às chaves, com a nossa construtora. 🏗️ Ative as notificações dos dois perfis! (Parceria.)
+• #obra #construtora #diariodeobra #parceria
 
 ━━━━━━━━━━━━
 📱 *STORIES*
 
-🪨 *Quiz de mito ou verdade*
-  Tela 1: Mito ou verdade? 🤔 _[Quiz: 'Quartzo aguenta panela quente' Mito / Verdade]_
-  Tela 2: Resposta: MITO! Use descanso
-  Tela 3: Mais 6 mitos no post de hoje _[Figurinha: post do feed]_
-  Tela 4: Qual mito você quer que a gente teste? _[Caixinha de perguntas]_
+🪨 *Contagem para a live*
+  Tela 1: Live com arquiteto em 3 dias 🎙️ _[Contagem regressiva: live]_
+  Tela 2: Qual tema você quer? _[Enquete: Bancadas / Cubas]_
+  Tela 3: Mande sua pergunta _[Caixinha de perguntas]_
+  Tela 4: Siga o arquiteto também _[Figurinha de menção: @arquiteto]_
 
-🪨 *Você comete esse erro?*
-  Tela 1: Você limpa a bancada com vinagre? _[Enquete: Sim 😬 / Nunca]_
-  Tela 2: Se for mármore, pare agora!
-  Tela 3: Guia dos 7 erros no feed _[Figurinha: post do feed]_
+🪨 *Bastidores com a influenciadora*
+  Tela 1: Visita especial na fábrica hoje 👀 _[Quiz: Quem será? Arquiteta / Influenciadora / Cliente]_
+  Tela 2: Foto com a @influenciadora _[Figurinha de menção]_
+  Tela 3: Ela escolhendo a pedra _[Enquete: Clara / Escura]_
+  Tela 4: Resultado no Reel em breve
 
-🏗️ *Vai construir em 2027?*
-  Tela 1: Vai construir em 2027? 🏗️ _[Enquete: Sim! / Talvez]_
-  Tela 2: Em que mês quer começar? _[Quiz: Jan-Mar / Abr-Jun / 2º semestre]_
-  Tela 3: Salve nosso guia mês a mês _[Figurinha: post do feed]_
-  Tela 4: Converse com a gente _[Link: WhatsApp]_
+🏗️ *Corretor parceiro na obra*
+  Tela 1: Visita do corretor parceiro 🏡
+  Tela 2: Ele mostrando a casa pronta _[Enquete: Moraria aqui? Sim / Com certeza]_
+  Tela 3: Para visitar, fale com ele _[Figurinha de menção: @corretor]_
 
-🏗️ *Qual comparativo você quer?*
-  Tela 1: Próximo comparativo: você escolhe
-  Tela 2: Qual dúvida? _[Enquete: Telhas / Pisos]_
-  Tela 3: Outra comparação? _[Caixinha de perguntas]_
-  Tela 4: Sai na próxima terça!
+🏗️ *Quem você quer ver construindo com a gente?*
+  Tela 1: Série nova de obra em collab 🎥
+  Tela 2: Qual criador local você indica? _[Caixinha de perguntas]_
+  Tela 3: Que tipo de obra? _[Enquete: Casa nova / Reforma]_
+  Tela 4: Novidades em janeiro!
 
 ━━━━━━━━━━━━
 📅 *GANCHO DA SEMANA*
-Virada do ano = planejamento. Os carrosséis mais salvos desta semana tendem a ser 'listas para 2027'. Publique até o dia 30 um 'Guia para planejar sua reforma/obra de 2027' e, no dia 1º ou 2, um 'Checklist do ano novo para a casa' (marmoraria: revisar a impermeabilização da bancada; construtora: revisar calhas, telhado e infiltrações antes das chuvas). São conteúdos que as pessoas guardam e mandam para a família nesta época.
+Virada do ano: janeiro é o mês em que mais gente decide reformar, então feche já as collabs que vão estrear na 1ª semana de 2027. Ideia rápida para o dia 31: um Reel em collab com 3 a 5 parceiros (arquiteto, marcenaria, loja de metais), cada um desejando 'Feliz 2027' em 2 segundos. Todo mundo reposta, e seu perfil aparece para o público de todos no último dia do ano.
 
 ━━━━━━━━━━━━
 📄 *PDF com os exemplos visuais de cada post, story e reel:*
