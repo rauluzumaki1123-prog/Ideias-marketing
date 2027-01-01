@@ -1,131 +1,133 @@
-Bom dia! ☀️ *Ideias de marketing de hoje (31/12)*
-_Tema: Stories que vendem (enquetes, caixinha, quiz, sequência de bastidores, CTA para o Direct)_
+Bom dia! ☀️ *Ideias de marketing de hoje (01/01)*
+_Tema: Perfil que converte (bio, destaques, fixados, prova social, depoimentos de clientes)_
 
 ━━━━━━━━━━━━
 💡 *ESTRATÉGIAS*
 
-🪨 *Lista de Melhores Amigos VIP para arquitetos e clientes fiéis* (Marmoraria)
-• *O que fazer:* Crie a lista de Melhores Amigos só com arquitetos parceiros, designers e clientes que já indicaram você. Poste para eles, antes de todo mundo, as chapas novas que chegaram ('reserve antes que acabe'), retalhos com preço especial e a agenda de instalação da semana. Avise no Direct de cada um que ele entrou na lista VIP, porque quem é adicionado não recebe notificação.
-• *Por que funciona:* Guias da mLabs, da Stone e da Loggi mostram a lista de Melhores Amigos como um canal VIP para conteúdo, ofertas e acesso antecipado, e indicam que listas menores geram mais engajamento e exclusividade. Para quem especifica pedra, ver a chapa antes dos outros tem valor real.
-• Fonte: https://www.mlabs.com.br/blog/close-friends/
+🪨 *Depoimento em vídeo com 4 perguntas-roteiro* (Marmoraria)
+• *O que fazer:* Na entrega, peça 40 segundos ao cliente e faça 4 perguntas, sempre as mesmas: 1) Como era antes? 2) Por que escolheu a gente? 3) O que achou do atendimento e do prazo? 4) Indicaria para quem? Grave na horizontal da bancada, com luz natural. Corte em um Reel de 30 segundos, fixe no perfil e salve no destaque 'Clientes'.
+• *Por que funciona:* Segundo pesquisas da Wyzowl, 9 em cada 10 pessoas confiam mais no que um cliente diz sobre uma empresa do que no que a empresa diz de si mesma, e 2 em cada 3 ficam mais propensas a comprar depois de ver o depoimento em vídeo de alguém parecido com elas. A Wyzowl vende vídeos, então use os números como direção.
+• Fonte: https://wyzowl.com/why-testimonials-are-important/
 • Custo: baixo
 
-🪨 *Figurinha "Sua vez": clientes mostram a bancada deles* (Marmoraria)
-• *O que fazer:* Poste um Story com a figurinha 'Sua vez' e o tema 'Mostre a sua bancada de pedra 📸'. Comece você, com uma foto de cozinha entregue. Cada cliente que participar aparece numa corrente ligada ao seu perfil. Reposte os melhores com agradecimento e chame no Direct quem ainda não é cliente ('quer trocar a sua?').
-• *Por que funciona:* A figurinha 'Sua vez' cria uma corrente em que cada participante publica a própria versão, e o Instagram permite criar modelos dela, segundo o Canaltech. Cada resposta leva o seu perfil para os seguidores do cliente, com prova social espontânea de quem usa a pedra no dia a dia.
-• Fonte: https://canaltech.com.br/redes-sociais/instagram-permite-criar-modelos-da-figurinha-sua-vez-nos-stories-273489/
+🪨 *Foto de perfil que funciona em tamanho miniatura* (Marmoraria)
+• *O que fazer:* Teste como sua foto aparece pequena nos comentários e nos Stories: se o logo tiver letras finas ou muitos detalhes, troque por uma versão simplificada (símbolo + fundo de cor forte) ou pela foto do dono sorrindo na frente de uma chapa. Use a mesma foto no WhatsApp Business para o cliente reconhecer na hora.
+• *Por que funciona:* Guias de perfil (Kontentino, Path Social) lembram que o visitante decide quase na hora se vale seguir, olhando foto, bio e os primeiros posts. Segundo a Kontentino, Mosseri disse preferir foto de pessoa a logo, sem ser regra universal. Para negócio local, o rosto do dono costuma passar mais confiança.
+• Fonte: https://www.kontentino.com/pt/perguntas-e-respostas/foto-de-perfil-instagram-logotipo-ou-foto/
 • Custo: baixo
 
-🪨 *"3 opções para o seu bolso" com faixa de preço nos Stories* (Marmoraria)
-• *O que fazer:* Uma vez por semana, faça uma sequência mostrando 3 pedras para o mesmo uso (ex.: bancada de cozinha de 2 m) com a faixa de preço de cada uma: econômica, intermediária e premium. Use uma enquete ('Qual cabe no seu orçamento?') e termine com a figurinha de link para o WhatsApp: 'Quero o preço exato'.
-• *Por que funciona:* O guia de Stories da Buffer recomenda usar figurinhas interativas para que o público participe e mostrar produto com contexto. Preço é a primeira dúvida de quem chega, e mostrar faixas reais filtra curiosos e leva ao Direct quem já cabe no orçamento.
-• Fonte: https://buffer.com/pt/resources/guia-stories-instagram
+🪨 *Faxina de Ano-Novo no perfil* (Marmoraria)
+• *O que fazer:* Comece 2027 revisando o perfil como se fosse um cliente novo: troque a linha de oferta da bio ('Agenda de 2027 aberta 👇'), arquive posts com fotos ruins ou promoções vencidas, atualize os destaques (tire Stories velhos e de datas passadas) e troque o 1º fixado por uma retrospectiva '2026 em números'. Leva 30 minutos.
+• *Por que funciona:* A Buffer lembra que a bio é a primeira coisa que alguém vê ao chegar no perfil, e guias de 2026 indicam que o visitante avalia em segundos se vale seguir. Informações vencidas, como 'promoção de Natal' em janeiro, passam a impressão de perfil abandonado.
+• Fonte: https://buffer.com/pt/resources/como-ganhar-seguidores-no-instagram
 • Custo: baixo
 
-🏗️ *Respostas da caixinha em vídeo, com rosto* (Construtora)
-• *O que fazer:* Abra uma caixinha de perguntas toda segunda ('Pergunte ao engenheiro'). Durante a semana, responda 1 ou 2 por dia em vídeo de 15 segundos, com o engenheiro falando para a câmera na obra e a pergunta sobreposta. Salve num destaque 'Dúvidas'. Termine a resposta com 'quer conversar sobre a sua obra? link aqui'.
-• *Por que funciona:* Guias de Stories da Shopify e da Buffer apontam a caixinha de perguntas como um dos recursos que mais geram interação, e responder em vídeo humaniza a marca. Cada resposta resolve a dúvida de muitos que não perguntaram e posiciona o engenheiro como autoridade.
-• Fonte: https://www.shopify.com/br/blog/instagram-stories
+🏗️ *Destaque "Garantia e documentos"* (Construtora)
+• *O que fazer:* Crie um destaque explicando, em 5 Stories simples, o que o cliente recebe: contrato com prazo e etapas, ART do engenheiro, alvará, manual do proprietário e a garantia legal de 5 anos pela solidez e segurança da obra. Mostre os documentos de verdade, com os dados pessoais tampados. É o destaque que responde 'posso confiar?'.
+• *Por que funciona:* O Código Civil (art. 618) determina que o empreiteiro responde por 5 anos pela solidez e segurança da obra. Mostrar isso de forma clara transforma uma obrigação legal em prova de seriedade e diferencia você de quem trabalha sem contrato nem ART.
+• Fonte: https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm
 • Custo: baixo
 
-🏗️ *Melhores Amigos para quem já pediu orçamento* (Construtora)
-• *O que fazer:* Todo contato que pediu orçamento entra numa lista de Melhores Amigos (pode ser separada dos clientes). Para eles, poste Stories mais comerciais: condição especial para fechar no mês, obra pronta parecida com a que eles querem e vagas da agenda. Os demais seguidores continuam vendo conteúdo educativo, sem 'cara de venda'.
-• *Por que funciona:* Segundo a Loggi e a Tray, a lista de Melhores Amigos permite segmentar o público e falar diferente com cada grupo, com ofertas exclusivas para quem já demonstrou interesse. Quem já pediu orçamento é o lead mais quente, e lembrá-lo com conteúdo certo sem lotar o WhatsApp mantém a conversa viva.
-• Fonte: https://www.loggi.com/conteudos/empreendedorismo/close-friends-do-instagram/
+🏗️ *Depoimento "1 ano depois" de morar na casa* (Construtora)
+• *O que fazer:* Volte às obras entregues há um ano e grave um depoimento curto do morador: 'Como está a casa um ano depois? Apareceu algum problema? A construtora atendeu?'. Poste como Reel 'Um ano depois' e salve num destaque próprio. Isso responde ao maior medo de quem vai construir: o que acontece depois da entrega.
+• *Por que funciona:* Segundo a Wyzowl, 47% das pessoas dizem que depoimentos em vídeo ajudam a visualizar como o serviço funciona na prática, e 42% valorizam ver uma pessoa real contando a própria história. Um depoimento de pós-entrega é raro e mostra a casa e o atendimento depois de pronta.
+• Fonte: https://wyzowl.com/testimonial-video/
 • Custo: baixo
 
 ━━━━━━━━━━━━
 🎬 *REELS / VÍDEOS*
 
-🪨 *Mostre sua bancada (convite para a corrente)* (15s)
-• *Gancho:* "Mostra a sua bancada pra gente? 📸"
-• *Cenas:* Sequência rápida de 5 cozinhas de clientes → Texto: 'Nos Stories tem a figurinha Sua vez' → Exemplo de como participar → 'As melhores a gente reposta'
-• *Texto na tela:* Participe nos Stories: 'Sua vez'
-• *Áudio:* Trend musical em alta
-• *Legenda:* Tem bancada nossa (ou de qualquer pedra) na sua casa? Participe da corrente nos Stories! 📸 As mais bonitas vão para o feed.
+🪨 *O que a cliente achou (4 perguntas)* (30s)
+• *Gancho:* ""Eu tinha medo de trocar a bancada…""
+• *Cenas:* Cliente na cozinha: 'Como era antes' → Foto do antes → Cliente: 'Por que escolhi vocês' → Instalação rápida → Cliente: 'Indico para…' + sorriso
+• *Texto na tela:* Depoimento real · Dona Vera
+• *Áudio:* Voz da cliente + música suave
+• *Legenda:* Nada convence mais do que quem já viveu. 💛 Obrigado, Dona Vera! Mais depoimentos no destaque 'Clientes'.
 
-🪨 *3 pedras para 3 bolsos* (20s)
-• *Gancho:* "Bancada de 2 m: quanto custa?"
-• *Cenas:* Pedra econômica com a faixa de preço na tela → Pedra intermediária com a faixa → Pedra premium com a faixa → 'O valor exato depende da medida: chama no Direct'
-• *Texto na tela:* Econômica · Intermediária · Premium
-• *Áudio:* Trend 'qual você escolhe'
-• *Legenda:* Tem bancada bonita para todo bolso. 💰 Valores de referência; o orçamento exato sai com a sua medida. Qual cabe no seu?
+🪨 *Nosso perfil novo para 2027* (15s)
+• *Gancho:* "Arrumamos a casa para 2027 🧹"
+• *Cenas:* Gravação de tela do perfil antigo → Transição para o perfil renovado → Seta na bio nova → Seta nos destaques atualizados → 'Agenda 2027 aberta: link na bio'
+• *Texto na tela:* Perfil novo · Agenda 2027
+• *Áudio:* Trend de 'glow up' em alta
+• *Legenda:* Ano novo, perfil novo! ✨ Dá uma olhada nos destaques atualizados e conta o que achou.
 
-🏗️ *Engenheiro responde a caixinha* (30s)
-• *Gancho:* "Vocês perguntaram: 'posso construir sem projeto?'"
-• *Cenas:* Print da pergunta da caixinha → Engenheiro respondendo na obra → Mostra um problema real de obra sem projeto → Resposta final em uma frase → 'Mande a sua pergunta toda segunda'
-• *Texto na tela:* Pergunte ao engenheiro
-• *Áudio:* Voz + legenda automática
-• *Legenda:* Toda segunda abrimos a caixinha nos Stories, e a melhor pergunta vira Reel. 👷 Mande a sua!
+🏗️ *Um ano depois na casa da família Lima* (40s)
+• *Gancho:* "1 ano depois: como está a casa?"
+• *Cenas:* Fachada hoje → Moradora abrindo a porta → Ela responde 'apareceu algum problema?' → Mostra um ajuste feito na garantia → 'Recomendo': abraço com o engenheiro
+• *Texto na tela:* 1 ano depois
+• *Áudio:* Música emocional em alta
+• *Legenda:* A obra termina na entrega, mas o compromisso não. 🏡 Voltamos à casa da família Lima um ano depois. Mais histórias no destaque 'Um ano depois'.
 
-🏗️ *Feliz 2027 da obra* (15s)
-• *Gancho:* "Último Story de 2026 da nossa obra"
-• *Cenas:* Canteiro vazio ao entardecer → Fotos rápidas das obras do ano → Equipe dizendo 'Feliz 2027!' → 'A agenda de janeiro está aberta'
-• *Texto na tela:* Feliz 2027 🎆
-• *Áudio:* Áudio de Réveillon em alta
-• *Legenda:* Obrigado por acompanhar cada obra em 2026! 🎆 Que 2027 seja o ano da sua casa nova. Feliz Ano-Novo!
+🏗️ *Documentos que você deve exigir* (25s)
+• *Gancho:* "Sua construtora te entregou isso?"
+• *Cenas:* Engenheiro com uma pasta → Contrato → ART → Alvará e habite-se → Manual do proprietário + garantia de 5 anos
+• *Texto na tela:* Contrato · ART · Alvará · Manual · Garantia
+• *Áudio:* Voz + batida leve
+• *Legenda:* Exija esses documentos de quem for construir sua casa. 📄 Salve e mande para quem vai começar obra em 2027! Detalhes no destaque 'Garantia'.
 
 ━━━━━━━━━━━━
 🖼️ *POSTS PARA O FEED*
 
-🪨 *As bancadas dos nossos clientes (da corrente)* (Carrossel)
-  1. Vocês mandaram, a gente amou 💛 — Colagem das fotos da corrente 'Sua vez'
-  2. Cozinha da @cliente1 — Foto
-  3. Lavabo do @cliente2 — Foto
-  4. Área gourmet do @cliente3 — Foto
-  5. Participe também! — Figurinha 'Sua vez' nos nossos Stories
-• *Legenda:* Essas são as bancadas que vocês mostraram na corrente dos Stories! 😍 Obrigado a todos. Ainda dá tempo de participar.
-• #marmoraria #clientes #bancada #suavez
+🪨 *Depoimento fixado de 2027* (Depoimento)
+  1. "Superou o que eu imaginava" — Capa do Reel com a cliente
+  2. O antes e o depois — Foto da cozinha antes e depois
+• *Legenda:* Começamos 2027 com esse depoimento fixado no topo. 💛 Obrigado pela confiança, Dona Vera! Orçamento pelo link da bio.
+• #depoimento #marmoraria #clientefeliz #cozinha
 
-🪨 *Feliz 2027 da marmoraria* (Foto)
-  1. Feliz 2027! 🎆 — Foto da equipe com fogos ou taças em cima de uma bancada
-• *Legenda:* Obrigado por um 2026 cheio de pedras, projetos e famílias felizes. 🥂 Que 2027 traga a cozinha dos seus sonhos! Voltamos dia X.
-• #feliz2027 #anonovo #marmoraria #gratidao
+🪨 *2026 em números (fixado)* (Carrossel)
+  1. Nosso 2026 em números 🪨 — Foto da equipe
+  2. X cozinhas — Foto
+  3. X banheiros e lavabos — Foto
+  4. X avaliações 5 ⭐ — Print das avaliações
+  5. Em 2027, a próxima é a sua? — Agenda aberta: link na bio
+• *Legenda:* Obrigado por cada uma dessas obras! 🙌 Este post fica fixado para quem está chegando conhecer nosso trabalho.
+• #marmoraria #retrospectiva2026 #granito #quartzo
 
-🏗️ *As 5 perguntas mais feitas ao engenheiro em 2026* (Carrossel)
-  1. Top 5 dúvidas de 2026 👷 — Da nossa caixinha de perguntas
-  2. 1. Posso construir sem projeto? — Não: projeto evita retrabalho e multas
-  3. 2. Quanto tempo leva uma casa? — De 6 a 12 meses, dependendo do tamanho
-  4. 3. Dá para tirar parede? — Só se não for estrutural
-  5. 4 e 5 — Laje e financiamento: respostas no destaque 'Dúvidas'
-• *Legenda:* Essas foram as perguntas campeãs da caixinha em 2026! 🏆 Salve e deixe a sua para 2027 aqui nos comentários.
-• #construtora #duvidas #engenharia #obra
+🏗️ *O que você recebe ao construir com a gente* (Carrossel)
+  1. O que vem junto com a sua casa 📄 — Foto de entrega de chaves
+  2. Contrato — Com prazo, etapas e valores
+  3. ART — Engenheiro responsável identificado
+  4. Manual do proprietário — Como cuidar da casa
+  5. Garantia de 5 anos — Pela solidez e segurança (Código Civil, art. 618)
+• *Legenda:* Construir com segurança é ter tudo no papel. ✅ Salve este post e compare antes de contratar!
+• #construtora #garantia #obra #casapropria #dicasdeobra
 
-🏗️ *Feliz Ano-Novo da construtora* (Foto)
-  1. 2027: o ano da sua casa — Foto de obra entregue ao entardecer com fogos
-• *Legenda:* Feliz Ano-Novo! 🎆 Que 2027 seja o ano de construir (ou reformar) o seu lar. Conte com a gente.
-• #feliz2027 #construtora #casapropria #anonovo
+🏗️ *Um ano depois: família Lima* (Depoimento)
+  1. "Um ano e nenhuma dor de cabeça" — Foto da família na frente da casa
+  2. A casa hoje — Foto atual da sala
+• *Legenda:* Voltamos um ano depois para ver como estava a casa da família Lima. 🏡 A melhor avaliação é essa! Veja o vídeo no destaque 'Um ano depois'.
+• #depoimento #construtora #posobra #casanova
 
 ━━━━━━━━━━━━
 📱 *STORIES*
 
-🪨 *Corrente 'Mostre sua bancada'*
-  Tela 1: Mostre sua bancada 📸 _[Figurinha Sua vez: 'Minha bancada de pedra']_
-  Tela 2: Nossa cozinha favorita de 2026
-  Tela 3: As melhores vão para o feed!
-  Tela 4: Ainda não tem a sua? _[Link: WhatsApp]_
+🪨 *Perfil renovado: o que acharam?*
+  Tela 1: Perfil novo para 2027 ✨
+  Tela 2: Preferem a foto nova ou a antiga? _[Enquete: Nova / Antiga]_
+  Tela 3: Qual destaque vocês mais olham? _[Quiz: Clientes / Pedras / Preços]_
+  Tela 4: Agenda 2027 aberta _[Link: WhatsApp]_
 
-🪨 *VIP: chapas novas de 2027*
-  Tela 1: 🌟 Só para a lista VIP
-  Tela 2: Chapa nova chegando em janeiro _[Enquete: Quero reservar / Só olhando]_
-  Tela 3: Retalhos com preço especial _[Quiz: Para lavabo? Sim / Não]_
-  Tela 4: Reserve pelo WhatsApp _[Link: WhatsApp]_
+🪨 *Você é nosso cliente? Grave seu depoimento*
+  Tela 1: Cliente nosso? Queremos te ouvir 🎥
+  Tela 2: Grave 20 segundos contando como ficou _[Caixinha de perguntas: mande seu nome]_
+  Tela 3: Os depoimentos vão para o destaque Clientes
+  Tela 4: Obrigado! 💛
 
-🏗️ *Caixinha: pergunte ao engenheiro*
-  Tela 1: Pergunte ao engenheiro 👷 _[Caixinha de perguntas]_
-  Tela 2: Resposta de ontem em vídeo
-  Tela 3: Essa resposta te ajudou? _[Enquete: Muito / Quero mais]_
-  Tela 4: Converse sobre a sua obra _[Link: WhatsApp]_
+🏗️ *Você sabe o que é ART?*
+  Tela 1: Sua obra tem ART? 📄 _[Enquete: Sim / O que é isso?]_
+  Tela 2: É o documento que identifica o engenheiro responsável
+  Tela 3: A garantia legal é de quantos anos? _[Quiz: 1 / 5 / 10]_
+  Tela 4: Resposta: 5 anos (Código Civil). Veja o destaque Garantia
 
-🏗️ *Metas de 2027*
-  Tela 1: Qual é a sua meta para 2027? 🎯 _[Enquete: Casa nova / Reforma]_
-  Tela 2: Quando você quer começar? _[Quiz: 1º semestre / 2º semestre]_
-  Tela 3: A gente te ajuda a planejar
-  Tela 4: Feliz 2027! 🎆 _[Link: WhatsApp]_
+🏗️ *Clientes de 2026: como está a casa?*
+  Tela 1: Cliente de 2026? Como está a casa? 🏡 _[Controle deslizante 😍]_
+  Tela 2: Conte pra gente _[Caixinha de perguntas]_
+  Tela 3: Vamos visitar alguns para o 'Um ano depois'
+  Tela 4: Feliz 2027!
 
 ━━━━━━━━━━━━
 📅 *GANCHO DA SEMANA*
-Hoje é Réveillon: o uso de Stories dispara entre a tarde do dia 31 e o dia 1º. Poste à tarde a sequência 'Qual é a sua meta para 2027?' (enquete + quiz) e um 'Feliz 2027' com a equipe. Na volta, dias 2 e 3, use a mesma enquete como gancho: chame no Direct quem votou 'casa nova' ou 'reforma' com uma mensagem pessoal ('Vi que 2027 é o ano da sua reforma! Posso te ajudar?').
+1º de janeiro: muita gente passa o feriado planejando o ano e pesquisando reforma e construção. Hoje, com poucas marcas postando, faça a 'faxina de Ano-Novo' no perfil (bio, destaques e fixados) e publique o '2026 em números' fixado. Na volta ao trabalho, segunda-feira dia 4, peça depoimentos em vídeo aos clientes de dezembro, enquanto a lembrança da obra está fresca.
 
 ━━━━━━━━━━━━
 📄 *PDF com os exemplos visuais de cada post, story e reel:*

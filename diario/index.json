@@ -1,5 +1,17 @@
 [
   {
+    "data": "2027-01-01",
+    "arquivo": "diario/2027-01-01.md",
+    "titulos": [
+      "Depoimento em vídeo com 4 perguntas-roteiro",
+      "Foto de perfil que funciona em tamanho miniatura",
+      "Faxina de Ano-Novo no perfil",
+      "Destaque \"Garantia e documentos\"",
+      "Depoimento \"1 ano depois\" de morar na casa"
+    ],
+    "pdf": "diario/2027-01-01.pdf"
+  },
+  {
     "data": "2026-12-31",
     "arquivo": "diario/2026-12-31.md",
     "titulos": [
